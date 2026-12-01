@@ -1,0 +1,264 @@
+{
+  "lessonId": "L3-05",
+  "title": "下殺買進：怎麼操作",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-05-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "大盤已經殺下來了，你才開始找要買哪隻。筆記說會怎樣？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "比較能找到跌最多最便宜的"
+        },
+        {
+          "id": "b",
+          "text": "會手忙腳亂，要先建好名單"
+        },
+        {
+          "id": "c",
+          "text": "沒有差別，一樣買得到"
+        }
+      ],
+      "answer": "b",
+      "explanation": "先建好自選名單，下殺時判斷誰最抗跌再進場；不要等殺下去才開始找標的，會手忙腳亂。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "20230706-7 ETH盤面分析"
+        ],
+        "quote": "不要等殺下去才開始找標的，會手忙腳亂"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-05-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說的「明顯抗跌」標的，是指哪一種？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每次下殺都扛得住的"
+        },
+        {
+          "id": "b",
+          "text": "跌最多、最便宜的"
+        },
+        {
+          "id": "c",
+          "text": "一定要馬上創新高的"
+        }
+      ],
+      "answer": "a",
+      "explanation": "找「明顯抗跌」的標的：不一定要馬上創新高，而是每次下殺都扛得住的。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "20230420-21 ETH盤面分析"
+        ],
+        "quote": "不一定要馬上創新高，而是每次下殺都扛得住的"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-05-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你白天要上班，不能盯盤，想預掛單。依筆記該怎麼掛？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不能盯盤，就不要掛"
+        },
+        {
+          "id": "b",
+          "text": "掛一段低一點的區間"
+        },
+        {
+          "id": "c",
+          "text": "掛在算好的精準點位"
+        }
+      ],
+      "answer": "b",
+      "explanation": "不能盯盤時就掛低一點的「區間」，而不是單一點位。預掛單的用意是做好風報比；撈到爆量針底只是運氣，爆量本身仍要在當下發現。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "20230804-8 MKR",
+          "20230525 限時QA"
+        ],
+        "quote": "不能盯盤時就掛低一點的「區間」，而不是單一點位"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-05-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你預掛的價位快到了，但價格是一路慢慢跌下來的。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "可以先撤單，等它殺一根再進"
+        },
+        {
+          "id": "b",
+          "text": "價位到了，就照計畫讓它成交"
+        },
+        {
+          "id": "c",
+          "text": "再往下多掛幾張單攤低成本"
+        }
+      ],
+      "answer": "a",
+      "explanation": "掛單時看到價格緩跌到目標價，可以先撤單，等它殺一根再進；群主偏好撈插針後的價格，而不是長時間緩跌下來的價格。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "關於預掛撤單"
+        ],
+        "quote": "掛單時看到價格緩跌到目標價，可以先撤單"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-05-q5",
+      "type": "illustrated",
+      "role": "main",
+      "prompt": "群主貼出這張 ETH 1H 急殺的圖，說「蠻好機會來了」。依原文，這時要從自選裡找哪些標的準備進場？",
+      "image": "C_a3_27_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "還沒漲過、比較冷門的小幣"
+        },
+        {
+          "id": "b",
+          "text": "跌最多、看起來最便宜的"
+        },
+        {
+          "id": "c",
+          "text": "至少 1H 還在均線之上的"
+        }
+      ],
+      "answer": "c",
+      "explanation": "圖中下殺的是大盤（ETH）。這時要找的是自選裡至少 1H 還在均線之上的標的；BTC 或 ETH 單根 15 分 K 殺 1.5–2% 時就準備進場。",
+      "source": {
+        "notes": "二〈操作重點〉觸發條件參考",
+        "articles": [
+          "大盤下殺時找哪些標的…"
+        ],
+        "quote": "大盤下殺時，先找至少 1H 還在均線之上的標的"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "imageRole": "illustration"
+    },
+    {
+      "id": "L3-05-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "你撈到針底，價格接近停損時你先出場，接著馬上反手做空，結果兩邊都賠。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "反手做空的時機太晚了"
+        },
+        {
+          "id": "b",
+          "text": "停損放得太遠，虧太多"
+        },
+        {
+          "id": "c",
+          "text": "成交後亂動，連環出錯"
+        }
+      ],
+      "answer": "c",
+      "explanation": "成交後能做的事很少：接近停損就先出、或反手做空，都容易引發連環錯誤；最好的做法是下單後盡量不動，交給市場決定。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "下殺進場撈針後的處理"
+        ],
+        "quote": "接近停損就先出、或反手做空，都容易引發連環錯誤"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L3-05-q7",
+      "type": "compare",
+      "role": "backup",
+      "prompt": "除了第一次下殺就買，也可以等「第二次下殺挑戰支撐」再進。後者的缺點是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損一定要放比較遠"
+        },
+        {
+          "id": "b",
+          "text": "成本一定比較高"
+        },
+        {
+          "id": "c",
+          "text": "V 轉時會買不到"
+        }
+      ],
+      "answer": "c",
+      "explanation": "另一種方式是等第二次下殺挑戰支撐時進場（有前低可以參考），缺點是 V 轉時會買不到。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [],
+        "quote": "缺點是 V 轉時會買不到"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-05-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "某標的趨勢已經壞了、一路往下，今天又殺了一根。可以用下殺買嗎？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "可以，下殺就是好買點"
+        },
+        {
+          "id": "b",
+          "text": "可以，但倉位要加大一點"
+        },
+        {
+          "id": "c",
+          "text": "不適用，前提要趨勢向上"
+        }
+      ],
+      "answer": "c",
+      "explanation": "下殺買是盤整期和緩步牛市的策略；下殺買的前提仍是「趨勢上」，趨勢已壞的標的不適用。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "近期做強勢標的下殺固定R策略的原因"
+        ],
+        "quote": "下殺買的前提仍是「趨勢上」，趨勢已壞的標的不適用"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

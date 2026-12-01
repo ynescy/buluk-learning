@@ -1,0 +1,265 @@
+{
+  "lessonId": "L3-11",
+  "title": "固定 R 與大 R",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-11-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，大 R 的缺點是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每一筆能賺的獲利都太小"
+        },
+        {
+          "id": "b",
+          "text": "一定要開很高的槓桿才行"
+        },
+        {
+          "id": "c",
+          "text": "勝率不高，常吃停損或保本"
+        }
+      ],
+      "answer": "c",
+      "explanation": "大 R 的缺點：勝率不高，常用 3R 的獲利去拼 30R、300R，吃停損或保本時只能摸摸鼻子。",
+      "source": {
+        "notes": "六〈固定 R vs. 大 R〉",
+        "articles": [
+          "關於大R與固定R的提點"
+        ],
+        "quote": "勝率不高，常用 3R 的獲利去拼 30R、300R"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-11-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "固定 R、大 R、網格各有缺點。筆記說問題其實出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "倉位控管和心性"
+        },
+        {
+          "id": "b",
+          "text": "選錯了交易標的"
+        },
+        {
+          "id": "c",
+          "text": "策略本身的設計"
+        }
+      ],
+      "answer": "a",
+      "explanation": "這些問題都不在策略，而在倉位控管和心性。",
+      "source": {
+        "notes": "六〈固定 R vs. 大 R〉",
+        "articles": [
+          "關於大R與固定R的提點"
+        ],
+        "quote": "這些問題都不在策略，而在倉位控管和心性"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-11-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你用固定 R 出場後，那隻又噴了好幾倍，你非常懊惱。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "固定 R 本來就會放飛，別懊惱"
+        },
+        {
+          "id": "b",
+          "text": "以後都不要再用固定 R 了"
+        },
+        {
+          "id": "c",
+          "text": "立刻追回去，把少賺的補回來"
+        }
+      ],
+      "answer": "a",
+      "explanation": "固定 R 的缺點是遇到大行情會放飛，不要懊惱。",
+      "source": {
+        "notes": "六〈R 與資金控管〉固定 R 停利 vs. 放大 R",
+        "articles": [
+          "20230706盤面分析規劃",
+          "20230619 TOMO"
+        ],
+        "quote": "固定 R 的缺點是遇到大行情會放飛，不要懊惱"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-11-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你想抱住一段大波段，但又怕虧太多。依筆記該怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不設停損，長抱就不怕洗"
+        },
+        {
+          "id": "b",
+          "text": "用大停損去換，金額不必大"
+        },
+        {
+          "id": "c",
+          "text": "停損放小一點，金額放大"
+        }
+      ],
+      "answer": "b",
+      "explanation": "一般人要賺大錢只有抱波段；要抱大波段只有用大停損去換；用大停損換不代表用大金額。",
+      "source": {
+        "notes": "六〈固定 R vs. 大 R〉",
+        "articles": [
+          "關於大R與固定R的提點"
+        ],
+        "quote": "用大停損換不代表用大金額"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-11-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "依群主的經驗，什麼時候比較適合用固定 R？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "剛起漲、趨勢剛成形時"
+        },
+        {
+          "id": "b",
+          "text": "價格水位越高、波動越大時"
+        },
+        {
+          "id": "c",
+          "text": "市場完全沒有什麼波動時"
+        }
+      ],
+      "answer": "b",
+      "explanation": "價格水位越高、波動越大時，用固定 R 分批收下獲利比較踏實（例如 2023 年和 2024 年初的大區間震盪）。",
+      "source": {
+        "notes": "六〈固定 R vs. 大 R〉什麼時候用固定 R",
+        "articles": [
+          "如何判斷今年要做固定R"
+        ],
+        "quote": "價格水位越高、波動越大時，用固定 R 分批收下獲利比較踏實"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L3-11-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "網格交易的勝率接近 100%，小華就把大部分資金都放進網格。依筆記，問題在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "網格的勝率其實還不夠高"
+        },
+        {
+          "id": "b",
+          "text": "應該再開高一點的槓桿"
+        },
+        {
+          "id": "c",
+          "text": "只看勝率，沒看資金和抗壓"
+        }
+      ],
+      "answer": "c",
+      "explanation": "網格的缺點：只看到接近 100% 的勝率，沒看到投入的資金比例和遇到單邊行情的抗壓能力。",
+      "source": {
+        "notes": "六〈固定 R vs. 大 R〉",
+        "articles": [
+          "關於大R與固定R的提點"
+        ],
+        "quote": "只看到接近 100% 的勝率，沒看到投入的資金比例和遇到單邊行情的抗壓能力"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L3-11-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "依筆記，固定 R 的缺點是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "一次就可能虧光全部本金"
+        },
+        {
+          "id": "b",
+          "text": "完全不能用在幣圈交易"
+        },
+        {
+          "id": "c",
+          "text": "結果常來來回回、陷入迴圈"
+        }
+      ],
+      "answer": "c",
+      "explanation": "固定 R 的缺點：實際結果是 -1R、-1R、+3R、+1R…來來回回；若改拼勝率就得拼週轉率，又陷入迴圈。",
+      "source": {
+        "notes": "六〈固定 R vs. 大 R〉",
+        "articles": [
+          "關於大R與固定R的提點"
+        ],
+        "quote": "若改拼勝率就得拼週轉率，又陷入迴圈"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-11-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "波動開始回升了，你一直習慣用固定 R 收獲利。依筆記可以怎麼調整？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "全部改成大 R，一次拼到底"
+        },
+        {
+          "id": "b",
+          "text": "波動大就該停止交易"
+        },
+        {
+          "id": "c",
+          "text": "留一部分利潤去拼更大的"
+        }
+      ],
+      "answer": "c",
+      "explanation": "波動回升時：習慣固定 R 的人可以考慮留一部分利潤去拼更大的利潤。",
+      "source": {
+        "notes": "五 均線、週期與波動率",
+        "articles": [
+          "20230809、20230815"
+        ],
+        "quote": "習慣固定 R 的人可以考慮留一部分利潤去拼更大的利潤"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

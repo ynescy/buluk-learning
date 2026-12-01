@@ -1,0 +1,395 @@
+{
+  "lessonId": "L1-04",
+  "title": "週期：一致、多線一致、大小週期",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-04-q2",
+      "type": "scenario",
+      "prompt": "5 分、15 分 K 看起來很強，但 1H、4H 還在盤整、沒力。依筆記，這時要注意什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "小週期強就可以進場"
+        },
+        {
+          "id": "b",
+          "text": "容易被大週期打回來"
+        },
+        {
+          "id": "c",
+          "text": "大週期很快就會跟上"
+        }
+      ],
+      "answer": "b",
+      "explanation": "多線一致才最容易噴；小週期強但大週期盤整或無力，很容易被大週期打回來。先確立大週期趨勢，再用分 K 找強弱分歧。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢、多線一致、交易行為固定、耐心等待、資金管理"
+        ],
+        "quote": "但 1H、4H 在盤整或無力，很容易被大週期打回來"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-04-q3",
+      "type": "concept",
+      "prompt": "依筆記，多個週期之間是什麼狀態時，力道最強？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "日 K 和 1H 方向相反時"
+        },
+        {
+          "id": "b",
+          "text": "只有 15 分 K 很強時"
+        },
+        {
+          "id": "c",
+          "text": "日 K、4H、1H 同方向時"
+        }
+      ],
+      "answer": "c",
+      "explanation": "多時框一致時力道最強（日 K、4H、1H 方向都相同）。",
+      "source": {
+        "notes": "七 多時框一致",
+        "articles": [
+          "20230606 MTL",
+          "20230807 OP與TOMO"
+        ],
+        "quote": "日 K、4H、1H 方向都相同"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-04-q4",
+      "type": "concept",
+      "prompt": "波動大和波動小的時候，週期該怎麼選？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "波動大用小週期，小用大週期"
+        },
+        {
+          "id": "b",
+          "text": "不管波動，一律用 15 分 K"
+        },
+        {
+          "id": "c",
+          "text": "波動大用大週期，小用小週期"
+        }
+      ],
+      "answer": "a",
+      "explanation": "群主的隨堂考：大週期跟小週期判斷做單的關鍵，是波動大用小週期、波動小用大週期。原因：波動大的時候，小週期比較有機會形成完整型態；波動小的時候只能往大週期去做型態，不然小波動做不出好單。",
+      "source": {
+        "notes": "五〈均線與週期細節〉",
+        "articles": [
+          "趨勢確立與凹單的可怕…",
+          "為什麼幣圈這些週期…"
+        ],
+        "quote": "波動大用小週期，波動小用大週期"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-04-q8",
+      "type": "diagnose",
+      "prompt": "小美用 4H 的型態做多，但 15 分 K 一出現長黑她就停損出場，之後價格照 4H 的劇本漲上去。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損放太遠，應該再拉近一點"
+        },
+        {
+          "id": "b",
+          "text": "用 4H 進場，卻用 15 分 K 停損"
+        },
+        {
+          "id": "c",
+          "text": "選的標的不夠強，才會一直被洗"
+        }
+      ],
+      "answer": "b",
+      "explanation": "用 4H、8H 的型態進場，停損停利卻用 15 分 K 判斷，就本末倒置了。",
+      "source": {
+        "notes": "五 週期要一致",
+        "articles": [
+          "「自己喜歡的走勢型態」"
+        ],
+        "quote": "用 4H、8H 的型態進場，停損停利卻用 15 分 K 判斷，就本末倒置了"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-04-q9",
+      "type": "compare",
+      "role": "main",
+      "prompt": "筆記建議怎麼練功？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "台股用週 K 看趨勢，幣圈用日 K 直接進場"
+        },
+        {
+          "id": "b",
+          "text": "台股用 5 分 K 練手感，幣圈用 15 分 K 進場"
+        },
+        {
+          "id": "c",
+          "text": "台股用日 K 找好標的，幣圈用 4H 找相同型態"
+        }
+      ],
+      "answer": "c",
+      "explanation": "在台股用日 K 找好標的練功，回到幣圈用 4H 找相同型態。",
+      "source": {
+        "notes": "五〈均線與週期細節〉練功建議",
+        "articles": [
+          "台股日K練功找好標的…"
+        ],
+        "quote": "在台股用日 K 找好標的練功，回到幣圈用 4H 找相同型態"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L1-04-q10",
+      "type": "scenario",
+      "role": "main",
+      "counterintuitive": true,
+      "prompt": "你聽說 4H、8H 趨勢發動的第一根，常常就是 10–20% 的波動，覺得太可怕，想改做 5 分 K 比較安全。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "大週期很好做，人承受得了"
+        },
+        {
+          "id": "b",
+          "text": "改做 1 分 K 會更安全"
+        },
+        {
+          "id": "c",
+          "text": "對，小週期波動小比較安全"
+        }
+      ],
+      "answer": "a",
+      "explanation": "為什麼幣圈 4H、8H、日 K 很好做？因為人一天大約能承受 10–20% 的波動，而大週期趨勢的第一根大約就是 10–20%。",
+      "source": {
+        "notes": "五〈均線與週期細節〉",
+        "articles": [
+          "為什麼幣圈這些週期…"
+        ],
+        "quote": "因為人一天大約能承受 10–20% 的波動，而大週期趨勢的第一根大約就是 10–20%"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L1-04-q1",
+      "type": "scenario",
+      "prompt": "你用 4H 的型態進場，停損停利卻看 15 分 K 決定。筆記說這是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "很細心，多週期都顧到"
+        },
+        {
+          "id": "b",
+          "text": "這是新手的標準做法"
+        },
+        {
+          "id": "c",
+          "text": "本末倒置，週期要一致"
+        }
+      ],
+      "answer": "c",
+      "explanation": "用 4H、8H 的型態進場，停損停利卻用 15 分 K 判斷，就本末倒置了。",
+      "source": {
+        "notes": "五 週期要一致",
+        "articles": [
+          "「自己喜歡的走勢型態」"
+        ],
+        "quote": "停損停利卻用 15 分 K 判斷，就本末倒置了"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-04-q5",
+      "type": "scenario",
+      "prompt": "1 小時圖看 ETH 比較強，日 K 卻是另一隻比較強，你越比越亂。依筆記該怎麼辦？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每個週期最強的，都各買一點"
+        },
+        {
+          "id": "b",
+          "text": "回到你做單的週期，不比來比去"
+        },
+        {
+          "id": "c",
+          "text": "改看更小的週期來決定"
+        }
+      ],
+      "answer": "b",
+      "explanation": "週期不同，強弱也不同；最後要回到你用哪個週期做單，不要比來比去把自己搞亂。",
+      "source": {
+        "notes": "七 週期不同，強弱也不同",
+        "articles": [
+          "20230618、21 TOMO"
+        ],
+        "quote": "最後要回到你用哪個週期做單，不要比來比去把自己搞亂"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-04-q6",
+      "type": "scenario",
+      "prompt": "你決定用日 K 確認趨勢、4H 找策略。之後掃圖時應該？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每個週期都看過再決定"
+        },
+        {
+          "id": "b",
+          "text": "照分工做，不要切來切去"
+        },
+        {
+          "id": "c",
+          "text": "改看小週期比較精準"
+        }
+      ],
+      "answer": "b",
+      "explanation": "先確認要做哪個週期的單，例如用日 K 確認趨勢、4H 找策略，就不用切來切去。",
+      "source": {
+        "notes": "七 大小週期",
+        "articles": [
+          "掃標的大小週期的考慮"
+        ],
+        "quote": "用日 K 確認趨勢、4H 找策略，就不用切來切去"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-04-q7",
+      "type": "compare",
+      "prompt": "哪一種單，不適用平常「固定 3%」的停損邏輯？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "15 分 K 的 K 棒組合短線單"
+        },
+        {
+          "id": "b",
+          "text": "用 4H 型態做的波段單"
+        },
+        {
+          "id": "c",
+          "text": "看日 K 均線的趨勢單"
+        }
+      ],
+      "answer": "a",
+      "explanation": "15 分 K 很適合短線判斷；短線單是依 K 棒組合進場，不適用平常固定 3% 的停損邏輯。",
+      "source": {
+        "notes": "五 15 分 K",
+        "articles": [
+          "15分K在幣圈很好用短線判斷"
+        ],
+        "quote": "短線單是依 K 棒組合進場，不適用平常固定 3% 的停損邏輯"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "type": "concept",
+      "role": "main",
+      "counterintuitive": true,
+      "prompt": "群主分享自己試誤多年的經驗：在幣圈，做單最舒服的週期是哪一組？",
+      "options": [
+        {
+          "id": "a",
+          "text": "15 分 K"
+        },
+        {
+          "id": "b",
+          "text": "4H、8H"
+        },
+        {
+          "id": "c",
+          "text": "1 分、5 分 K"
+        }
+      ],
+      "answer": "b",
+      "explanation": "群主說在幣圈最舒服的週期就是 4H、8H，下單頻率降了、失敗次數相對減少，就不容易崩潰。15 分 K 以下的走勢很容易陷入盲區，把每根 K 棒都過度放大解釋。15 分 K 有它的特定用途，例如盤整期抓爆量反轉。",
+      "source": {
+        "notes": "五 均線、週期與波動率（HTML 原文）",
+        "articles": [
+          "市場與交易觀念分享"
+        ],
+        "quote": "在幣圈最舒服的方式週期就是4H、8H"
+      },
+      "id": "L1-04-q11",
+      "image": null,
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "你整天盯著 15 分 K，每一根 K 棒都想解讀，越看越亂、越做越多。依群主的建議？",
+      "options": [
+        {
+          "id": "a",
+          "text": "再縮到 5 分 K 看更清楚"
+        },
+        {
+          "id": "b",
+          "text": "加更多指標輔助判斷"
+        },
+        {
+          "id": "c",
+          "text": "改用 4H 或 8H 去做"
+        }
+      ],
+      "answer": "c",
+      "explanation": "幣圈 15 分 K 以下的走勢很容易陷入盲區（把每根 K 棒都過度放大解釋），群主建議真的用 4H 或 8H 去做就好。",
+      "source": {
+        "notes": "五 均線、週期與波動率（HTML 原文）",
+        "articles": [
+          "市場與交易觀念分享"
+        ],
+        "quote": "在這邊真的用4H或8H去做就好"
+      },
+      "id": "L1-04-q12",
+      "image": null,
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

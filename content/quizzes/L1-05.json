@@ -1,0 +1,297 @@
+{
+  "lessonId": "L1-05",
+  "title": "R：把每次虧損固定",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-05-q3",
+      "type": "concept",
+      "prompt": "筆記說，資金控管的前提是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "能確實執行停損"
+        },
+        {
+          "id": "b",
+          "text": "找到最強的標的"
+        },
+        {
+          "id": "c",
+          "text": "勝率超過六成"
+        }
+      ],
+      "answer": "a",
+      "explanation": "「資金控管的前提是能確實執行停損。」頂尖高手的勝率也只有 55% 左右。",
+      "source": {
+        "notes": "六〈R 與資金控管〉超級瑪莉的比喻",
+        "articles": [
+          "超級瑪莉之資金控管的重要性"
+        ],
+        "quote": "資金控管的前提是能確實執行停損"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-05-q4",
+      "type": "scenario",
+      "prompt": "你想進場，但合理的停損位置離得很遠，照原本的倉位停損會虧到 2R。你該怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "把停損拉近，讓虧損變 1R"
+        },
+        {
+          "id": "b",
+          "text": "降低倉位，讓虧損等於 1R"
+        },
+        {
+          "id": "c",
+          "text": "照原倉位做，這次例外"
+        }
+      ],
+      "answer": "b",
+      "explanation": "支撐位太遠、停損超過 1R 時，就降低倉位，讓實際 1R 等於預想的 1R。把停損硬拉近，容易低於標的的正常波動。",
+      "source": {
+        "notes": "六 以 1R 為單位",
+        "articles": [
+          "20230525 限時QA"
+        ],
+        "quote": "支撐位太遠、停損超過 1R 時，就降低倉位，讓實際 1R 等於預想的 1R"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-05-q6",
+      "type": "scenario",
+      "prompt": "你用固定 R 做了一段時間，帳戶慢慢變大。什麼時候才該放大單次虧損的金額？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "本金翻 10 倍之後"
+        },
+        {
+          "id": "b",
+          "text": "連贏幾筆、手感好的時候"
+        },
+        {
+          "id": "c",
+          "text": "遇到特別有把握的單"
+        }
+      ],
+      "answer": "a",
+      "explanation": "本金翻 10 倍再放大 R。連勝時不放大倉位，是筆記一再提醒的紀律。",
+      "source": {
+        "notes": "六〈R 與資金控管〉本金翻 10 倍再放大 R",
+        "articles": [
+          "慢-慢-來",
+          "20240425 清晨的典型考古題"
+        ],
+        "quote": "本金翻 10 倍再放大 R"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-05-q7",
+      "type": "diagnose",
+      "prompt": "小明每一筆都歐印。前兩筆照紀律停損後，本金少了一大截，第三筆雖然賺錢，卻怎樣都補不回來。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "第三筆賺得不夠多"
+        },
+        {
+          "id": "b",
+          "text": "停損太守紀律，錯過反彈"
+        },
+        {
+          "id": "c",
+          "text": "每次歐印，沒做資金控管"
+        }
+      ],
+      "answer": "c",
+      "explanation": "停損固然重要，資金控管才是決勝關鍵。每次都歐印的話，前兩筆停損後本金變少，第三筆就算賺錢也很難補回。",
+      "source": {
+        "notes": "六 第三條",
+        "articles": [
+          "20230310 ETH小倉揮棒"
+        ],
+        "quote": "每次都歐印的話，前兩筆照紀律停損後本金變少，第三筆就算賺錢也很難補回"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-05-q8",
+      "type": "compare",
+      "prompt": "把每次虧損固定在 1R 之後，長期的結果最可能像哪一種？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每一筆都小賺，從來不虧損"
+        },
+        {
+          "id": "b",
+          "text": "-1、-1、+3、-1、+5…最後大賺"
+        },
+        {
+          "id": "c",
+          "text": "+1、+1、+1，然後一次 -10"
+        }
+      ],
+      "answer": "b",
+      "explanation": "把每次虧損固定在 1R，賺要想辦法超過 3R：-1、-1、+3、-1、-1、+5……最後大賺。",
+      "source": {
+        "notes": "六〈R 與資金控管〉",
+        "articles": [
+          "把每次交易的虧損都固定在1R"
+        ],
+        "quote": "-1、-1、+3、-1、-1、+5…最後大賺"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-05-q9",
+      "type": "concept",
+      "role": "main",
+      "counterintuitive": true,
+      "prompt": "你統計後發現自己的勝率只有 50% 左右，開始覺得自己不適合交易。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "勝率太低，先停下來別做了"
+        },
+        {
+          "id": "b",
+          "text": "先練到七成以上勝率再做"
+        },
+        {
+          "id": "c",
+          "text": "高手勝率也只有 55% 左右"
+        }
+      ],
+      "answer": "c",
+      "explanation": "頂尖高手的勝率也只有 55% 左右；把虧損固定在 1R、賺的時候超過 3R，勝率不高也能累積。",
+      "source": {
+        "notes": "六〈R 與資金控管〉超級瑪莉的比喻",
+        "articles": [
+          "超級瑪莉之資金控管的重要性"
+        ],
+        "quote": "頂尖高手的勝率也只有 55% 左右"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L1-05-q1",
+      "type": "concept",
+      "prompt": "在這套方法裡，「1R」指的是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "帳戶總資金的百分之一"
+        },
+        {
+          "id": "b",
+          "text": "一筆單預設的獲利目標"
+        },
+        {
+          "id": "c",
+          "text": "一筆單預設的虧損金額"
+        }
+      ],
+      "answer": "c",
+      "explanation": "筆記開頭的定義：「R」＝一筆單預設的虧損金額。",
+      "source": {
+        "notes": "筆記開頭說明；六〈R 與資金控管〉",
+        "articles": [
+          "關於R的概念"
+        ],
+        "quote": "「R」= 一筆單預設的虧損金額"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-05-q2",
+      "type": "concept",
+      "prompt": "為什麼要把每次虧損固定在 1R？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "這樣每一筆都能保證獲利"
+        },
+        {
+          "id": "b",
+          "text": "避免賺錢後不自覺放大部位"
+        },
+        {
+          "id": "c",
+          "text": "這樣做勝率會比較高"
+        }
+      ],
+      "answer": "b",
+      "explanation": "用 R 評估交易，可以避免賺錢後不自覺放大部位，也更容易找出缺點。",
+      "source": {
+        "notes": "六〈R 與資金控管〉把每次虧損固定在 1R",
+        "articles": [
+          "把每次交易的虧損都固定在1R"
+        ],
+        "quote": "用 R 評估交易，可以避免賺錢後不自覺放大部位，也更容易找出缺點"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-05-q5",
+      "type": "scenario",
+      "prompt": "你連續賺了 3R，手感正好，想把下一筆的資金全押（歐印）。依筆記的「超級瑪莉」比喻，這是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "合理，用賺來的錢拼一把大的"
+        },
+        {
+          "id": "b",
+          "text": "多數人累積 3 命就歐印，然後死掉"
+        },
+        {
+          "id": "c",
+          "text": "只要有設停損，就可以放心歐印"
+        }
+      ],
+      "answer": "b",
+      "explanation": "每次用 1 條命開始，累積 3、5、10 條命，久了就破關；大部分人累積 3 條命後就歐印，然後死掉。",
+      "source": {
+        "notes": "六〈R 與資金控管〉超級瑪莉的比喻",
+        "articles": [
+          "超級瑪莉之資金控管的重要性"
+        ],
+        "quote": "大部分人累積 3 條命後就歐印，然後死掉"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "backup"
+    }
+  ]
+}

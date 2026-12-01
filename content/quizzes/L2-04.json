@@ -1,0 +1,202 @@
+{
+  "lessonId": "L2-04",
+  "title": "目標與成長路徑",
+  "passScore": null,
+  "questions": [
+    {
+      "id": "L2-04-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，進入市場的目標是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "賺到、守住、累積大錢"
+        },
+        {
+          "id": "b",
+          "text": "把之前的虧損慢慢賺回來"
+        },
+        {
+          "id": "c",
+          "text": "每個月穩定賺固定金額"
+        }
+      ],
+      "answer": "a",
+      "explanation": "入市場的目標是：賺到大錢、守住大錢、累積大錢，再繼續賺大錢。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉",
+        "articles": [
+          "入市場的目標…"
+        ],
+        "quote": "賺到大錢、守住大錢、累積大錢，再繼續賺大錢"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L2-04-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，資金成長的哪一段最難？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "100 萬變 1,000 萬"
+        },
+        {
+          "id": "b",
+          "text": "10 萬變 100 萬"
+        },
+        {
+          "id": "c",
+          "text": "1 萬變 10 萬"
+        }
+      ],
+      "answer": "b",
+      "explanation": "10 萬變 100 萬最難，不可能一筆達成，要靠無數筆累積；有了能力和 100 萬，再變 1,000 萬反而容易。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉",
+        "articles": [
+          "賺得多，最後一定賺得快…",
+          "練好行為模式一致…"
+        ],
+        "quote": "10 萬變 100 萬最難"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L2-04-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你的目標是「三年財富自由」，每筆單都做得很緊繃。筆記會怎麼建議？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "先別想目標，全力衝刺"
+        },
+        {
+          "id": "b",
+          "text": "縮短成兩年，逼自己更拼"
+        },
+        {
+          "id": "c",
+          "text": "改成「提早三年財富自由」"
+        }
+      ],
+      "answer": "c",
+      "explanation": "把「目標三年財富自由」改成「目標提早三年財富自由」，做單會輕鬆很多。",
+      "source": {
+        "notes": "十 財富自由的心態",
+        "articles": [
+          "20230706盤面分析規劃"
+        ],
+        "quote": "把「目標三年財富自由」改成「目標提早三年財富自由」"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L2-04-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你的目標資產是一億，現在本金 10 萬，打算靠交易直接翻上去。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "找到一隻飆股就能達成"
+        },
+        {
+          "id": "b",
+          "text": "開高槓桿就很有機會"
+        },
+        {
+          "id": "c",
+          "text": "機率太低，先擴大本金"
+        }
+      ],
+      "answer": "c",
+      "explanation": "用 1 萬、10 萬翻成 1 億的機率太低；之前要靠本業、副業、存錢擴大本金，把基本功練穩。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉",
+        "articles": [
+          "財富自由的目標下，多頭來臨前的準備"
+        ],
+        "quote": "用 1 萬、10 萬翻成 1 億的機率太低"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L2-04-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "「賺得多」和「賺得快」，筆記怎麼說？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "賺得快，最後一定賺得多"
+        },
+        {
+          "id": "b",
+          "text": "賺得多，最後一定賺得快"
+        },
+        {
+          "id": "c",
+          "text": "兩者其實是同一件事"
+        }
+      ],
+      "answer": "b",
+      "explanation": "賺得多，最後一定賺得快；賺得快，最後不一定賺得多。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉",
+        "articles": [
+          "賺得多，最後一定賺得快…"
+        ],
+        "quote": "賺得多，最後一定賺得快；賺得快，最後不一定賺得多"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L2-04-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "小李進場後一直想「先把之前賠的賺回來」，每一筆都很急。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "目標錯了，會一直追虧損"
+        },
+        {
+          "id": "b",
+          "text": "週期太大，進場太慢"
+        },
+        {
+          "id": "c",
+          "text": "停損太近，常被掃出場"
+        }
+      ],
+      "answer": "a",
+      "explanation": "如果只想把虧損一點一點賺回來，會永遠在追逐虧損。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉",
+        "articles": [
+          "入市場的目標…"
+        ],
+        "quote": "如果只想把虧損一點一點賺回來，會永遠在追逐虧損"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    }
+  ],
+  "gate": "complete"
+}

@@ -1,0 +1,266 @@
+{
+  "lessonId": "L3-02",
+  "title": "做單前檢查清單與進場規劃",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-02-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "做單前檢查清單建議用哪個週期做單？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "1H 或 4H"
+        },
+        {
+          "id": "b",
+          "text": "只看週 K"
+        },
+        {
+          "id": "c",
+          "text": "1 分或 5 分 K"
+        }
+      ],
+      "answer": "a",
+      "explanation": "做單前檢查清單：用 1H 或 4H 做單。群主也說過，幣圈最舒服的週期是 4H、8H。",
+      "source": {
+        "notes": "一 13",
+        "articles": [
+          "做單前注意事項"
+        ],
+        "quote": "用 1H 或 4H 做單"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-02-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "進場規劃有兩種方法。初學者建議用哪一種？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "先進場卡位，之後再想停損放哪"
+        },
+        {
+          "id": "b",
+          "text": "先定好進場和停損，再看風報比"
+        },
+        {
+          "id": "c",
+          "text": "先定風報比，再往回推出進場點"
+        }
+      ],
+      "answer": "b",
+      "explanation": "進場規劃有兩種方法：一是先決定風報比、停利、停損，再推出進場點；二是先決定進場點、停利、停損，風報比好才掛單。初學建議用第二種，因為多了「放棄不進場」的選項。",
+      "source": {
+        "notes": "十 進場規劃的兩種方法",
+        "articles": [
+          "關於進場邏輯與方法的討論"
+        ],
+        "quote": "初學建議用 b，因為多了「放棄不進場」的選項"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-02-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你先定好進場點、停損和停利，算出來風報比不好，但你很想買。依初學的規劃方法？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "拉近停損，讓風報比變好"
+        },
+        {
+          "id": "b",
+          "text": "拉遠停利，讓風報比變好"
+        },
+        {
+          "id": "c",
+          "text": "放棄這筆，這次不進場"
+        }
+      ],
+      "answer": "c",
+      "explanation": "先決定進場點、停利、停損，風報比好才掛單；這個方法多了「放棄不進場」的選項。",
+      "source": {
+        "notes": "十 進場規劃的兩種方法",
+        "articles": [
+          "關於進場邏輯與方法的討論"
+        ],
+        "quote": "先決定進場點、停利、停損，風報比好才掛單"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-02-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你要把一筆規劃貼到群組給群主看。依筆記，規劃上要寫什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "只寫進場價和幣種就好"
+        },
+        {
+          "id": "b",
+          "text": "寫你覺得最高會漲到哪"
+        },
+        {
+          "id": "c",
+          "text": "停損 %、停利 %、風報比"
+        }
+      ],
+      "answer": "c",
+      "explanation": "貼規劃時寫上停損 %、停利 %、風報比，例如「進場 100、停損 90（10%）、停利 125（25%）、風報比 2.5」。",
+      "source": {
+        "notes": "十 交易紀錄要記什麼",
+        "articles": [
+          "布大交易紀錄之項目與檢討示範",
+          "規劃練習時的建議"
+        ],
+        "quote": "貼規劃時寫上停損 %、停利 %、風報比"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-02-q5",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "小林的交易紀錄只記了進場價和出場價，檢討時完全想不起當初為什麼買。他漏記了什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "執行的策略和當下的情境"
+        },
+        {
+          "id": "b",
+          "text": "當天的新聞和利多消息"
+        },
+        {
+          "id": "c",
+          "text": "群組裡其他人的看法"
+        }
+      ],
+      "answer": "a",
+      "explanation": "交易紀錄要記：日期時間、商品、使用金額、預計目標價、停損價、執行的策略、當下的情境描述（非買不可？買了是否後悔？），出場後再記一次。",
+      "source": {
+        "notes": "十 交易紀錄要記什麼",
+        "articles": [
+          "布大交易紀錄之項目與檢討示範"
+        ],
+        "quote": "執行的策略、當下的情境描述（非買不可？買了是否後悔？）"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L3-02-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "阿德大賺一筆後，覺得方法已經證明無敵，開始改框架、放大部位。依群主始終如一的流程，問題在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "賺得還不夠多，應該更積極"
+        },
+        {
+          "id": "b",
+          "text": "大賺應承認是運氣，框架要固定"
+        },
+        {
+          "id": "c",
+          "text": "停損放太近，應該再放寬一點"
+        }
+      ],
+      "answer": "b",
+      "explanation": "群主的流程最後一步：賺到大錢承認只是運氣，固定框架等運氣上門。",
+      "source": {
+        "notes": "一 12",
+        "articles": [
+          "一直在做同樣的交易行為"
+        ],
+        "quote": "賺到大錢承認只是運氣，固定框架等運氣上門"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-02-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "筆記說，交易要預測的是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "預測型態，不預測點位"
+        },
+        {
+          "id": "b",
+          "text": "預測消息什麼時候出來"
+        },
+        {
+          "id": "c",
+          "text": "預測最高點和最低點"
+        }
+      ],
+      "answer": "a",
+      "explanation": "不預測點位，預測型態：不是猜高低點，而是在多頭格局下，判斷修正結束後會出現下一波起漲。",
+      "source": {
+        "notes": "一 整體交易系統",
+        "articles": [
+          "20230804-8 MKR"
+        ],
+        "quote": "不是猜高低點，而是在多頭格局下，判斷修正結束後會出現下一波起漲"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-02-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "你找到一個自己做得很順的球種，但最近盤勢一變，你就想跟著換策略。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "盤勢變了，策略當然要換"
+        },
+        {
+          "id": "b",
+          "text": "固定下來，等同樣的圖形"
+        },
+        {
+          "id": "c",
+          "text": "每種盤勢各配一套策略"
+        }
+      ],
+      "answer": "b",
+      "explanation": "重複做一樣的事：找到自己的「球種」後就固定下來，等同樣的圖形出現，做同樣的行為；找到後就不要隨盤勢換策略。",
+      "source": {
+        "notes": "一 整體交易系統",
+        "articles": [
+          "20230525 限時QA"
+        ],
+        "quote": "找到後就不要隨盤勢換策略"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

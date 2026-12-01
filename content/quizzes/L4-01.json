@@ -1,0 +1,266 @@
+{
+  "lessonId": "L4-01",
+  "title": "送分題",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L4-01-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "「後高無法過前高」：再次攻擊卻過不了前高。依筆記，多單該怎麼處理？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "加碼等下一次攻擊"
+        },
+        {
+          "id": "b",
+          "text": "抱著，直到碰停損"
+        },
+        {
+          "id": "c",
+          "text": "以保本出場為宜"
+        }
+      ],
+      "answer": "c",
+      "explanation": "後高無法過前高：再次攻擊無法過高，多單以保本出場為宜。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230520-22 Mask"
+        ],
+        "quote": "再次攻擊無法過高，多單以保本出場為宜"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L4-01-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "附圖是群主貼的 OP 4 小時圖（〈20230418 OP 4h回撤均線〉，群主說「這圖我超愛」）。「4H 回撤均線」為什麼被群主稱為送分題？",
+      "image": "P_a1_20_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "輸只輸一點點，運氣好直接過高"
+        },
+        {
+          "id": "b",
+          "text": "這種型態不需要另外設停損"
+        },
+        {
+          "id": "c",
+          "text": "回撤均線之後，一定會過前高"
+        }
+      ],
+      "answer": "a",
+      "explanation": "4H 回撤均線（OP）：輸只輸一點點，運氣好直接過高。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230418 OP"
+        ],
+        "quote": "輸只輸一點點，運氣好直接過高"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "imageRole": "illustration"
+    },
+    {
+      "id": "L4-01-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "利空消息出來了，但價格連前低都沒有跌破。依筆記（Woo 型），接下來？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "利空就是利空，趕快先賣"
+        },
+        {
+          "id": "b",
+          "text": "再不破，就會被軋上去"
+        },
+        {
+          "id": "c",
+          "text": "等它跌破前低再進場買"
+        }
+      ],
+      "answer": "b",
+      "explanation": "利空卻不破前低：利空出來連前低都沒破，再不破就會被軋上去；跟 2023 年 3 月銀行倒閉、USDC 脫鉤那天的分 K 走勢一樣。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230524 Woo送分題"
+        ],
+        "quote": "利空出來連前低都沒破，再不破就會被軋上去"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L4-01-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你注意到某標的已經長時間壓縮（VCP），走到了尾聲。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "會一直盤下去，不用理它"
+        },
+        {
+          "id": "b",
+          "text": "方向快出來了，先別亂猜"
+        },
+        {
+          "id": "c",
+          "text": "壓縮代表沒人要，快要跌了"
+        }
+      ],
+      "answer": "b",
+      "explanation": "VCP 壓縮：長時間壓縮到尾聲後，方向快出來了；空軍先陣亡，接著換追高的多軍陣亡。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230807 YGG"
+        ],
+        "quote": "長時間壓縮到尾聲後，方向快出來了"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L4-01-q5",
+      "type": "predict",
+      "role": "backup",
+      "prompt": "群主提醒某個圖形要「記一下」：型態加上 K 棒的組合拳出現了。依原文，接下來高機率會？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "突破平台，準備噴出"
+        },
+        {
+          "id": "b",
+          "text": "破底"
+        },
+        {
+          "id": "c",
+          "text": "繼續橫盤很久"
+        }
+      ],
+      "answer": "b",
+      "explanation": "高機率破底圖：型態加 K 棒組合拳後就是破底；有多單的準備停損，沒單的不要硬撈底。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230629 Wave"
+        ],
+        "quote": "型態加 K 棒組合拳後就是破底"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L4-01-q6",
+      "type": "compare",
+      "role": "main",
+      "prompt": "群主說「專做這種走勢也能財富自由」。這類送分題，台股和幣圈出現的頻率差多少？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "兩邊出現的頻率其實差不多"
+        },
+        {
+          "id": "b",
+          "text": "台股比較多，幣圈反而很少見"
+        },
+        {
+          "id": "c",
+          "text": "台股一兩個月一隻，幣圈一兩週"
+        }
+      ],
+      "answer": "c",
+      "explanation": "台股可能一、兩個月才有一隻，幣圈一、兩週就有一隻，但多數人連一兩天都忍不住。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230524 Arpa"
+        ],
+        "quote": "台股可能一、兩個月才有一隻，幣圈一、兩週就有一隻"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L4-01-q7",
+      "type": "predict",
+      "role": "main",
+      "prompt": "VCP 壓縮走到尾聲、方向快出來時，依筆記通常誰先陣亡？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "兩邊都沒事，繼續盤整下去"
+        },
+        {
+          "id": "b",
+          "text": "空軍先陣亡，再換追高多軍"
+        },
+        {
+          "id": "c",
+          "text": "多軍先陣亡，接著再換空軍"
+        }
+      ],
+      "answer": "b",
+      "explanation": "VCP 壓縮：長時間壓縮到尾聲後，方向快出來了；空軍先陣亡，接著換追高的多軍陣亡。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230807 YGG"
+        ],
+        "quote": "空軍先陣亡，接著換追高的多軍陣亡"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L4-01-q8",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "群主說「專做送分題也能財富自由」，那為什麼多數人做不到？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "需要很大的本金"
+        },
+        {
+          "id": "b",
+          "text": "連一兩天都忍不住"
+        },
+        {
+          "id": "c",
+          "text": "送分題太難辨認"
+        }
+      ],
+      "answer": "b",
+      "explanation": "台股可能一、兩個月才有一隻，幣圈一、兩週就有一隻，但多數人連一兩天都忍不住。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230524 Arpa"
+        ],
+        "quote": "但多數人連一兩天都忍不住"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

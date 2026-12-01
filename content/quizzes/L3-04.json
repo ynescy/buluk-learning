@@ -1,0 +1,265 @@
+{
+  "lessonId": "L3-04",
+  "title": "下殺買進：為什麼有效",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-04-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "為什麼下殺買進在盤整期特別有效率？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "盤整期的利多消息比較多，好漲"
+        },
+        {
+          "id": "b",
+          "text": "大盤小跌，回原價就有大價差"
+        },
+        {
+          "id": "c",
+          "text": "盤整期大家都會搶著追高買進"
+        }
+      ],
+      "answer": "b",
+      "explanation": "盤整期要漲 20% 需要強大利多；下殺時只要 BTC 跌 5%，強勢幣回到原價就有 20% 價差。",
+      "source": {
+        "notes": "二〈為什麼在幣圈特別好用〉",
+        "articles": [
+          "「下殺、買進」這個策略在幣圈的優點特性"
+        ],
+        "quote": "下殺時只要 BTC 跌 5%，強勢幣回到原價就有 20% 價差"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-04-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，下殺買進的機會大約多久出現一次？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "平均一週左右"
+        },
+        {
+          "id": "b",
+          "text": "每天好幾次"
+        },
+        {
+          "id": "c",
+          "text": "一年才一次"
+        }
+      ],
+      "answer": "a",
+      "explanation": "每次大資金從 BTC 短時間抽出，就能再操作一次，平均一週左右就有一次機會。",
+      "source": {
+        "notes": "二〈為什麼在幣圈特別好用〉",
+        "articles": [
+          "20230706-7 ETH盤面分析"
+        ],
+        "quote": "平均一週左右就有一次機會"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-04-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你插針買進後，不到兩個小時就獲利了，你懷疑是不是運氣太好。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "運氣太好，下次不會這樣"
+        },
+        {
+          "id": "b",
+          "text": "應該抱更久才對"
+        },
+        {
+          "id": "c",
+          "text": "這正是下殺買速度快的特性"
+        }
+      ],
+      "answer": "c",
+      "explanation": "一般持單可能要 1–10 天；插針買入有時 30 分鐘到 2 小時就能獲利，對手是短線交易者。",
+      "source": {
+        "notes": "二〈為什麼在幣圈特別好用〉",
+        "articles": [
+          "「下殺、買進」這個策略在幣圈的優點特性"
+        ],
+        "quote": "插針買入有時 30 分鐘到 2 小時就能獲利"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-04-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "大盤下殺時，你的自選裡有一隻完全沒跟著跌。依筆記，這種標的？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "容易吸引資金，可能超額報酬"
+        },
+        {
+          "id": "b",
+          "text": "沒跟跌代表沒人要，先避開"
+        },
+        {
+          "id": "c",
+          "text": "等它補跌之後再買比較安全"
+        }
+      ],
+      "answer": "a",
+      "explanation": "大盤下殺時還能屹立不搖的標的，容易吸引更多資金，若不設止盈可能有超乎預期的獲利。",
+      "source": {
+        "notes": "二〈為什麼在幣圈特別好用〉",
+        "articles": [
+          "「下殺、買進」這個策略在幣圈的優點特性"
+        ],
+        "quote": "大盤下殺時還能屹立不搖的標的，容易吸引更多資金"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-04-q5",
+      "type": "predict",
+      "role": "main",
+      "prompt": "BTC 突然急殺，帶著強勢標的一起跌。等 BTC 回穩之後，強勢標的比較可能怎麼走？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "跟著一路破底"
+        },
+        {
+          "id": "b",
+          "text": "回到原價，甚至繼續上漲"
+        },
+        {
+          "id": "c",
+          "text": "要比 BTC 晚很久才回來"
+        }
+      ],
+      "answer": "b",
+      "explanation": "市場恐懼帶動強勢標的一起下跌，等 BTC 回穩，強勢標的很可能回到原價並繼續上漲。",
+      "source": {
+        "notes": "二〈為什麼在幣圈特別好用〉",
+        "articles": [
+          "「下殺、買進」這個策略在幣圈的優點特性"
+        ],
+        "quote": "等 BTC 回穩，強勢標的很可能回到原價並繼續上漲"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-04-q6",
+      "type": "compare",
+      "role": "main",
+      "prompt": "多頭和熊市，下殺買的上車方式有什麼不同？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "熊市完全不能用下殺買進"
+        },
+        {
+          "id": "b",
+          "text": "多頭追突破，熊市才用下殺買"
+        },
+        {
+          "id": "c",
+          "text": "一樣，差在波動延續和追價意願"
+        }
+      ],
+      "answer": "c",
+      "explanation": "多頭和熊市的上車方式一樣，差別只在波動的延續性和市場追價意願。但下殺買的前提仍是標的「趨勢上」。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "近期做強勢標的下殺固定R策略的原因"
+        ],
+        "quote": "多頭和熊市的上車方式一樣，差別只在波動的延續性和市場追價意願"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L3-04-q7",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "大盤今天沒什麼事，但你自選裡的一隻幣突然自己大跌。依筆記，要不要接？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不要接，多半是它出問題"
+        },
+        {
+          "id": "b",
+          "text": "跌越多越好，分批往下接住"
+        },
+        {
+          "id": "c",
+          "text": "便宜了，正好下殺買進"
+        }
+      ],
+      "answer": "a",
+      "explanation": "要大盤帶下來才買：大盤沒事、標的自己突然下殺，通常是它本身出了問題，不要接。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "大盤殺盤與標的之間的關係"
+        ],
+        "quote": "大盤沒事、標的自己突然下殺，通常是它本身出了問題，不要接"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-04-q8",
+      "type": "compare",
+      "role": "backup",
+      "prompt": "「盤整後急殺」和「創新高後下殺」，哪一種比較容易判斷誰強誰弱？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "盤整後急殺"
+        },
+        {
+          "id": "b",
+          "text": "兩種一樣容易判斷"
+        },
+        {
+          "id": "c",
+          "text": "創新高後下殺"
+        }
+      ],
+      "answer": "a",
+      "explanation": "盤整後突然急殺時大家會一起跌，誰扛得住一目了然；創新高後的下殺則不準，因為沒跟著漲的標的本來就不一定會跟著跌。",
+      "source": {
+        "notes": "二〈操作重點〉",
+        "articles": [
+          "相比過高後下殺，盤整後急殺較好判斷強弱勢"
+        ],
+        "quote": "盤整後突然急殺時大家會一起跌，誰扛得住一目了然"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

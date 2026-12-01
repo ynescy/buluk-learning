@@ -1,0 +1,235 @@
+{
+  "lessonId": "L2-02",
+  "title": "連敗與連勝時怎麼辦",
+  "passScore": null,
+  "questions": [
+    {
+      "id": "L2-02-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "連敗的時候，筆記說資金應該怎麼處理？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "加大一點，一次把它拼回來"
+        },
+        {
+          "id": "b",
+          "text": "維持不變，相信長期機率"
+        },
+        {
+          "id": "c",
+          "text": "越縮越小，並提出之前的獲利"
+        }
+      ],
+      "answer": "c",
+      "explanation": "連敗時資金越縮越小，並把之前獲利的部分提出來，避免一個腦衝把投入的錢輸光。",
+      "source": {
+        "notes": "六〈R 與資金控管〉連敗時",
+        "articles": [
+          "市場與交易觀念分享",
+          "關於布大200U挑戰的快速獲利"
+        ],
+        "quote": "資金越縮越小，並把之前獲利的部分提出來"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L2-02-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，所有讓人情緒崩潰的交易，關鍵都出在哪裡？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "資金控管出了問題"
+        },
+        {
+          "id": "b",
+          "text": "技術分析學得不夠"
+        },
+        {
+          "id": "c",
+          "text": "標的選錯了"
+        }
+      ],
+      "answer": "a",
+      "explanation": "情緒穩定來自良好的資金控管。所有讓人情緒崩潰的交易，關鍵都在資金控管出了問題。",
+      "source": {
+        "notes": "六〈R 與資金控管〉",
+        "articles": [
+          "做交易，情緒穩定來自於「良好資金控管」"
+        ],
+        "quote": "所有讓人情緒崩潰的交易，關鍵都在資金控管出了問題"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L2-02-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你原本一次虧 1,000 美元，每次都心痛到睡不著。依筆記該怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "縮小到不會痛的金額"
+        },
+        {
+          "id": "b",
+          "text": "先不設停損，跌了不賣"
+        },
+        {
+          "id": "c",
+          "text": "停損放遠一點，就不會常虧"
+        }
+      ],
+      "answer": "a",
+      "explanation": "怕輸錢就縮小金額：原本一次輸 1000 美元會痛，就改成 100 美元。",
+      "source": {
+        "notes": "十 怕輸錢就縮小金額",
+        "articles": [
+          "20230525 限時QA"
+        ],
+        "quote": "原本一次輸 1000 美元會痛，就改成 100 美元"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L2-02-q5",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "小華連續大賠，心態已經崩了。他決定每天盯盤，找機會一口氣扳回來。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "換一隻標的轉換手氣"
+        },
+        {
+          "id": "b",
+          "text": "該暫停交易至少一個月"
+        },
+        {
+          "id": "c",
+          "text": "盯得不夠久，要更專注"
+        }
+      ],
+      "answer": "b",
+      "explanation": "心態崩潰時，先暫停交易至少一個月，不看盤、不看直播；生活不是只有交易。",
+      "source": {
+        "notes": "十 心態崩潰時",
+        "articles": [
+          "20230715週末QA"
+        ],
+        "quote": "先暫停交易至少一個月，不看盤、不看直播"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L2-02-q6",
+      "type": "compare",
+      "role": "main",
+      "prompt": "想試一個新的型態時，和平常的單相比，下單金額該怎麼抓？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "先加倍下單，比較快驗證"
+        },
+        {
+          "id": "b",
+          "text": "跟平常一樣，結果才準確"
+        },
+        {
+          "id": "c",
+          "text": "縮到平常的 1/5 到 1/10"
+        }
+      ],
+      "answer": "c",
+      "explanation": "想解綁試新型態時，用平常 1/5 到 1/10 的金額，留在市場體驗脈動。",
+      "source": {
+        "notes": "十 想解綁試新型態時",
+        "articles": [
+          "20230525 限時QA"
+        ],
+        "quote": "用平常 1/5 到 1/10 的金額，留在市場體驗脈動"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L2-02-q7",
+      "type": "scenario",
+      "role": "main",
+      "counterintuitive": true,
+      "prompt": "你發現分批掛單時，獲利的單常常沒接滿，虧損的單卻都接滿了，覺得方法有問題，想馬上改。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "方法有問題，馬上改掉"
+        },
+        {
+          "id": "b",
+          "text": "次數夠多會回歸平均"
+        },
+        {
+          "id": "c",
+          "text": "以後都一次把單全部掛滿"
+        }
+      ],
+      "answer": "b",
+      "explanation": "交易次數夠多，變數會回歸平均：分批掛單時，獲利單常常沒接滿、虧損單卻接滿，做到一千筆後再討論。",
+      "source": {
+        "notes": "十 交易次數夠多，變數會回歸平均",
+        "articles": [
+          "20230525 限時QA"
+        ],
+        "quote": "分批掛單時，獲利單常常沒接滿、虧損單卻接滿，做到一千筆後再討論"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L2-02-q4",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "你連贏了好幾筆，接著出現一筆虧損。依筆記，下一步？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "照原本的金額繼續做"
+        },
+        {
+          "id": "b",
+          "text": "加碼，把這筆賺回來"
+        },
+        {
+          "id": "c",
+          "text": "停手，或降低金額"
+        }
+      ],
+      "answer": "c",
+      "explanation": "連贏後出現虧損就停手或降金額。",
+      "source": {
+        "notes": "六〈R 與資金控管〉連敗時",
+        "articles": [
+          "市場與交易觀念分享",
+          "關於布大200U挑戰的快速獲利"
+        ],
+        "quote": "連贏後出現虧損就停手或降金額"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    }
+  ],
+  "gate": "complete"
+}

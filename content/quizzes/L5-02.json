@@ -1,0 +1,266 @@
+{
+  "lessonId": "L5-02",
+  "title": "加碼守則與 333",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L5-02-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "加碼守則 333 的「前兩個 3」指的是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每漲三成就加碼一次，最多三次"
+        },
+        {
+          "id": "b",
+          "text": "加碼價位降低三成、倉位減少三成"
+        },
+        {
+          "id": "c",
+          "text": "停損放寬三成、槓桿提高三成"
+        }
+      ],
+      "answer": "b",
+      "explanation": "預設加碼價位降低三成、加碼倉位減少三成；前兩個 3 是為了防止 FOMO 追價。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "布大常用的加碼守則333"
+        ],
+        "quote": "預設加碼價位降低三成、加碼倉位減少三成"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L5-02-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "每一次加碼的價位，跟上一次比要怎麼排？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "跟上一次一樣，價位固定"
+        },
+        {
+          "id": "b",
+          "text": "要比上一次低，成本才會降"
+        },
+        {
+          "id": "c",
+          "text": "要比上一次加碼的價位高"
+        }
+      ],
+      "answer": "c",
+      "explanation": "只用獲利加碼，每次加碼價位都要比上一次高（反之就是攤平）。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "加碼時倉位跟點位如何配置"
+        ],
+        "quote": "每次加碼價位都要比上一次高（反之就是攤平）"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L5-02-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你加碼後，這張單的最高未實現獲利是 100 萬，現在拉回到只剩 70 萬。依 333 的第三個 3？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "考慮是否觸價出場，收下獲利"
+        },
+        {
+          "id": "b",
+          "text": "再加碼一次，把獲利拉回來"
+        },
+        {
+          "id": "c",
+          "text": "回吐很正常，抱到原始停損"
+        }
+      ],
+      "answer": "a",
+      "explanation": "加碼後最高未實現獲利回吐三成時，考慮是否觸價出場；第三個 3 防止獲利大幅回吐導致心態崩潰。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "布大常用的加碼守則333"
+        ],
+        "quote": "加碼後最高未實現獲利回吐三成時，考慮是否觸價出場"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L5-02-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你的強勢標的多單有獲利，型態也不錯，但此刻大盤正在領跌。你想加碼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "大盤領跌時，標的再強也不加"
+        },
+        {
+          "id": "b",
+          "text": "標的夠強就好，照樣可以加"
+        },
+        {
+          "id": "c",
+          "text": "改去加碼一筆大盤的空單"
+        }
+      ],
+      "answer": "a",
+      "explanation": "加碼者也要判斷大盤此刻的狀態；大盤領跌時，標的再強也不該加碼。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "加碼的細節"
+        ],
+        "quote": "大盤領跌時，標的再強也不該加碼"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L5-02-q5",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "某群友加碼後，只看「新加的那一筆」賺賠，覺得每筆都賺所以很安心。依守則，問題在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "應該只看第一筆基本單的損益"
+        },
+        {
+          "id": "b",
+          "text": "沒問題，分開看比較清楚"
+        },
+        {
+          "id": "c",
+          "text": "加碼後要看總成本，不要拆開看"
+        }
+      ],
+      "answer": "c",
+      "explanation": "加碼的基本守則之一：加碼後要看總成本，不要拆開看損益。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "關於加碼所知"
+        ],
+        "quote": "加碼後要看總成本，不要拆開看損益"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L5-02-q6",
+      "type": "compare",
+      "role": "main",
+      "prompt": "加碼時機有兩種想法：「每漲 5% 就加一筆」和「看型態再加」。依筆記哪個對？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每漲固定 %，就加一筆"
+        },
+        {
+          "id": "b",
+          "text": "看型態加碼，不看漲幾 %"
+        },
+        {
+          "id": "c",
+          "text": "兩種都行，看個人習慣"
+        }
+      ],
+      "answer": "b",
+      "explanation": "加碼的基本守則：用型態加碼，不要用「每漲幾 % 加多少」的方式。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "關於加碼所知"
+        ],
+        "quote": "用型態加碼，不要用「每漲幾 % 加多少」的方式"
+      },
+      "reviewCard": 6,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L5-02-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "「點位不好不能加、點位過了不能追」說的是加碼的哪件事？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損要怎麼往上調"
+        },
+        {
+          "id": "b",
+          "text": "加碼點位的基本守則"
+        },
+        {
+          "id": "c",
+          "text": "加碼前要先算總成本"
+        }
+      ],
+      "answer": "b",
+      "explanation": "加碼的基本守則：點位不好不能加、點位過了不能追；加碼後一定上調停損。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "關於加碼所知"
+        ],
+        "quote": "點位不好不能加、點位過了不能追"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L5-02-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "你想等回測再加碼，結果行情一直沒回來，你抱著越抱越不安。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "回測再加，才是穩健做法"
+        },
+        {
+          "id": "b",
+          "text": "加碼要在第一時間立刻拉開"
+        },
+        {
+          "id": "c",
+          "text": "沒回測就該放棄這張單"
+        }
+      ],
+      "answer": "b",
+      "explanation": "加碼要在第一時間立刻拉開，等回測再加會拖長持倉時間、讓心態不穩。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "加碼的細節"
+        ],
+        "quote": "等回測再加會拖長持倉時間、讓心態不穩"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "lessonId": "L2-05",
+  "title": "跟自己比、不跟單",
+  "passScore": null,
+  "questions": [
+    {
+      "id": "L2-05-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "看到有人分享「每發必中」的成績，筆記說通常是怎麼回事？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "他是真正的高手"
+        },
+        {
+          "id": "b",
+          "text": "他有內線消息"
+        },
+        {
+          "id": "c",
+          "text": "只貼了贏的單"
+        }
+      ],
+      "answer": "c",
+      "explanation": "市場沒有百分之百的勝率。分享出來的好成績也都有停損單；看到每發必中的，通常只是只貼贏的單。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "接受市場沒有百分百的勝率…"
+        ],
+        "quote": "看到每發必中的，通常只是只貼贏的單"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L2-05-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "「穩定獲利」這四個字，筆記怎麼看？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "新手一開始就該追求的"
+        },
+        {
+          "id": "b",
+          "text": "害死很多人，風險獲利並存"
+        },
+        {
+          "id": "c",
+          "text": "是交易最終要追求的目標"
+        }
+      ],
+      "answer": "b",
+      "explanation": "「穩定獲利」這四個字害死很多人：風險和獲利並存。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "風險與獲利就是並存"
+        ],
+        "quote": "「穩定獲利」這四個字害死很多人"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L2-05-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "群組有人這一波大賺，你的策略卻完全沒吃到，覺得很失落。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "先看策略事前抓得到嗎"
+        },
+        {
+          "id": "b",
+          "text": "改學他的方法，跟著做"
+        },
+        {
+          "id": "c",
+          "text": "下一波加倍金額追回來"
+        }
+      ],
+      "answer": "a",
+      "explanation": "回頭檢查自己的策略能不能在事前找到那隻飆股；如果你的策略本來就吃不到，就不需要因為別人大賺而失落。",
+      "source": {
+        "notes": "十 覆盤找飆股",
+        "articles": [
+          "20230525作業練習覆盤ARPA"
+        ],
+        "quote": "如果你的策略本來就吃不到，就不需要因為別人大賺而失落"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L2-05-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你開始跟某位高手的單，前三筆都虧，你開始懷疑他。依筆記，這是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "他實力不行，換人跟"
+        },
+        {
+          "id": "b",
+          "text": "跟單本來就跟不出績效"
+        },
+        {
+          "id": "c",
+          "text": "加大金額，把它攤回來"
+        }
+      ],
+      "answer": "b",
+      "explanation": "跟單跟不出一樣的績效——連續跟到幾筆虧損就會懷疑，一開始跟到大單又容易全壓。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉不要跟單",
+        "articles": [
+          "跟單與有時間壓力…"
+        ],
+        "quote": "跟單跟不出一樣的績效"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L2-05-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "筆記說，本業、投資、投機各自負責什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "本業賺生存、投資賺時間、投機提早退休"
+        },
+        {
+          "id": "b",
+          "text": "本業賺時間、投資賺生存、投機賺大錢"
+        },
+        {
+          "id": "c",
+          "text": "三者都是為了快速致富"
+        }
+      ],
+      "answer": "a",
+      "explanation": "本業顧好、賺好生存；投資做好、賺好時間；投機偶爾賺到、提早一點退休。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "風險與獲利就是並存"
+        ],
+        "quote": "本業顧好、賺好生存；投資做好、賺好時間；投機偶爾賺到、提早一點退休"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L2-05-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "小王這一波賺了很多，但他一直跟別人比誰賺得多，下次崩跌時捨不得離場，全部吐回去。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "槓桿太低，賺得不夠多"
+        },
+        {
+          "id": "b",
+          "text": "沒有加碼，獲利放不大"
+        },
+        {
+          "id": "c",
+          "text": "跟別人比，沒守住財富"
+        }
+      ],
+      "answer": "c",
+      "explanation": "別人賺不賺錢與你無關，交易也不會只有這一次機會；真正厲害的是在下次崩跌前離場、守住財富。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉跟自己比",
+        "articles": [
+          "做交易是跟自己比…",
+          "做好自己的單子規劃…"
+        ],
+        "quote": "真正厲害的是在下次崩跌前離場、守住財富"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    }
+  ],
+  "gate": "complete"
+}

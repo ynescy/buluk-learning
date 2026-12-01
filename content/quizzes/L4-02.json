@@ -1,0 +1,268 @@
+{
+  "lessonId": "L4-02",
+  "title": "考古題",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L4-02-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "「下殺後彈不起來」這個考古題，比較好的進場點在哪裡？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "第一次彈起來時追"
+        },
+        {
+          "id": "b",
+          "text": "二次測底的時候"
+        },
+        {
+          "id": "c",
+          "text": "急拉的時候追進去"
+        }
+      ],
+      "answer": "b",
+      "explanation": "均線收斂前的急拉不要追多；再測底的機率高，二次測底常是不錯的進場點。",
+      "source": {
+        "notes": "八「下殺後彈不起來」考古題",
+        "articles": [
+          "20240402-4",
+          "週末日搭配考古題的勝率極高"
+        ],
+        "quote": "二次測底常是不錯的進場點"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L4-02-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，平台要具備什麼，才有交易價值？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "要有波動才有價值"
+        },
+        {
+          "id": "b",
+          "text": "越安靜、越沒波動越好"
+        },
+        {
+          "id": "c",
+          "text": "測試次數越多越好"
+        }
+      ],
+      "answer": "a",
+      "explanation": "平台要有波動才有交易價值，死水般的平台只是在等不知何時的發動。",
+      "source": {
+        "notes": "八 平台的思考",
+        "articles": [
+          "關於平台支撐的思考",
+          "平台的送分題"
+        ],
+        "quote": "平台要有波動才有交易價值"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L4-02-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你撈到了針底，但價格拉上來一段後，卡在離針底約 10% 的半山腰不動。依週末考古題？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "加碼攤低，等它再上去"
+        },
+        {
+          "id": "b",
+          "text": "繼續等它回到針底"
+        },
+        {
+          "id": "c",
+          "text": "考慮保本出場，不卡山腰"
+        }
+      ],
+      "answer": "c",
+      "explanation": "進場點離針底接近 10% 時，考慮保本出場，不要卡在半山腰。",
+      "source": {
+        "notes": "八 週末考古題四步驟",
+        "articles": [
+          "週末日搭配考古題的勝率極高"
+        ],
+        "quote": "進場點離針底接近 10% 時，考慮保本出場，不要卡在半山腰"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L4-02-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你看到一個平台支撐，第一個念頭是「撐住就會噴」。群主現在看到平台會先想什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "如果破了，會不會一路下去"
+        },
+        {
+          "id": "b",
+          "text": "測越多次越穩，可以重倉"
+        },
+        {
+          "id": "c",
+          "text": "平台就是支撐，先買再說"
+        }
+      ],
+      "answer": "a",
+      "explanation": "以前看到平台支撐會幻想噴出，現在會先想「如果破了是不是會一路下去」。",
+      "source": {
+        "notes": "八 平台的思考",
+        "articles": [
+          "關於平台支撐的思考"
+        ],
+        "quote": "現在會先想「如果破了是不是會一路下去」"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L4-02-q5",
+      "type": "illustrated",
+      "role": "main",
+      "prompt": "這張週末的 ETH 5 分 K 出自〈週末日搭配考古題的勝率極高〉。群友問：「紅框（B）的進場邏輯是什麼？」依原文，群主怎麼回答？",
+      "image": "C_a3_149_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "等均線黃金交叉，確認轉多"
+        },
+        {
+          "id": "b",
+          "text": "看風報比，用前低、前針估停損"
+        },
+        {
+          "id": "c",
+          "text": "急拉突破之後，追進去"
+        }
+      ],
+      "answer": "b",
+      "explanation": "原文：「風報比，我以『前低、前針』當作停損估價。」這也呼應週末考古題第二步：再測低機率高，猜破或不破前低二選一。",
+      "source": {
+        "notes": "八 週末考古題四步驟（HTML 原文）",
+        "articles": [
+          "週末日搭配考古題的勝率極高"
+        ],
+        "quote": "風報比，我以「前低、前針」當作停損估價"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "imageRole": "illustration"
+    },
+    {
+      "id": "L4-02-q6",
+      "type": "predict",
+      "role": "main",
+      "prompt": "某標的明明比大盤強，但一再測低、低點越來越低。依筆記，接下來要留意什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "比大盤強，一定能撐得住"
+        },
+        {
+          "id": "b",
+          "text": "越低越便宜，可以分批加碼"
+        },
+        {
+          "id": "c",
+          "text": "撐不住就會跳水，要尊重型態"
+        }
+      ],
+      "answer": "c",
+      "explanation": "需要留意的相似型態（TOMO、MKR）：即使比大盤強，若一再測低、越來越低，撐不住就會跳水，要尊重型態。",
+      "source": {
+        "notes": "八 需要留意的相似型態",
+        "articles": [
+          "需要留意的相似型態…"
+        ],
+        "quote": "即使比大盤強，若一再測低、越來越低，撐不住就會跳水"
+      },
+      "reviewCard": 6,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L4-02-q7",
+      "type": "compare",
+      "role": "backup",
+      "prompt": "小時 K 等級的急殺，在牛市和熊市分別常見什麼結果？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "牛市慢性下跌；熊市馬上收回"
+        },
+        {
+          "id": "b",
+          "text": "兩邊都會在幾天內收回"
+        },
+        {
+          "id": "c",
+          "text": "牛市幾天收回；熊市慢性下跌"
+        }
+      ],
+      "answer": "c",
+      "explanation": "牛市的「低成本、高報酬」型態：小時 K 等級的急殺，在多頭牛市中常是 3–5 天內就收回的好建倉機會；在空頭熊市中則會慢性下跌。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "牛市時「低成本、高報酬」的型態"
+        ],
+        "quote": "在多頭牛市中常是 3–5 天內就收回的好建倉機會；在空頭熊市中則會慢性下跌"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L4-02-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "你盯著一個死水般、完全沒波動的平台，等它發動。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "平台越久，噴得越高"
+        },
+        {
+          "id": "b",
+          "text": "只是在等不知何時的發動"
+        },
+        {
+          "id": "c",
+          "text": "越安靜越好，準備重倉"
+        }
+      ],
+      "answer": "b",
+      "explanation": "平台要有波動才有交易價值，死水般的平台只是在等不知何時的發動。",
+      "source": {
+        "notes": "八 平台的思考",
+        "articles": [
+          "關於平台支撐的思考"
+        ],
+        "quote": "死水般的平台只是在等不知何時的發動"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

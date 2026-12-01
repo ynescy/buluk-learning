@@ -1,0 +1,212 @@
+{
+  "lessonId": "L4-EXAM",
+  "title": "Lv4 升級考試",
+  "passScore": 0.8,
+  "chainsInOrder": true,
+  "questions": [
+    {
+      "id": "L4-EXAM-A1",
+      "type": "chain",
+      "chain": "A",
+      "step": 1,
+      "stage": "急拉時",
+      "role": "main",
+      "prompt": "【情境 A：週末考古題】週末，ETH 5 分 K 突然急拉，但均線還沒收斂、乖離很大。你？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "均線要交叉了，先買一點"
+        },
+        {
+          "id": "b",
+          "text": "不追多，先等它回落"
+        },
+        {
+          "id": "c",
+          "text": "急拉突破，馬上追進去"
+        }
+      ],
+      "answer": "b",
+      "explanation": "週末考古題第一步：急拉收斂均線乖離時不追多。",
+      "source": {
+        "notes": "八 週末考古題四步驟",
+        "articles": [
+          "週末日搭配考古題的勝率極高"
+        ],
+        "quote": "①急拉收斂均線乖離時不追多"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L4-EXAM-A2",
+      "type": "chain",
+      "chain": "A",
+      "step": 2,
+      "stage": "再測低",
+      "role": "main",
+      "prompt": "【情境 A】接著價格回落，準備再測前低。依考古題？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "猜破或不破前低，二選一規劃"
+        },
+        {
+          "id": "b",
+          "text": "看起來撐得住，直接重倉買進"
+        },
+        {
+          "id": "c",
+          "text": "看起來會破前低，直接先放空"
+        }
+      ],
+      "answer": "a",
+      "explanation": "週末考古題第二步：再測低機率高，猜破或不破前低二選一。",
+      "source": {
+        "notes": "八 週末考古題四步驟",
+        "articles": [
+          "週末日搭配考古題的勝率極高"
+        ],
+        "quote": "②再測低機率高，猜破或不破前低二選一"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L4-EXAM-A3",
+      "type": "chain",
+      "chain": "A",
+      "step": 3,
+      "stage": "為什麼是週末",
+      "role": "main",
+      "prompt": "【情境 A】事後回想：為什麼這種考古題特別適合在週末做？依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "消息最多，波動也是一週最大"
+        },
+        {
+          "id": "b",
+          "text": "大戶都休假，價格比較容易漲"
+        },
+        {
+          "id": "c",
+          "text": "多是程式和造市，區間盤整居多"
+        }
+      ],
+      "answer": "c",
+      "explanation": "週末多是程式和造市在操作，區間盤整居多，考古題的勝率較高。",
+      "source": {
+        "notes": "四 其他型態（時間性的規律）",
+        "articles": [
+          "週一、盤前…、週末日搭配考古題的勝率極高"
+        ],
+        "quote": "週末多是程式和造市在操作，區間盤整居多，考古題的勝率較高"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L4-EXAM-B1",
+      "type": "chain",
+      "chain": "B",
+      "step": 1,
+      "stage": "事件前（有單）",
+      "role": "main",
+      "prompt": "【情境 B：大事件前後】明天有可預期的大事件（例如 ETF），你手上有一筆獲利單。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "加碼押事件的方向"
+        },
+        {
+          "id": "b",
+          "text": "上調停損保護獲利"
+        },
+        {
+          "id": "c",
+          "text": "什麼都不用做"
+        }
+      ],
+      "answer": "b",
+      "explanation": "ETF 等可預期的大事件：有獲利單就上調停損保護。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "20240103-0112大盤分析"
+        ],
+        "quote": "有獲利單就上調停損保護"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L4-EXAM-B2",
+      "type": "chain",
+      "chain": "B",
+      "step": 2,
+      "stage": "事件前（空手）",
+      "role": "main",
+      "prompt": "【情境 B】你另一個帳戶是空手的，很想押一把方向。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "重倉押你看好的方向"
+        },
+        {
+          "id": "b",
+          "text": "開高槓桿押，賺得比較快"
+        },
+        {
+          "id": "c",
+          "text": "掛遠的芭樂單，或空手看戲"
+        }
+      ],
+      "answer": "c",
+      "explanation": "空手的人要嘛掛很遠的「芭樂單」等極端價格，要嘛完全空手看戲；押寶方向的部位縮到平常的 1/10。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "20240103-0112大盤分析"
+        ],
+        "quote": "空手的人要嘛掛很遠的「芭樂單」等極端價格，要嘛完全空手看戲"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L4-EXAM-B3",
+      "type": "chain",
+      "chain": "B",
+      "step": 3,
+      "stage": "事件後",
+      "role": "main",
+      "prompt": "【情境 B】結果事件當天價格沒什麼波動，兩天後一則沒人預期的消息，才造成大波動。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "很正常，大波動多來自意外"
+        },
+        {
+          "id": "b",
+          "text": "這次只是特例，不用理會"
+        },
+        {
+          "id": "c",
+          "text": "事件失效，馬上反向操作"
+        }
+      ],
+      "answer": "a",
+      "explanation": "大事件通常早已反映在價格上，會造成大波動的通常是非預期的消息。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "20240420 ETH盤面分析"
+        ],
+        "quote": "會造成大波動的通常是非預期的消息"
+      },
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "lessonId": "L5-EXAM",
+  "title": "Lv5 升級考試",
+  "passScore": 0.8,
+  "chainsInOrder": true,
+  "questions": [
+    {
+      "id": "L5-EXAM-A1",
+      "type": "chain",
+      "chain": "A",
+      "step": 1,
+      "stage": "加碼前",
+      "role": "main",
+      "prompt": "【情境 A：一張加碼單】你的基本單已經大賺，行情走出方向也有延續性。你決定加碼，第一件事？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "先精算加多少、停損調哪"
+        },
+        {
+          "id": "b",
+          "text": "先拿掉停損，給它空間"
+        },
+        {
+          "id": "c",
+          "text": "先市價加進去，免得跑掉"
+        }
+      ],
+      "answer": "a",
+      "explanation": "加碼前先精算：加在哪、加多少、加完成本變多少、停損要調到哪、不調的話能承受多少虧損、風報比是否仍符合預期。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "20231004 解籤QA",
+          "關於加碼滾倉的思考練習"
+        ],
+        "quote": "加碼前先精算"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L5-EXAM-A2",
+      "type": "chain",
+      "chain": "A",
+      "step": 2,
+      "stage": "加碼後",
+      "role": "main",
+      "prompt": "【情境 A】加碼單成交了。依加碼的基本守則，接著一定要做什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損往下放寬，避免被掃"
+        },
+        {
+          "id": "b",
+          "text": "把停損往上調，保護獲利"
+        },
+        {
+          "id": "c",
+          "text": "停損維持原位，先不要動"
+        }
+      ],
+      "answer": "b",
+      "explanation": "加碼的基本守則：加碼後一定上調停損，也要上調預計停利。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "關於加碼所知"
+        ],
+        "quote": "加碼後一定上調停損"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L5-EXAM-A3",
+      "type": "chain",
+      "chain": "A",
+      "step": 3,
+      "stage": "回吐時",
+      "role": "main",
+      "prompt": "【情境 A】行情走完一大段，加碼單收穫不錯，但價格開始轉弱、型態也變了。你？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "再加一筆，把獲利拉回"
+        },
+        {
+          "id": "b",
+          "text": "有加碼就捨得出場"
+        },
+        {
+          "id": "c",
+          "text": "抱著等它重新轉強"
+        }
+      ],
+      "answer": "b",
+      "explanation": "週末考古題第四步：有加碼就要捨得出場，不要留戀，收入口袋。",
+      "source": {
+        "notes": "八 週末考古題四步驟、六 加碼",
+        "articles": [
+          "週末日搭配考古題的勝率極高",
+          "布大常用的加碼守則333"
+        ],
+        "quote": "有加碼就要捨得出場"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L5-EXAM-B1",
+      "type": "chain",
+      "chain": "B",
+      "step": 1,
+      "stage": "要不要做空",
+      "role": "main",
+      "prompt": "【情境 B：開始練做空】你做多還常常不守停損，最近行情差，你想改練做空。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "多空一起練，學得比較快"
+        },
+        {
+          "id": "b",
+          "text": "行情差就該做空，馬上開始"
+        },
+        {
+          "id": "c",
+          "text": "先把做多做好，再想做空"
+        }
+      ],
+      "answer": "c",
+      "explanation": "學習順序：先把一隻做好再想雙引擎；先把基本單做好再想加碼；先把做多做好再想做空。",
+      "source": {
+        "notes": "六 加碼（學習順序）",
+        "articles": [
+          "布大關於交易的提醒"
+        ],
+        "quote": "先把做多做好再想做空"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L5-EXAM-B2",
+      "type": "chain",
+      "chain": "B",
+      "step": 2,
+      "stage": "找做空點",
+      "role": "main",
+      "prompt": "【情境 B】幾個月後你做多穩定了。你觀察的標的在明顯上升趨勢中，高檔帶量收出長下影線，之後卻沒創新高，反被空方吞噬。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "已經跌了，現在空太晚了"
+        },
+        {
+          "id": "b",
+          "text": "長下影線代表有撐，該做多"
+        },
+        {
+          "id": "c",
+          "text": "想放空的話，這裡風報比不錯"
+        }
+      ],
+      "answer": "c",
+      "explanation": "「只能上不能下」出現後如果無法創新高、反被空方吞噬，就要小心多方潰散；想放空的人，這裡有不錯的風報比去等吞噬後的下跌段。",
+      "source": {
+        "notes": "四「只能上不能下」",
+        "articles": [
+          "「只能上不能下」的特徵／K棒組成型態"
+        ],
+        "quote": "想放空的人，這裡有不錯的風報比去等吞噬後的下跌段"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "L5-EXAM-B3",
+      "type": "chain",
+      "chain": "B",
+      "step": 3,
+      "stage": "有獲利",
+      "role": "main",
+      "prompt": "【情境 B】空單順利獲利了，你想加碼空單，把這波吃大一點。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "空單不加碼，該停利就停利"
+        },
+        {
+          "id": "b",
+          "text": "改成抱長單，讓它跌到歸零"
+        },
+        {
+          "id": "c",
+          "text": "跌勢明確，加碼空單沒問題"
+        }
+      ],
+      "answer": "a",
+      "explanation": "空單不加碼，加碼只是把自己逼死；做空一定要停利才能把獲利收進口袋。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "20230507-08 ETH"
+        ],
+        "quote": "空單不加碼，加碼只是把自己逼死"
+      },
+      "status": "draft"
+    }
+  ]
+}

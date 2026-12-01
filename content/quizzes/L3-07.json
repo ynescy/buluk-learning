@@ -1,0 +1,299 @@
+{
+  "lessonId": "L3-07",
+  "title": "K 棒型態（一）：只能上不能下、扭轉訊號",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-07-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "群主判斷「只能上不能下」的標準是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "均線發散、乖離大、紅釘帶量"
+        },
+        {
+          "id": "b",
+          "text": "均線黃金交叉，再加上爆量"
+        },
+        {
+          "id": "c",
+          "text": "高檔出現一根長下影線就算"
+        }
+      ],
+      "answer": "a",
+      "explanation": "明顯上升趨勢中，高檔放量收出長下影線；群主的標準是均線向上發散、乖離大、紅 K 紅釘帶量，缺一不可。",
+      "source": {
+        "notes": "四〈「只能上不能下」〉",
+        "articles": [
+          "「只能上不能下」的特徵／K棒組成型態"
+        ],
+        "quote": "均線向上發散、乖離大、紅 K 紅釘帶量，缺一不可"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-07-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "日 K 止跌有兩種型態，哪一種最能快速脫離成本、最好抱？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "連續幾根小十字線"
+        },
+        {
+          "id": "b",
+          "text": "實體長紅慢慢往上爬"
+        },
+        {
+          "id": "c",
+          "text": "長下影線（釘子）"
+        }
+      ],
+      "answer": "c",
+      "explanation": "日 K 止跌的兩種型態：實體長紅抵抗，或長下影線（釘子）。釘子最能快速脫離成本、最好抱。",
+      "source": {
+        "notes": "四〈K 棒扭轉訊號〉",
+        "articles": [
+          "20230619 TOMO"
+        ],
+        "quote": "釘子最能快速脫離成本、最好抱"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-07-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "連續上漲後，高檔出現一根放量長下影線，均線發散、乖離大。很多人覺得這是高點、要跌了。依群主？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "量這麼大是出貨，趕快賣"
+        },
+        {
+          "id": "b",
+          "text": "高檔長下影線，代表要反轉"
+        },
+        {
+          "id": "c",
+          "text": "多方強勢，最好快攻創新高"
+        }
+      ],
+      "answer": "c",
+      "explanation": "這是「只能上不能下」：出現後最好多方趕快攻擊並創新高。",
+      "source": {
+        "notes": "四〈「只能上不能下」〉",
+        "articles": [
+          "「只能上不能下」的特徵"
+        ],
+        "quote": "出現後最好多方趕快攻擊並創新高"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-07-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你持有多單，出現「只能上不能下」之後，多方卻沒能創新高，反被空方吞噬。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "只是洗盤，正好再加碼"
+        },
+        {
+          "id": "b",
+          "text": "要小心多方潰散下跌"
+        },
+        {
+          "id": "c",
+          "text": "訊號還有效，繼續抱著"
+        }
+      ],
+      "answer": "b",
+      "explanation": "如果無法創新高、反被空方吞噬，就要小心多方潰散下跌。",
+      "source": {
+        "notes": "四〈「只能上不能下」〉",
+        "articles": [
+          "「只能上不能下」的特徵"
+        ],
+        "quote": "如果無法創新高、反被空方吞噬，就要小心多方潰散下跌"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-07-q5",
+      "type": "chart",
+      "role": "main",
+      "prompt": "這張 ETH 15 分 K 出自〈「K棒扭轉」的組合訊號〉，群主貼圖時說「扭轉 K 開始出現了」，黃框是群主在圖上框起來的地方。依原文，這次出現了哪些扭轉現象？",
+      "image": "C_a1_10_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "均線黃金交叉，量縮慢慢整理"
+        },
+        {
+          "id": "b",
+          "text": "夠長的紅 K 帶量，破底後 V 轉"
+        },
+        {
+          "id": "c",
+          "text": "長黑 K 帶量，一路跌破均線"
+        }
+      ],
+      "answer": "b",
+      "explanation": "K 棒扭轉的訊號：夠長的 K 棒最好帶量；夠長的影線；破底後 V 轉回去，之後做多的防守點就好設定。",
+      "source": {
+        "notes": "四〈K 棒扭轉訊號〉",
+        "articles": [
+          "「K棒扭轉」的組合訊號"
+        ],
+        "quote": "破底後 V 轉回去，之後做多的防守點就好設定"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "imageRole": "evidence"
+    },
+    {
+      "id": "L3-07-q6",
+      "type": "compare",
+      "role": "backup",
+      "prompt": "把一根長 K 棒的高低點切成四等分來設計多單，停損和目標怎麼抓？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "損 1 份，換 3 份"
+        },
+        {
+          "id": "b",
+          "text": "損 2 份，換 2 份"
+        },
+        {
+          "id": "c",
+          "text": "損 3 份，換 1 份"
+        }
+      ],
+      "answer": "a",
+      "explanation": "長 K 棒切四等分：做多用損 1 份換 3 份，做空反之，盈虧比 1:3 很好設計。",
+      "source": {
+        "notes": "四〈其他型態〉",
+        "articles": [
+          "202306013 LINA規劃說明"
+        ],
+        "quote": "做多用損 1 份換 3 份"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L3-07-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "K 棒扭轉的訊號裡，想看到夠長的上下影線，前提是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "均線先黃金交叉"
+        },
+        {
+          "id": "b",
+          "text": "先有夠長的 K 棒"
+        },
+        {
+          "id": "c",
+          "text": "成交量先縮到最小"
+        }
+      ],
+      "answer": "b",
+      "explanation": "夠長的上下影線，前提是先有夠長的 K 棒（殺得夠深才會出現長釘）。",
+      "source": {
+        "notes": "四〈K 棒扭轉訊號〉",
+        "articles": [
+          "「K棒扭轉」的組合訊號"
+        ],
+        "quote": "殺得夠深才會出現長釘"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-07-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "上升趨勢裡出現一根長下影線，你覺得「長下影線就是要漲」，馬上做多。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "沒錯，長下影線就該做多"
+        },
+        {
+          "id": "b",
+          "text": "長下影線都是假訊號，該放空"
+        },
+        {
+          "id": "c",
+          "text": "要看出現的位置和後續跡象"
+        }
+      ],
+      "answer": "c",
+      "explanation": "不是每根長下影線都代表該做多，要看出現的位置和後續跡象。",
+      "source": {
+        "notes": "四「只能上不能下」",
+        "articles": [
+          "「只能上不能下」的特徵／K棒組成型態"
+        ],
+        "quote": "不是每根長下影線都代表該做多，要看出現的位置和後續跡象"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "type": "chart",
+      "role": "main",
+      "image": "P_a2_59_01.webp",
+      "imageRole": "evidence",
+      "prompt": "這張 INJ 4 小時圖出自〈202402 INJ盤面分析〉，兩個藍框是群主框的。群主說其中一處是「單根長下影線又帶實體紅，是買到低點的人的最愛」。是哪一個框？",
+      "options": [
+        {
+          "id": "a",
+          "text": "左邊的藍框"
+        },
+        {
+          "id": "b",
+          "text": "兩個框都是"
+        },
+        {
+          "id": "c",
+          "text": "右邊的藍框"
+        }
+      ],
+      "answer": "c",
+      "explanation": "右邊藍框是單根長下影線、實體是紅的；群主說這種抱起來輕輕鬆鬆，停損只要設跌破即可。原文另外提到：4 小時這種較長的週期，出了長紅長黑都具有一定的代表性。",
+      "source": {
+        "notes": "四 K 棒型態（HTML 原文）",
+        "articles": [
+          "202402 INJ盤面分析"
+        ],
+        "quote": "單根長下影線又帶實體紅，是買到低點的人的最愛"
+      },
+      "id": "L3-07-q9",
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

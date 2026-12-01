@@ -1,0 +1,233 @@
+{
+  "lessonId": "L1-07",
+  "title": "槓桿與資金放置",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-07-q1",
+      "type": "concept",
+      "prompt": "筆記說，在幣圈用幾倍槓桿就能舒服、穩定地做單？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "越高越好賺"
+        },
+        {
+          "id": "b",
+          "text": "20–50 倍之間"
+        },
+        {
+          "id": "c",
+          "text": "2–10 倍以內"
+        }
+      ],
+      "answer": "c",
+      "explanation": "在幣圈用 2–10 倍以內就能舒服、穩定地做單。開 50 倍時，價格跳動 2% 就爆倉。",
+      "source": {
+        "notes": "六 槓桿",
+        "articles": [
+          "幣圈用2-10倍內的槓桿…"
+        ],
+        "quote": "在幣圈用 2–10 倍以內就能舒服、穩定地做單"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-07-q2",
+      "type": "scenario",
+      "prompt": "你習慣每筆都開 20 倍槓桿。筆記建議你怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損設好就可以繼續開"
+        },
+        {
+          "id": "b",
+          "text": "超過 15 倍的單降一半"
+        },
+        {
+          "id": "c",
+          "text": "維持就好，習慣最重要"
+        }
+      ],
+      "answer": "b",
+      "explanation": "試著把超過 15 倍的單子降一半。",
+      "source": {
+        "notes": "六 槓桿",
+        "articles": [
+          "幣圈用2-10倍內的槓桿…"
+        ],
+        "quote": "試著把超過 15 倍的單子降一半"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-07-q3",
+      "type": "concept",
+      "prompt": "為什麼交易所只放部分資金？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "留現金，方便隨時加碼"
+        },
+        {
+          "id": "b",
+          "text": "分散放，手續費比較低"
+        },
+        {
+          "id": "c",
+          "text": "怕交易所不給出金或鎖帳"
+        }
+      ],
+      "answer": "c",
+      "explanation": "交易所一旦不給出金或鎖帳戶，資金控管再好也沒用。",
+      "source": {
+        "notes": "六 交易所只放部分資金",
+        "articles": [
+          "市場與交易觀念分享",
+          "類網格的無腦進出"
+        ],
+        "quote": "交易所一旦不給出金或鎖帳戶，資金控管再好也沒用"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-07-q4",
+      "type": "compare",
+      "prompt": "看型態做單的話，「高槓桿小倉」和「低槓桿大倉」差在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "沒差，只影響看金額的心情"
+        },
+        {
+          "id": "b",
+          "text": "低槓桿大倉，比較好賺"
+        },
+        {
+          "id": "c",
+          "text": "高槓桿小倉，風險比較大"
+        }
+      ],
+      "answer": "a",
+      "explanation": "看型態做單的話沒有差別，差別只在金額數字對心情的影響。",
+      "source": {
+        "notes": "六 高槓桿小倉 vs. 低槓桿大倉",
+        "articles": [
+          "20230715週末QA"
+        ],
+        "quote": "看型態做單的話沒有差別，差別只在金額數字對心情的影響"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main",
+      "counterintuitive": true
+    },
+    {
+      "id": "L1-07-q6",
+      "type": "scenario",
+      "prompt": "你只有小資金，覺得現在隨便做做，等錢多了再認真照紀律來。筆記怎麼說？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "行為模式和大資金一樣"
+        },
+        {
+          "id": "b",
+          "text": "小資金先不用設停損"
+        },
+        {
+          "id": "c",
+          "text": "小資金可以拼一點"
+        }
+      ],
+      "answer": "a",
+      "explanation": "小資金的行為模式和大資金沒有差別；小資金的優點是下單後心情較平靜。",
+      "source": {
+        "notes": "六 小資金",
+        "articles": [
+          "幣圈小資金做法與建議金額"
+        ],
+        "quote": "行為模式和大資金沒有差別"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-07-q7",
+      "type": "diagnose",
+      "prompt": "某人開了 50 倍槓桿，價格才跳動 2% 就爆倉了。依筆記，問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "選的標的太小，波動太大"
+        },
+        {
+          "id": "b",
+          "text": "槓桿過高，2% 跳動就爆倉"
+        },
+        {
+          "id": "c",
+          "text": "那是插針，交易所在搞鬼"
+        }
+      ],
+      "answer": "b",
+      "explanation": "開 50 倍時，價格跳動 2% 就爆倉。在幣圈用 2–10 倍以內就能舒服、穩定地做單。",
+      "source": {
+        "notes": "六 槓桿",
+        "articles": [
+          "幣圈用2-10倍內的槓桿…"
+        ],
+        "quote": "開 50 倍時，價格跳動 2% 就爆倉"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-07-q5",
+      "type": "scenario",
+      "prompt": "大殺盤來了。依筆記，哪種人不會陣亡？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "開高槓桿、又沒設停損的人"
+        },
+        {
+          "id": "b",
+          "text": "把資金全放在交易所的人"
+        },
+        {
+          "id": "c",
+          "text": "開 1–2 倍現貨，或嚴守停損"
+        }
+      ],
+      "answer": "c",
+      "explanation": "開 1–2 倍做現貨或嚴守停損的人，在大殺盤中都不會陣亡。",
+      "source": {
+        "notes": "六 槓桿",
+        "articles": [
+          "誠實面對自己…"
+        ],
+        "quote": "開 1–2 倍做現貨或嚴守停損的人，在大殺盤中都不會陣亡"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "backup"
+    }
+  ]
+}

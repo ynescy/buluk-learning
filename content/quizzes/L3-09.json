@@ -1,0 +1,267 @@
+{
+  "lessonId": "L3-09",
+  "title": "兩種策略：盤整策略與波段策略",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-09-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說的兩種策略，分別怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "兩種都是追突破，只是週期不同"
+        },
+        {
+          "id": "b",
+          "text": "波段固定 R；盤整下殺買、拼大 R"
+        },
+        {
+          "id": "c",
+          "text": "波段拼大 R；盤整下殺買、固定 R"
+        }
+      ],
+      "answer": "c",
+      "explanation": "①波段策略：在 4H、8H 找延伸波段，期待第二、三波，抱單拼大 R；②盤整策略：利用清槓桿的爆量找好進場點，下殺買、漲上去就賣、固定 R。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉兩種策略",
+        "articles": [
+          "不同行情下有其適用的策略",
+          "盤整策略跟波段策略"
+        ],
+        "quote": "利用幣圈清槓桿的爆量找好進場點，下殺買、漲上去就賣、固定 R"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-09-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，盤整大約佔金融市場多少時間？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "大約一半"
+        },
+        {
+          "id": "b",
+          "text": "大約兩成"
+        },
+        {
+          "id": "c",
+          "text": "大約八成"
+        }
+      ],
+      "answer": "c",
+      "explanation": "盤整佔金融市場約八成時間，與其完全避開，不如擁抱。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "一般人要致富要做到…"
+        ],
+        "quote": "盤整佔金融市場約八成時間"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-09-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你想用 20 點的停損，去換 200 點的獲利，覺得風報比超漂亮。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損再縮到 10 點更好"
+        },
+        {
+          "id": "b",
+          "text": "別幻想，停損要配合波動"
+        },
+        {
+          "id": "c",
+          "text": "很好，風報比有 1:10"
+        }
+      ],
+      "answer": "b",
+      "explanation": "用波動率估停損，不要幻想用 20 點停損換 200 點。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉用波動率估停損",
+        "articles": [
+          "盤整策略跟波段策略"
+        ],
+        "quote": "不要幻想用 20 點停損換 200 點"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-09-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "最近的行情不適合你用的策略。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不適合就休息"
+        },
+        {
+          "id": "b",
+          "text": "縮小週期找機會"
+        },
+        {
+          "id": "c",
+          "text": "換另一種策略硬做"
+        }
+      ],
+      "answer": "a",
+      "explanation": "行情適合自己的策略就大膽用，不適合就休息。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉兩種策略",
+        "articles": [
+          "不同行情下有其適用的策略"
+        ],
+        "quote": "行情適合自己的策略就大膽用，不適合就休息"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L3-09-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "盤整期間，筆記說要捨棄哪一組做法？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "抓第二波、抓突破"
+        },
+        {
+          "id": "b",
+          "text": "均線發散、大週期上揚"
+        },
+        {
+          "id": "c",
+          "text": "強勢比較"
+        }
+      ],
+      "answer": "a",
+      "explanation": "盤整期保留「均線發散、大週期上揚、強勢比較」，捨棄「抓第二波、抓突破」，改用小週期爆量抓反轉點。原文說明：趨勢的反轉點會在大週期出現極大 K 棒和爆量，那就不是盤整期了；所以盤整期的爆量反轉會落在小週期，幣圈以 15 分 K 特別明顯。這和「沒行情時縮小週期去找均線發散」是兩回事。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "一般人要致富要做到…"
+        ],
+        "quote": "捨棄「抓第二波、抓突破」"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-09-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "盤整期沒行情，小王把原本 4H 的做法搬到 5 分 K，想在小週期裡找均線發散的行情，沒等爆量就一直進進出出，越做越崩潰。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "選的標的不夠強，才會一直賠"
+        },
+        {
+          "id": "b",
+          "text": "盤整期改做短週期，硬找行情"
+        },
+        {
+          "id": "c",
+          "text": "停損設得太遠，每次虧太多"
+        }
+      ],
+      "answer": "b",
+      "explanation": "盤整期不要改做短週期，否則容易崩潰；把大時框縮小去找均線發散行情，群主說做了就「必死無疑」。盤整策略用小週期，是在大週期上揚的保護下，只在爆量出現時抓反轉；沒爆量就不做。",
+      "source": {
+        "notes": "五 盤整期不要改做短週期；三 方塊流",
+        "articles": [
+          "20230609、20230725、20230615-18",
+          "俄羅斯均線方塊流"
+        ],
+        "quote": "盤整期不要改做短週期"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L3-09-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "依筆記，波動率要怎麼估？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "看指標的數值就夠"
+        },
+        {
+          "id": "b",
+          "text": "用看的估算就好"
+        },
+        {
+          "id": "c",
+          "text": "一定要用公式精算"
+        }
+      ],
+      "answer": "b",
+      "explanation": "波動率用「看的」估算就好：圖形化交易重在型態判定，數據計算容易被極端 K 棒扭曲。",
+      "source": {
+        "notes": "五 均線、週期與波動率",
+        "articles": [
+          "「波動率、型態判定」"
+        ],
+        "quote": "圖形化交易重在型態判定，數據計算容易被極端 K 棒扭曲"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-09-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "市場已經死魚盤好幾週，量能壓縮到極致。依筆記，這時該怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "縮小週期找小波動"
+        },
+        {
+          "id": "b",
+          "text": "等方向確立再進場"
+        },
+        {
+          "id": "c",
+          "text": "先猜一個方向卡位"
+        }
+      ],
+      "answer": "b",
+      "explanation": "波動是賺錢的來源：量能壓縮到極致後一定會放大，方向就會出現。等方向確立再進場，省去等待也省去看錯。",
+      "source": {
+        "notes": "五 均線、週期與波動率",
+        "articles": [
+          "20230522-23 ETH盤面分析"
+        ],
+        "quote": "等方向確立再進場，省去等待也省去看錯"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

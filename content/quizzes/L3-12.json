@@ -1,0 +1,265 @@
+{
+  "lessonId": "L3-12",
+  "title": "交易紀錄與覆盤",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-12-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記建議，交易紀錄多久要檢視一次？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每 10–20 筆"
+        },
+        {
+          "id": "b",
+          "text": "做滿 100 筆再說"
+        },
+        {
+          "id": "c",
+          "text": "一年檢視一次"
+        }
+      ],
+      "answer": "a",
+      "explanation": "交易紀錄是進步最快的方式。不要等做完 100 筆才檢討，每 10–20 筆就檢視一次哪些是亂做的。",
+      "source": {
+        "notes": "十 交易紀錄是進步最快的方式",
+        "articles": [
+          "20230715週末QA",
+          "20230809 大盤分析"
+        ],
+        "quote": "每 10–20 筆就檢視一次哪些是亂做的"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-12-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，什麼時候最容易懶得覆盤？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "剛虧了一大筆錢時"
+        },
+        {
+          "id": "b",
+          "text": "連敗、連勝、沒做單時"
+        },
+        {
+          "id": "c",
+          "text": "剛開始學交易、還不熟時"
+        }
+      ],
+      "answer": "b",
+      "explanation": "每一筆都要覆盤；連敗、連勝、沒做單的時候最容易懶得覆盤。",
+      "source": {
+        "notes": "十 覆盤",
+        "articles": [
+          "交易不管做得好與不好…"
+        ],
+        "quote": "連敗、連勝、沒做單的時候最容易懶得覆盤"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-12-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "這筆你賺錢了，覺得不用覆盤。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "賺錢的單不用覆盤"
+        },
+        {
+          "id": "b",
+          "text": "每一筆都要覆盤"
+        },
+        {
+          "id": "c",
+          "text": "只有虧大錢才要覆盤"
+        }
+      ],
+      "answer": "b",
+      "explanation": "每一筆都要覆盤，不只做不好的才檢討。",
+      "source": {
+        "notes": "十 覆盤",
+        "articles": [
+          "交易不管做得好與不好…"
+        ],
+        "quote": "每一筆都要覆盤，不只做不好的才檢討"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-12-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "這個月大盤一路崩跌，你的淨值卻只是持平、沒賺到錢，你很失落。依淨值檢查法？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "算是表現好的"
+        },
+        {
+          "id": "b",
+          "text": "普通，沒什麼好說"
+        },
+        {
+          "id": "c",
+          "text": "表現差，要檢討"
+        }
+      ],
+      "answer": "a",
+      "explanation": "淨值檢查法：走勢盤整、淨值盤整，還可以；走勢噴出、淨值盤整，有問題；走勢崩跌、淨值盤整，算表現好。",
+      "source": {
+        "notes": "十 淨值檢查法",
+        "articles": [
+          "20230829 QA解籤"
+        ],
+        "quote": "走勢崩跌、淨值盤整，算表現好"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-12-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "覆盤時，下面哪個做法是筆記提醒要避免的？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "遮掉標的和價格，只看圖形"
+        },
+        {
+          "id": "b",
+          "text": "用自己的策略重演一次"
+        },
+        {
+          "id": "c",
+          "text": "調參數讓過去每筆都賺"
+        }
+      ],
+      "answer": "c",
+      "explanation": "覆盤可以把標的和價格遮掉、只看圖形，用自己的策略重演一次；切記不要覆盤成參數最佳化。",
+      "source": {
+        "notes": "十 覆盤",
+        "articles": [
+          "20240709 復盤實例"
+        ],
+        "quote": "切記不要覆盤成參數最佳化"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L3-12-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "某位群友賺錢的月份交易約 20 次，賠錢的月份約 40 次。依筆記，可以怎麼調整？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "把每個月的交易次數再加倍"
+        },
+        {
+          "id": "b",
+          "text": "賠錢的月份，要做得更積極些"
+        },
+        {
+          "id": "c",
+          "text": "把每月交易控制在 20 次左右"
+        }
+      ],
+      "answer": "c",
+      "explanation": "一百筆紀錄就能看出問題。這位群友可以試著把每月交易次數控制在 20 次。",
+      "source": {
+        "notes": "十 從對帳單看問題",
+        "articles": [
+          "布友交易紀錄分享與布大建議"
+        ],
+        "quote": "可以試著把每月交易次數控制在 20 次"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L3-12-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "群主說的「化繁為簡」是什麼做法？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "多學幾種指標，交叉確認"
+        },
+        {
+          "id": "b",
+          "text": "畫在透明片，吻合才做單"
+        },
+        {
+          "id": "c",
+          "text": "每天固定做滿三筆交易量"
+        }
+      ],
+      "answer": "b",
+      "explanation": "化繁為簡：把一個做得好的圖形畫在透明片上，99% 吻合時才做單，出手次數會減少三分之二，勝率和報酬率都會提高。",
+      "source": {
+        "notes": "十 心態與學習方法",
+        "articles": [
+          "化繁為簡"
+        ],
+        "quote": "把一個做得好的圖形畫在透明片上，99% 吻合時才做單"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-12-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "你照筆記把 1,000U 分成 5 份、每份 200U 當獨立本金練習，結果第一份輸完了。依筆記，下一步？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "馬上用第二份把它贏回來"
+        },
+        {
+          "id": "b",
+          "text": "先檢討紀錄，有結論再開下一份"
+        },
+        {
+          "id": "c",
+          "text": "剩下四份合起來，一次拼回來"
+        }
+      ],
+      "answer": "b",
+      "explanation": "練習方法：拿 1,000U 分成 5 份、每份 200U 當作獨立本金去練；第一份輸完先檢討交易紀錄，有結論再開始下一份。",
+      "source": {
+        "notes": "六 R 與資金控管",
+        "articles": [
+          "20231004 解籤QA"
+        ],
+        "quote": "第一份輸完先檢討交易紀錄，有結論再開始下一份"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

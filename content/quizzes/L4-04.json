@@ -1,0 +1,266 @@
+{
+  "lessonId": "L4-04",
+  "title": "案例研讀",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L4-04-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "依〈20230715 MKR交易檢討〉，這種「合格的虧損單」，大約要對幾次就能打平？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每一次都要對"
+        },
+        {
+          "id": "b",
+          "text": "四次中對一次"
+        },
+        {
+          "id": "c",
+          "text": "十次中對五次"
+        }
+      ],
+      "answer": "b",
+      "explanation": "規劃、執行、紀律一致，雖然賠錢仍算合格；四次中對一次就打平，連對兩三次本金就跳一階。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "20230715 MKR交易檢討"
+        ],
+        "quote": "四次中對一次就打平，連對兩三次本金就跳一階"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L4-04-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "2023/8/17 當天全網約 17 萬人爆倉。依案例，有停損又出場等三根的人，損失是多少？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "一樣爆倉"
+        },
+        {
+          "id": "b",
+          "text": "虧掉一半本金"
+        },
+        {
+          "id": "c",
+          "text": "只是 -1R"
+        }
+      ],
+      "answer": "c",
+      "explanation": "當天全網約 17 萬人爆倉；有停損又出場等三根的人，損失只是 -1R。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "嚴格紀律設定停損+出場等三根（20230817）"
+        ],
+        "quote": "有停損又出場等三根的人，損失只是 -1R"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L4-04-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "ETH 出現了這些跡象：長黑久久無法收復、高點越來越低、長紅隔天就被吞噬。依案例？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "要保守，趨勢在翻空"
+        },
+        {
+          "id": "b",
+          "text": "正在打底，可以加碼了"
+        },
+        {
+          "id": "c",
+          "text": "跌深了，可以抄底"
+        }
+      ],
+      "answer": "a",
+      "explanation": "趨勢翻空的跡象：長黑久久無法收復、高點越來越低、長紅隔天就被吞噬、短均線交叉，要保守。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "20230504、20230506、20230513-15 ETH"
+        ],
+        "quote": "長黑久久無法收復、高點越來越低、長紅隔天就被吞噬、短均線交叉，要保守"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L4-04-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你在規劃 ETH 的三種情境。哪一組符合群主的規劃？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "盤整開網格；拉上去就追；殺下去就攤平"
+        },
+        {
+          "id": "b",
+          "text": "盤整不做；拉上去找型態；殺下去等爆量"
+        },
+        {
+          "id": "c",
+          "text": "不管哪一種情境，都先進場卡位再說"
+        }
+      ],
+      "answer": "b",
+      "explanation": "規劃三種情境：盤整不做；拉上去就開始找型態；殺下去等分 K 爆量進場並快速調停損。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "20230420-21 ETH"
+        ],
+        "quote": "盤整不做；拉上去就開始找型態；殺下去等分 K 爆量進場並快速調停損"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L4-04-q5",
+      "type": "chart",
+      "role": "main",
+      "prompt": "這是〈20240402-4〉的 BTC 15 分 K，圈起來的是針底 65,600。假設你撈到了這個針底，之後約 10 根 K 棒都沒有 V 轉。依案例？",
+      "image": "P_a2_79_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "再加碼一筆，把成本攤低"
+        },
+        {
+          "id": "b",
+          "text": "抱著，撈到針底一定會彈"
+        },
+        {
+          "id": "c",
+          "text": "小賺小賠出場，等二次測底"
+        }
+      ],
+      "answer": "c",
+      "explanation": "撈到針底後 10 根 K 棒沒 V 轉，就小賺小賠出場，等二次測底再進。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "20240402-4"
+        ],
+        "quote": "撈到針底後 10 根 K 棒沒 V 轉，就小賺小賠出場，等二次測底再進"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "imageRole": "evidence"
+    },
+    {
+      "id": "L4-04-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "某群友只要看到分 K 爆量就進場，七次訊號全部都做，結果賺少賠多。依群主的點評？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不是每次爆量都做，要再篩選"
+        },
+        {
+          "id": "b",
+          "text": "應該改看日 K 的爆量"
+        },
+        {
+          "id": "c",
+          "text": "爆量高機率反轉，全做沒錯"
+        }
+      ],
+      "answer": "a",
+      "explanation": "不是每次爆量都做；以「至少 2–3 根連續黑 K」篩選，七次訊號只剩兩三筆，多半是小賺或保本。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "布友分K下殺爆量策略複盤檢討與布大點評"
+        ],
+        "quote": "不是每次爆量都做；以「至少 2–3 根連續黑 K」篩選"
+      },
+      "reviewCard": 6,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L4-04-q7",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "15 分 K 一路下跌，但 4H、日線還是多頭格局。依案例，這時怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "15 分 K 跌了，先反手做空"
+        },
+        {
+          "id": "b",
+          "text": "不管有沒有爆量，先接一點"
+        },
+        {
+          "id": "c",
+          "text": "等爆量再進，沒出現就算了"
+        }
+      ],
+      "answer": "c",
+      "explanation": "爆量急跌的等待：15 分 K 下跌，但 4H、日線多頭格局在保護；等爆量出現再進場，一次可能 5–10R；沒出現就算了。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "202403 大盤分析"
+        ],
+        "quote": "等爆量出現再進場，一次可能 5–10R；沒出現就算了"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L4-04-q8",
+      "type": "predict",
+      "role": "backup",
+      "prompt": "你在推演一次 V 轉：價格破底後彈起，但 3–5 根 K 棒內都沒創新高。依案例？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "判定 V 轉失敗，等它再測"
+        },
+        {
+          "id": "b",
+          "text": "再多等 20 根 K 棒看看"
+        },
+        {
+          "id": "c",
+          "text": "趕快追進，它快要噴了"
+        }
+      ],
+      "answer": "a",
+      "explanation": "推演 V 轉是否成功：V 轉沒在 3–5 根內創新高就判定失敗，等待再測，空手不必急著進場。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "將V轉思維應用於推演K棒發展"
+        ],
+        "quote": "V 轉沒在 3–5 根內創新高就判定失敗，等待再測，空手不必急著進場"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "lessonId": "L1-01",
+  "title": "看法不重要，做法才重要",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-01-q1",
+      "type": "concept",
+      "prompt": "筆記說，真正讓你賺錢的是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "趨勢"
+        },
+        {
+          "id": "b",
+          "text": "風報比"
+        },
+        {
+          "id": "c",
+          "text": "勝率"
+        }
+      ],
+      "answer": "a",
+      "explanation": "讓你賺錢的是趨勢，不是風報比；但再好的風報比也抵不過一次趨勢判斷錯誤又凹單。",
+      "source": {
+        "notes": "一 1",
+        "articles": [
+          "20230506 ETH盤面分析"
+        ],
+        "quote": "讓你賺錢的是趨勢，不是風報比"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-01-q2",
+      "type": "concept",
+      "prompt": "筆記說交易就是「換換看」，換的是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "用高勝率換心裡的安全感"
+        },
+        {
+          "id": "b",
+          "text": "用時間去換穩定的小獲利"
+        },
+        {
+          "id": "c",
+          "text": "用固定虧損換數倍獲利"
+        }
+      ],
+      "answer": "c",
+      "explanation": "交易就是用固定的虧損去換數倍的獲利。",
+      "source": {
+        "notes": "一 5",
+        "articles": [
+          "20230722 BCH分析規劃"
+        ],
+        "quote": "用固定的虧損去換數倍的獲利"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-01-q3",
+      "type": "scenario",
+      "prompt": "你等某標的修正到你要的價位再買，結果它沒跌到那裡就漲上去了，你沒買到。依筆記，這次算什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "失誤，應該直接追進去"
+        },
+        {
+          "id": "b",
+          "text": "錯失機會，下次掛高一點"
+        },
+        {
+          "id": "c",
+          "text": "做對了：沒進場就沒損失"
+        }
+      ],
+      "answer": "c",
+      "explanation": "看修正但沒修正到你要的價位，所以沒進場，這就是做對了；下次等到「看對＋做對」就賺錢。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "看錯+做對=…"
+        ],
+        "quote": "例如看修正但沒修正到你要的價位，所以沒進場，這就是做對了"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-01-q7",
+      "type": "compare",
+      "prompt": "下面哪一個是「做法」，而不是「看法」？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "進場前先決定停損放哪"
+        },
+        {
+          "id": "b",
+          "text": "我認為這次突破是假的"
+        },
+        {
+          "id": "c",
+          "text": "我覺得 BTC 這波會漲到新高"
+        }
+      ],
+      "answer": "a",
+      "explanation": "看法是對後市的判斷，會隨情勢改變；做法是你實際做了什麼，才決定成敗。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "看法與做法(關於APT)"
+        ],
+        "quote": "看法會隨情勢改變，做法才決定成敗"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-01-q8",
+      "type": "diagnose",
+      "prompt": "小華這次看錯了趨勢，但他覺得自己的風報比算得很好，就一直抱著不砍，最後大虧。最大的問題是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "風報比算得不夠精準"
+        },
+        {
+          "id": "b",
+          "text": "趨勢看錯，又凹單不砍"
+        },
+        {
+          "id": "c",
+          "text": "進場點位沒有抓到最低"
+        }
+      ],
+      "answer": "b",
+      "explanation": "再好的風報比，也抵不過一次趨勢判斷錯誤又凹單。",
+      "source": {
+        "notes": "一 1",
+        "articles": [
+          "20230506 ETH盤面分析"
+        ],
+        "quote": "但再好的風報比也抵不過一次趨勢判斷錯誤又凹單"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-01-q9",
+      "type": "scenario",
+      "role": "main",
+      "counterintuitive": true,
+      "prompt": "A 標的的風報比算起來有 1:5，但趨勢向下；B 標的風報比只有 1:1.5，但趨勢剛成形。依筆記，哪一個比較值得做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "A，風報比高比較划算"
+        },
+        {
+          "id": "b",
+          "text": "B，趨勢才是賺錢的關鍵"
+        },
+        {
+          "id": "c",
+          "text": "兩個都不做最安全"
+        }
+      ],
+      "answer": "b",
+      "explanation": "讓你賺錢的是趨勢，不是風報比；再好的風報比也抵不過一次趨勢判斷錯誤。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢維持型態與風報比的取捨"
+        ],
+        "quote": "只有趨勢能幫你賺錢"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L1-01-q4",
+      "type": "concept",
+      "prompt": "筆記說，進出場的關鍵在哪裡？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "怎麼抓到最精準的進場點位"
+        },
+        {
+          "id": "b",
+          "text": "進場後怎麼發現對錯、怎麼應變"
+        },
+        {
+          "id": "c",
+          "text": "怎麼預測到最高點和最低點"
+        }
+      ],
+      "answer": "b",
+      "explanation": "進出場的關鍵不在點位，而在進場後怎麼發現自己對了或錯了，以及如何應變。",
+      "source": {
+        "notes": "一 8",
+        "articles": [
+          "15分K在幣圈很好用短線判斷"
+        ],
+        "quote": "而在進場後怎麼發現自己對了或錯了，以及如何應變"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-01-q5",
+      "type": "scenario",
+      "prompt": "你買到了，方向也猜對，價格開始往你預期的方向走。依「換換看」的三種結果，這時該怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "馬上加碼，把部位放大"
+        },
+        {
+          "id": "b",
+          "text": "盡量抱住，吃大的 R 數"
+        },
+        {
+          "id": "c",
+          "text": "賺一點就趕快先出場"
+        }
+      ],
+      "answer": "b",
+      "explanation": "買到又猜對：盡可能抱住，吃越大的 R 數越好。",
+      "source": {
+        "notes": "一 5",
+        "articles": [
+          "20230722 BCH分析規劃"
+        ],
+        "quote": "買到又猜對：盡可能抱住，吃越大的 R 數越好"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-01-q6",
+      "type": "scenario",
+      "prompt": "你堅信某標的會漲，價格跌破停損了，你為了證明自己看法正確而不砍。筆記怎麼說？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "現貨不會歸零，抱著等它回來"
+        },
+        {
+          "id": "b",
+          "text": "不停損，現貨也可能腰斬"
+        },
+        {
+          "id": "c",
+          "text": "看法對最重要，時間會證明"
+        }
+      ],
+      "answer": "b",
+      "explanation": "看法會隨情勢改變，做法才決定成敗。來市場不是要證明自己是對的，而是站在趨勢對的那一邊。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "看法與做法(關於APT)"
+        ],
+        "quote": "為了證明看法正確而不停損，就算是現貨也可能腰斬"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "backup"
+    }
+  ]
+}

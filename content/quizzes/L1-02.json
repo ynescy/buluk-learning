@@ -1,0 +1,296 @@
+{
+  "lessonId": "L1-02",
+  "title": "什麼是趨勢",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-02-q1",
+      "type": "concept",
+      "prompt": "筆記說，趨勢成形至少要多少根 K 棒？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "100 根以上"
+        },
+        {
+          "id": "b",
+          "text": "30–50 根"
+        },
+        {
+          "id": "c",
+          "text": "3–5 根"
+        }
+      ],
+      "answer": "b",
+      "explanation": "趨勢成形至少要 30–50 根 K 棒；用 1H 做單，趨勢成形要 1–3 天。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢成形至少要30-50根K"
+        ],
+        "quote": "趨勢成形至少要 30–50 根 K 棒"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-02-q3",
+      "type": "concept",
+      "prompt": "筆記說，怎麼看出趨勢正在發生？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "均線出現黃金交叉"
+        },
+        {
+          "id": "b",
+          "text": "角度超過 45 度才算"
+        },
+        {
+          "id": "c",
+          "text": "價格走勢出現角度"
+        }
+      ],
+      "answer": "c",
+      "explanation": "趨勢正在發生的現象是價格走勢出現角度。不必追求幾度才算趨勢，時間軸一縮放，角度就會改變。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢正在發生的現象"
+        ],
+        "quote": "不必追求幾度才算趨勢，時間軸一縮放，角度就會改變"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-02-q4",
+      "type": "scenario",
+      "prompt": "某標的的均線發散了，但這幾天價格幾乎沒什麼波動。這算趨勢嗎？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不算，波動不足不構成趨勢"
+        },
+        {
+          "id": "b",
+          "text": "算，均線發散了就是趨勢"
+        },
+        {
+          "id": "c",
+          "text": "算，只是價格還沒開始漲"
+        }
+      ],
+      "answer": "a",
+      "explanation": "並非每個波動都能成為有效趨勢，趨勢是許多次有效波動的累積；均線發散但波動不足，也不構成趨勢。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢與波動的關係"
+        ],
+        "quote": "均線發散但波動不足，也不構成趨勢"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-02-q7",
+      "type": "predict",
+      "prompt": "某標的的均線剛開始發散，前幾天成交量溫和、穩定地增加，不是極大量。接下來比較可能出現什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "量增是主力出貨，要小心"
+        },
+        {
+          "id": "b",
+          "text": "有機會出現趨勢行情"
+        },
+        {
+          "id": "c",
+          "text": "量不夠大，趨勢出不來"
+        }
+      ],
+      "answer": "b",
+      "explanation": "均線發散前幾天若搭配成交量溫和、穩定增加（不是極大量），就有機會出現趨勢行情。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢成形初期該如何判斷"
+        ],
+        "quote": "就有機會出現趨勢行情"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-02-q8",
+      "type": "diagnose",
+      "prompt": "小王用 1H 做單，一天內停損三次，每次停損完都馬上再進場。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "1H 太慢，應改用 5 分 K"
+        },
+        {
+          "id": "b",
+          "text": "標的不夠強，該換最強那隻"
+        },
+        {
+          "id": "c",
+          "text": "停損就馬上進場，在做 K 棒"
+        }
+      ],
+      "answer": "c",
+      "explanation": "趨勢成形至少要 30–50 根 K 棒，用 1H 做單要 1–3 天；停損後馬上又進場是在「做 K 棒」，不是做趨勢。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢成形至少要30-50根K"
+        ],
+        "quote": "停損後馬上又進場是在「做 K 棒」，不是做趨勢"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-02-q9",
+      "type": "scenario",
+      "role": "main",
+      "counterintuitive": true,
+      "prompt": "某標的 4H 已經走出趨勢，第一波漲了一大段，你沒買到，覺得已經太晚了。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "後面還有第二、三波機會"
+        },
+        {
+          "id": "b",
+          "text": "已經錯過了，不要再碰"
+        },
+        {
+          "id": "c",
+          "text": "等它跌回起漲點再買"
+        }
+      ],
+      "answer": "a",
+      "explanation": "4H 走出趨勢後，第二、三波都還有幾十 % 的獲利，不用怕錯過第一波。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "4H走出趨勢第二三波以上…"
+        ],
+        "quote": "第二、三波都還有幾十 % 的獲利"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L1-02-q2",
+      "type": "scenario",
+      "prompt": "你用 1H 做單，停損後馬上又進場，又停損、又進場。筆記說你這是在做什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "只是正常的短線操作"
+        },
+        {
+          "id": "b",
+          "text": "在做 K 棒，不是做趨勢"
+        },
+        {
+          "id": "c",
+          "text": "這樣才是積極掌握趨勢"
+        }
+      ],
+      "answer": "b",
+      "explanation": "停損後馬上又進場是在「做 K 棒」，不是做趨勢。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢成形至少要30-50根K"
+        ],
+        "quote": "停損後馬上又進場是在「做 K 棒」，不是做趨勢"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-02-q5",
+      "type": "concept",
+      "prompt": "趨勢成形初期，成交量最好是什麼樣子？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "一開始就要出現極大量"
+        },
+        {
+          "id": "b",
+          "text": "溫和穩定增加，非極大量"
+        },
+        {
+          "id": "c",
+          "text": "量越小越好，越安靜越好"
+        }
+      ],
+      "answer": "b",
+      "explanation": "均線發散前幾天若搭配「成交量溫和、穩定增加（不是極大量）」，就有機會出現趨勢行情。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢成形初期該如何判斷"
+        ],
+        "quote": "成交量溫和、穩定增加（不是極大量）"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-02-q6",
+      "type": "scenario",
+      "prompt": "你這週每天掃圖，篩出來的強勢標的幾乎都是同樣那幾隻，你開始懷疑方法沒用。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "方法沒用，該換篩選方式"
+        },
+        {
+          "id": "b",
+          "text": "證明趨勢不會一下就變"
+        },
+        {
+          "id": "c",
+          "text": "選股太集中，該分散標的"
+        }
+      ],
+      "answer": "b",
+      "explanation": "趨勢不會短時間變來變去，會變來變去的只有你的帳戶。大家每天篩出來的都是那幾隻，就證明了這點。",
+      "source": {
+        "notes": "五〈趨勢的判斷〉",
+        "articles": [
+          "趨勢不會短時間變來變去"
+        ],
+        "quote": "大家每天篩出來的都是那幾隻，就證明了這點"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "backup"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "lessonId": "L3-10",
+  "title": "出場與上調停損",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-10-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，主動出場只在哪兩種時候有意義？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "虧損擴大，或看到壞消息時"
+        },
+        {
+          "id": "b",
+          "text": "群組有人喊賣，或跌破均線"
+        },
+        {
+          "id": "c",
+          "text": "漲到滿意，或久不漲讓人不耐"
+        }
+      ],
+      "answer": "c",
+      "explanation": "主動出場只在兩種時候有意義：漲到滿意時，或一直不漲讓人不耐時。",
+      "source": {
+        "notes": "六 主動出場的時機",
+        "articles": [
+          "主動出場的時機"
+        ],
+        "quote": "漲到滿意時，或一直不漲讓人不耐時"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-10-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "移動停利要依據什麼來調整？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "指標的訊號"
+        },
+        {
+          "id": "b",
+          "text": "心態，不是走勢"
+        },
+        {
+          "id": "c",
+          "text": "走勢的高低點"
+        }
+      ],
+      "answer": "b",
+      "explanation": "移動停利靠心態而非走勢：走勢不可控，心態可控。",
+      "source": {
+        "notes": "六〈停損的設置〉移動停利",
+        "articles": [
+          "20230829 QA解籤",
+          "20231022 Discord QA"
+        ],
+        "quote": "移動停利靠心態而非走勢"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-10-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "價格已經很接近你的原始停損了，你想先主動出場，少賠一點。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "意義不大，還要多扛一次看錯"
+        },
+        {
+          "id": "b",
+          "text": "把停損再往下移一點，多給空間"
+        },
+        {
+          "id": "c",
+          "text": "好主意，能少賠一點就少賠一點"
+        }
+      ],
+      "answer": "a",
+      "explanation": "已經很接近原始停損時，主動出場意義不大，還要多扛一次看錯的風險。",
+      "source": {
+        "notes": "六 主動出場的判斷",
+        "articles": [
+          "20230721-22 COMP",
+          "20230704-5 ETH"
+        ],
+        "quote": "已經很接近原始停損時，主動出場意義不大"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-10-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你的單拉出了 11R，你很怕獲利回吐。依筆記的例子，移動停利可以怎麼設？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "一路抱著，不調停損"
+        },
+        {
+          "id": "b",
+          "text": "立刻全部出場"
+        },
+        {
+          "id": "c",
+          "text": "至少保住 6–7R"
+        }
+      ],
+      "answer": "c",
+      "explanation": "例如拉出 11R 時至少保住 6–7R；怕回吐一半，就調到 2/3。有疑慮時，到 3R 就平倉也不錯。",
+      "source": {
+        "notes": "六〈停損的設置〉移動停利",
+        "articles": [
+          "20230829 QA解籤",
+          "20231022 Discord QA"
+        ],
+        "quote": "拉出 11R 時至少保住 6–7R"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L3-10-q5",
+      "type": "predict",
+      "role": "main",
+      "prompt": "你進場後，已經過了 10 根以上的 K 棒，價格都高不過你的成本。依筆記，這代表？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "正在蓄力，準備大漲"
+        },
+        {
+          "id": "b",
+          "text": "成本拉不開，該留意了"
+        },
+        {
+          "id": "c",
+          "text": "很正常，不用理它"
+        }
+      ],
+      "answer": "b",
+      "explanation": "成本拉不開時：價格一直站不上最後一筆的成本，或進場後 10 根以上 K 棒都高不過成本，就該留意。",
+      "source": {
+        "notes": "六〈停損的設置〉成本拉不開時",
+        "articles": [
+          "成本拉不開時的後續處理"
+        ],
+        "quote": "進場後 10 根以上 K 棒都高不過成本，就該留意"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L3-10-q6",
+      "type": "compare",
+      "role": "main",
+      "prompt": "分批掛單沒接滿：一種是已經拉開 2–3R，一種是還在成本附近（+1R 內）。處理方式有什麼不同？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "前者通常不補，後者可補滿"
+        },
+        {
+          "id": "b",
+          "text": "兩種都要補滿，倉位才足夠"
+        },
+        {
+          "id": "c",
+          "text": "兩種都不要再補，以免追價"
+        }
+      ],
+      "answer": "a",
+      "explanation": "沒接滿但已拉開 2–3R 時通常不補，補了會墊高成本；仍在成本附近（+1R 內）就可以補滿。",
+      "source": {
+        "notes": "六〈停損的設置〉分批掛單",
+        "articles": [
+          "分批掛單區間的建議"
+        ],
+        "quote": "沒接滿但已拉開 2–3R 時通常不補，補了會墊高成本"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L3-10-q7",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "持倉中型態變壞了，你在猶豫要不要先保護本金。依筆記，可以問自己什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "「如果空手，現在會進場嗎？」"
+        },
+        {
+          "id": "b",
+          "text": "「群組裡其他人都怎麼看？」"
+        },
+        {
+          "id": "c",
+          "text": "「這筆單現在賺多少了？」"
+        }
+      ],
+      "answer": "a",
+      "explanation": "上調停損的用意：型態變壞時問自己「如果空手，現在會進場嗎？」不會就保護本金。",
+      "source": {
+        "notes": "六〈停損的設置〉",
+        "articles": [
+          "上調停損的用意"
+        ],
+        "quote": "型態變壞時問自己：「如果空手，現在會進場嗎？」不會就保護本金"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-10-q8",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "停損設得有意義之後，對「主力在掃我停損」這件事會有什麼改變？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不再覺得主力一直在掃你"
+        },
+        {
+          "id": "b",
+          "text": "反而更容易被主力針對"
+        },
+        {
+          "id": "c",
+          "text": "停損要改成放在心裡就好"
+        }
+      ],
+      "answer": "a",
+      "explanation": "停損提供容錯空間給正常（無意義）的波動，停損有意義後，就不會再覺得主力隨時在掃你。",
+      "source": {
+        "notes": "六〈停損的設置〉",
+        "articles": [
+          "停損提供容錯的範圍給正常波動"
+        ],
+        "quote": "停損有意義後，就不會再覺得主力隨時在掃你"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "lessonId": "L2-03",
+  "title": "耐心與沒行情的時候",
+  "passScore": null,
+  "questions": [
+    {
+      "id": "L2-03-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，什麼樣的人比較有耐心？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每天看盤時間最長的人"
+        },
+        {
+          "id": "b",
+          "text": "本金夠、沒時間壓力的人"
+        },
+        {
+          "id": "c",
+          "text": "天生個性比較沉穩的人"
+        }
+      ],
+      "answer": "b",
+      "explanation": "有足夠本金、沒有時間壓力才有耐心；但也要有耐心才能累積到足夠本金。",
+      "source": {
+        "notes": "十〈交易的本質〉耐心",
+        "articles": [
+          "耐心之於交易",
+          "壓力之於交易"
+        ],
+        "quote": "有足夠本金、沒有時間壓力才有耐心"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L2-03-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "自己的策略和走勢不符時，筆記說本來就該怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "空手等待，不要硬做"
+        },
+        {
+          "id": "b",
+          "text": "改用小週期來做"
+        },
+        {
+          "id": "c",
+          "text": "換一套新策略試試"
+        }
+      ],
+      "answer": "a",
+      "explanation": "策略違背走勢時本來就該空手。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "20230829 QA解籤",
+          "20231004 解籤QA"
+        ],
+        "quote": "策略違背走勢時本來就該空手"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L2-03-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "盤面冷清了好幾週，你決定放大初始金額、提高槓桿，等行情一來就一次賺夠。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "這是在加速陣亡"
+        },
+        {
+          "id": "b",
+          "text": "冷清時正好便宜布局"
+        },
+        {
+          "id": "c",
+          "text": "有設停損就沒關係"
+        }
+      ],
+      "answer": "a",
+      "explanation": "縮小週期、放大初始金額、提高槓桿這三種「從沒行情中找行情」的做法，做到任何一項都是在加速陣亡。",
+      "source": {
+        "notes": "十〈交易的本質〉沒行情時",
+        "articles": [
+          "沒有成交量=沒有波動，行情冷淡就耐心等待"
+        ],
+        "quote": "做到任何一項都是在加速陣亡"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L2-03-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你已經兩個月沒下單，發現自己越來越不敢按下單鍵。依筆記，這是怎麼回事？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "該改做小週期找回手感"
+        },
+        {
+          "id": "b",
+          "text": "你已經不適合做交易了"
+        },
+        {
+          "id": "c",
+          "text": "久不下單會習慣不敢下單"
+        }
+      ],
+      "answer": "c",
+      "explanation": "長時間不下單會習慣不敢下單，長時間常下單會習慣一直想下單。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "20230829 QA解籤",
+          "20231004 解籤QA"
+        ],
+        "quote": "長時間不下單會習慣不敢下單"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L2-03-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "沒有行情的時候，「有本業」和「全職交易」差在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "全職的人比較有時間等"
+        },
+        {
+          "id": "b",
+          "text": "兩者其實沒有差別"
+        },
+        {
+          "id": "c",
+          "text": "有本業能忘記時間壓力"
+        }
+      ],
+      "answer": "c",
+      "explanation": "全職交易在盤整期要產出正盈餘的壓力很大；有本業時，沒行情可以被動地忘記時間壓力。",
+      "source": {
+        "notes": "十〈成長路徑與目標〉全職交易的困難",
+        "articles": [
+          "大盤分析、2023年慣性與做法，以及全職交易的困難"
+        ],
+        "quote": "有本業時，沒行情可以被動地忘記時間壓力"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L2-03-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "阿明為了「這個月一定要賺到房租」，盤整期也硬找機會進場，結果連續停損。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "進場點位抓得不夠低"
+        },
+        {
+          "id": "b",
+          "text": "壓力讓交易走樣了"
+        },
+        {
+          "id": "c",
+          "text": "槓桿開得還不夠大"
+        }
+      ],
+      "answer": "b",
+      "explanation": "「壓力」（時間、金錢、面子、不服輸、爆倉、情緒）會讓交易走樣。",
+      "source": {
+        "notes": "十〈交易的本質〉耐心",
+        "articles": [
+          "耐心之於交易",
+          "壓力之於交易"
+        ],
+        "quote": "「壓力」（時間、金錢、面子、不服輸、爆倉、情緒）會讓交易走樣"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    }
+  ],
+  "gate": "complete"
+}

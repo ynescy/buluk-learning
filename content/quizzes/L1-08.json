@@ -1,0 +1,235 @@
+{
+  "lessonId": "L1-08",
+  "title": "為什麼新手只做多",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-08-q1",
+      "type": "illustrated",
+      "prompt": "群主貼出這張圖問大家（出自〈做多與做空本質上的差異〉）：同樣 100 萬、1 倍現貨，買在最低點、賣在最高點，和空在最高點、平在最低點，哪個賺得多？",
+      "image": "C_a3_112_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "做多賺得多"
+        },
+        {
+          "id": "b",
+          "text": "兩個一樣多"
+        },
+        {
+          "id": "c",
+          "text": "做空賺得多"
+        }
+      ],
+      "answer": "a",
+      "explanation": "同樣 100 萬、1 倍現貨，買在最低、賣在最高約賺 100 萬；空在最高、平在最低約只賺 50 萬。",
+      "source": {
+        "notes": "九 做多與做空的獲利不對稱",
+        "articles": [
+          "做多與做空本質上的差異"
+        ],
+        "quote": "買在最低、賣在最高約賺 100 萬；空在最高、平在最低約只賺 50 萬"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main",
+      "imageRole": "illustration"
+    },
+    {
+      "id": "L1-08-q3",
+      "type": "concept",
+      "prompt": "為什麼筆記說做空會破壞做多的習慣？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "做空比較好賺，會上癮"
+        },
+        {
+          "id": "b",
+          "text": "做空通常不需要設停損"
+        },
+        {
+          "id": "c",
+          "text": "多空賺大錢的做法不同"
+        }
+      ],
+      "answer": "c",
+      "explanation": "做多和做空要獲利最大化的行為模式不同，所以做空會破壞好不容易養成的做多習慣。",
+      "source": {
+        "notes": "九 做空抱長單的期望值低",
+        "articles": [
+          "做空破壞習慣養成的討論"
+        ],
+        "quote": "做多和做空要獲利最大化的行為模式不同，所以做空會破壞好不容易養成的做多習慣"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-08-q4",
+      "type": "scenario",
+      "prompt": "你的多單保本出場後，覺得這隻變弱了，想馬上反手放空。筆記怎麼看？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "有設停損就可以做"
+        },
+        {
+          "id": "b",
+          "text": "好策略，多空都能賺"
+        },
+        {
+          "id": "c",
+          "text": "這是很常見的陷阱"
+        }
+      ],
+      "answer": "c",
+      "explanation": "多單保本出場後，因為覺得標的變弱就想反手放空，是常見的陷阱。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "20230804-8 MKR"
+        ],
+        "quote": "多單保本出場後，因為覺得標的變弱就想反手放空，是常見的陷阱"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-08-q5",
+      "type": "concept",
+      "prompt": "筆記建議的學習順序是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "先做好做多，再想做空"
+        },
+        {
+          "id": "b",
+          "text": "先學做空，熊市才不怕"
+        },
+        {
+          "id": "c",
+          "text": "多空一起練，比較全面"
+        }
+      ],
+      "answer": "a",
+      "explanation": "先把一隻做好再想雙引擎；先把基本單做好再想加碼；先把做多做好再想做空。",
+      "source": {
+        "notes": "六 學習順序",
+        "articles": [
+          "布大關於交易的提醒"
+        ],
+        "quote": "先把做多做好再想做空"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-08-q6",
+      "type": "scenario",
+      "prompt": "某個強勢標的已經漲很多了，你覺得「漲多了就該跌」，想放空。筆記怎麼說？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "合理，漲多了一定會修正"
+        },
+        {
+          "id": "b",
+          "text": "漲高不一定跌，別這樣空"
+        },
+        {
+          "id": "c",
+          "text": "等出現爆量再空就好"
+        }
+      ],
+      "answer": "b",
+      "explanation": "幣圈下跌一定會反彈（只是彈多彈少），但漲高了不一定會跌，不要用「漲多了就該跌」的理由放空。",
+      "source": {
+        "notes": "三「緩跌比急殺可怕」",
+        "articles": [
+          "交易市場裡「緩跌比急殺可怕」",
+          "202403 大盤分析"
+        ],
+        "quote": "不要用「漲多了就該跌」的理由放空"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "main",
+      "counterintuitive": true
+    },
+    {
+      "id": "L1-08-q7",
+      "type": "diagnose",
+      "prompt": "小華想抱著一張空單，一路空到標的歸零賺大錢。依筆記，這個想法的問題在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "槓桿太低，獲利放不大"
+        },
+        {
+          "id": "b",
+          "text": "空到歸零也只賺約 2 倍"
+        },
+        {
+          "id": "c",
+          "text": "停損放太近，容易被軋"
+        }
+      ],
+      "answer": "b",
+      "explanation": "持續做空到歸零，獲利也只會趨近本金的 2 倍；做空要放大獲利，只能短單收回本金後在新點位重新進場。",
+      "source": {
+        "notes": "九 做空抱長單的期望值低",
+        "articles": [
+          "做空破壞習慣養成的討論"
+        ],
+        "quote": "持續做空到歸零，獲利也只會趨近本金的 2 倍"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-08-q2",
+      "type": "concept",
+      "prompt": "筆記說，一筆大多單的獲利，空單大約要成功幾筆才追得上？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "1 筆"
+        },
+        {
+          "id": "b",
+          "text": "10 筆以上"
+        },
+        {
+          "id": "c",
+          "text": "至少 3–5 筆"
+        }
+      ],
+      "answer": "c",
+      "explanation": "加上槓桿後，做多可買的單位更多，一筆大多單的獲利，空單至少要成功 3–5 筆才追得上。",
+      "source": {
+        "notes": "九 做多與做空的獲利不對稱",
+        "articles": [
+          "做多與做空本質上的差異",
+          "做空破壞習慣養成的討論"
+        ],
+        "quote": "一筆大多單的獲利，空單至少要成功 3–5 筆才追得上"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "backup"
+    }
+  ]
+}

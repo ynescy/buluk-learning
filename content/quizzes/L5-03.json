@@ -1,0 +1,266 @@
+{
+  "lessonId": "L5-03",
+  "title": "強勢做多、弱勢做空",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L5-03-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "做多和做空，各要挑什麼樣的標的？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "兩邊都挑最近漲最多的那隻"
+        },
+        {
+          "id": "b",
+          "text": "做多挑最弱，做空挑最強"
+        },
+        {
+          "id": "c",
+          "text": "做多挑最強，做空挑最弱"
+        }
+      ],
+      "answer": "c",
+      "explanation": "只做多、做強不選弱：做多要挑最強的標的，做空要挑最弱的；做空難度高很多，群主很少做空。",
+      "source": {
+        "notes": "一 整體交易系統",
+        "articles": [
+          "20230420做強不選弱"
+        ],
+        "quote": "做多要挑最強的標的，做空要挑最弱的"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L5-03-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "依筆記，做空空在哪裡比較實際？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "最高點"
+        },
+        {
+          "id": "b",
+          "text": "已經跌最深的地方"
+        },
+        {
+          "id": "c",
+          "text": "起跌點"
+        }
+      ],
+      "answer": "c",
+      "explanation": "做空的關鍵是空在「起跌點」，比空在最高點更實際；但牛市中後續的下跌波通常沒有第一波深。",
+      "source": {
+        "notes": "九 做多、做空與市場機制",
+        "articles": [
+          "做空的重要事項",
+          "做空本質上需注意之處"
+        ],
+        "quote": "比空在最高點更實際"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L5-03-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你的空單已經有獲利，你想一路抱著，讓它跌到底再說。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "做空一定要停利，才收得進口袋"
+        },
+        {
+          "id": "b",
+          "text": "空單抱越久，賺越多"
+        },
+        {
+          "id": "c",
+          "text": "繼續加碼空單，跌越多賺越多"
+        }
+      ],
+      "answer": "a",
+      "explanation": "做空要靠「大趨勢」，而且一定要停利才能把獲利收進口袋；空單不加碼，加碼只是把自己逼死。",
+      "source": {
+        "notes": "九 做多、做空與市場機制",
+        "articles": [
+          "布大做多與做空時的差異"
+        ],
+        "quote": "一定要停利才能把獲利收進口袋"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L5-03-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "分 K 遇到乖離加爆量（Mask 型），你決定做空。停損要怎麼防守？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "放在日 K 長紅的底部"
+        },
+        {
+          "id": "b",
+          "text": "以分 K 爆量高點防守"
+        },
+        {
+          "id": "c",
+          "text": "不用設，跌勢已經明確"
+        }
+      ],
+      "answer": "b",
+      "explanation": "分 K 乖離加爆量（Mask 型）：短線轉為空方態勢；做空用爆量高點防守。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230519 Mask 送分題型"
+        ],
+        "quote": "做空用爆量高點防守"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L5-03-q5",
+      "type": "predict",
+      "role": "main",
+      "prompt": "同一個 Mask 型：分 K 乖離爆量後轉空，但日 K 長紅還沒出大量。接下來高機率怎麼走？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "很快 V 轉，直接再創一波新高"
+        },
+        {
+          "id": "b",
+          "text": "緩跌到快吞噬長紅，才有回補"
+        },
+        {
+          "id": "c",
+          "text": "一口氣崩跌，整根長紅全吃掉"
+        }
+      ],
+      "answer": "b",
+      "explanation": "日 K 長紅還沒出大量時，高機率緩跌到快吞噬長紅的位置，才出現回補與買盤。",
+      "source": {
+        "notes": "八 送分題",
+        "articles": [
+          "20230519 Mask 送分題型"
+        ],
+        "quote": "高機率緩跌到快吞噬長紅的位置，才出現回補與買盤"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L5-03-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "某群友的空單一直不翻正，越抱越不安，覺得是自己心態太差。依群主的分享？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "空單本來就比多單更難抱"
+        },
+        {
+          "id": "b",
+          "text": "換高槓桿，縮短持倉時間"
+        },
+        {
+          "id": "c",
+          "text": "心態不夠硬，該加碼空單"
+        }
+      ],
+      "answer": "a",
+      "explanation": "群主的個人感受：空單一直不翻正會越來越不安；多單則比較耐得住從虧轉盈。偶爾做空，是把小獲利當作做多的籌碼。",
+      "source": {
+        "notes": "九 做多、做空與市場機制",
+        "articles": [
+          "布大做多與做空時的差異"
+        ],
+        "quote": "空單一直不翻正會越來越不安"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L5-03-q7",
+      "type": "predict",
+      "role": "backup",
+      "prompt": "牛市中做空，空到了第一波下跌。依筆記，後面的下跌波通常會？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "沒有第一波深"
+        },
+        {
+          "id": "b",
+          "text": "比第一波更深"
+        },
+        {
+          "id": "c",
+          "text": "跟第一波一樣深"
+        }
+      ],
+      "answer": "a",
+      "explanation": "做空的關鍵是空在「起跌點」；但牛市中後續的下跌波通常沒有第一波深。",
+      "source": {
+        "notes": "九 做多、做空與市場機制",
+        "articles": [
+          "做空的重要事項"
+        ],
+        "quote": "牛市中後續的下跌波通常沒有第一波深"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L5-03-q8",
+      "type": "compare",
+      "role": "backup",
+      "prompt": "SOL 從 260 跌到 8，和從 8 漲到 60，依案例哪個賺千萬比較有效率？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "做空，跌幅大所以賺最多"
+        },
+        {
+          "id": "b",
+          "text": "做多，幾個月就能賺更多"
+        },
+        {
+          "id": "c",
+          "text": "兩邊效率其實差不多"
+        }
+      ],
+      "answer": "b",
+      "explanation": "SOL 從 260 跌到 8，做空 30 倍才賺千萬，而且花了一年多；從 8 漲到 60 只要幾個月，做多可以賺更多。",
+      "source": {
+        "notes": "十一 案例速查",
+        "articles": [
+          "1wU 做空與做多"
+        ],
+        "quote": "SOL 從 260 跌到 8，做空 30 倍才賺千萬，而且花了一年多"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

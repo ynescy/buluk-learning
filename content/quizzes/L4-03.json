@@ -1,0 +1,266 @@
+{
+  "lessonId": "L4-03",
+  "title": "大事件與低波動",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L4-03-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "像 BTC 減半這種大家都知道的大事件，當天通常會怎樣？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "早已反映，波動不大"
+        },
+        {
+          "id": "b",
+          "text": "會有一波很大的跌幅"
+        },
+        {
+          "id": "c",
+          "text": "會有一波很大的漲幅"
+        }
+      ],
+      "answer": "a",
+      "explanation": "大事件通常早已反映在價格上（例如 BTC 減半當天沒什麼波動），會造成大波動的通常是非預期的消息。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "20240420 ETH盤面分析"
+        ],
+        "quote": "大事件通常早已反映在價格上"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L4-03-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "ETF 等可預期的大事件前，想押寶方向的部位要抓多大？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "加大，機會難得"
+        },
+        {
+          "id": "b",
+          "text": "縮到平常的 1/10"
+        },
+        {
+          "id": "c",
+          "text": "跟平常一樣就好"
+        }
+      ],
+      "answer": "b",
+      "explanation": "押寶方向的部位縮到平常的 1/10。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "20240103-0112大盤分析"
+        ],
+        "quote": "押寶方向的部位縮到平常的 1/10"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L4-03-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "波動率低到極致，盤面死氣沉沉，你很想找點事做。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不要亂做，之後一定會放大"
+        },
+        {
+          "id": "b",
+          "text": "開網格，吃這段小小的區間"
+        },
+        {
+          "id": "c",
+          "text": "縮小週期，找機會快進快出"
+        }
+      ],
+      "answer": "a",
+      "explanation": "波動率低到極致後一定會放大，只是不知道方向；此時不要亂做，網格要小心單邊突破。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "2023周末行情與近期的低波動率"
+        ],
+        "quote": "波動率低到極致後一定會放大，只是不知道方向"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L4-03-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "BTC 強勢突破 7 萬之後，又清槓桿式地短暫跌破 70K。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "假突破，趕快先跑"
+        },
+        {
+          "id": "b",
+          "text": "趨勢反轉，開始放空"
+        },
+        {
+          "id": "c",
+          "text": "往往是撿便宜的機會"
+        }
+      ],
+      "answer": "c",
+      "explanation": "關鍵心理關卡被強勢突破後，之後清槓桿式地短暫跌破，往往是撿便宜的機會（例如 BTC 突破 7 萬後短暫跌破 70K、71K）。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "近期做強勢標的下殺固定R策略的原因"
+        ],
+        "quote": "之後清槓桿式地短暫跌破，往往是撿便宜的機會"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L4-03-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "沉寂很久的行情剛冒出來，筆記建議先用哪種方式測試是不是真行情？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "直接重倉，免得錯過這一整波"
+        },
+        {
+          "id": "b",
+          "text": "等完全確定了，再一次全部壓上"
+        },
+        {
+          "id": "c",
+          "text": "小額倉位、不固定 R、上調停損"
+        }
+      ],
+      "answer": "c",
+      "explanation": "行情出現時，先用「小額倉位＋不固定 R＋上調停損」測試是不是真行情。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "2023周末行情與近期的低波動率"
+        ],
+        "quote": "先用「小額倉位＋不固定 R＋上調停損」測試是不是真行情"
+      },
+      "reviewCard": 5,
+      "status": "draft"
+    },
+    {
+      "id": "L4-03-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "大盤獨強、小幣都跟不上。小美一直買落後的小幣等補漲，結果大盤一殺，小幣跌了一大段。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損設得太近，被洗出場"
+        },
+        {
+          "id": "b",
+          "text": "找不到比大盤強的，就該等"
+        },
+        {
+          "id": "c",
+          "text": "小幣選得不夠多，沒分散"
+        }
+      ],
+      "answer": "b",
+      "explanation": "大盤獨強、小幣跟不上時，小幣容易形成「高不過高、低逼近新低」的型態，等大盤開殺才發現已經跌一大段；找不到比大盤強的標的時，就等待。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "20240103-0112大盤分析",
+          "20240304 永遠對市場保持警惕"
+        ],
+        "quote": "找不到比大盤強的標的時，就等待"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L4-03-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "群主預警「總有一天閃崩不會收針」。在那之前，倉位要怎麼處理？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "不因獲利放大，最多賠 1R"
+        },
+        {
+          "id": "b",
+          "text": "趁獲利多時放大，才賺得夠"
+        },
+        {
+          "id": "c",
+          "text": "閃崩前，先全部轉成空單"
+        }
+      ],
+      "answer": "a",
+      "explanation": "群主的預警：總有一天閃崩不會收針；在此之前，倉位絕不要因累積獲利而放大，最兇的那次最多只能賠 -1R。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "近期做強勢標的下殺固定R策略的原因"
+        ],
+        "quote": "倉位絕不要因累積獲利而放大，最兇的那次最多只能賠 -1R"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L4-03-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "高檔連續出現好幾根大針，價格又往上拉了一段。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "針越多越穩，可以長抱"
+        },
+        {
+          "id": "b",
+          "text": "籌碼混亂，漲上去不要戀棧"
+        },
+        {
+          "id": "c",
+          "text": "大針代表很強，加碼追上去"
+        }
+      ],
+      "answer": "b",
+      "explanation": "高檔連續出大針則代表籌碼混亂，漲上去不要戀棧。",
+      "source": {
+        "notes": "八〈考古題實戰提醒〉",
+        "articles": [
+          "近期做強勢標的下殺固定R策略的原因"
+        ],
+        "quote": "高檔連續出大針則代表籌碼混亂，漲上去不要戀棧"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

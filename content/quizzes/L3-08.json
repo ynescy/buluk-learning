@@ -1,0 +1,271 @@
+{
+  "lessonId": "L3-08",
+  "title": "K 棒型態（二）：V 轉、跌不下去、平台",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-08-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "以 15 分 K 來說，V 轉要在幾根 K 棒內決勝負？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "沒有限制，慢慢等它回來"
+        },
+        {
+          "id": "b",
+          "text": "3–5 根，最遲 5–10 根"
+        },
+        {
+          "id": "c",
+          "text": "20–30 根以內都還算"
+        }
+      ],
+      "answer": "b",
+      "explanation": "強勢時約 3 根就收回下殺長黑的相對高點，最遲 5–10 根；拖太久，MA5 就會轉向變成壓力。",
+      "source": {
+        "notes": "四〈其他型態〉V 轉",
+        "articles": [
+          "將V轉思維應用於推演K棒發展",
+          "要V轉收針的話…"
+        ],
+        "quote": "強勢時約 3 根就收回下殺長黑的相對高點，最遲 5–10 根"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-08-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "同一個壓力或支撐，已經被測試三次以上了。筆記怎麼看？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "要留意，可能一根就破"
+        },
+        {
+          "id": "b",
+          "text": "沒人在乎了，可以忽略"
+        },
+        {
+          "id": "c",
+          "text": "測越多次，越堅固可靠"
+        }
+      ],
+      "answer": "a",
+      "explanation": "測試太多次的平台：壓力或支撐測三次以上就要留意，很可能一根直接突破或摜破。",
+      "source": {
+        "notes": "四〈其他型態〉",
+        "articles": [
+          "20230608 INJ,MASK"
+        ],
+        "quote": "壓力或支撐測三次以上就要留意，很可能一根直接突破或摜破"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-08-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "上漲之後，價格一直「死都不下來」。依筆記，接下來比較可能？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "要準備反轉向下"
+        },
+        {
+          "id": "b",
+          "text": "再創高的機率大"
+        },
+        {
+          "id": "c",
+          "text": "沒量，代表沒人要"
+        }
+      ],
+      "answer": "b",
+      "explanation": "跌不下去的現象：上漲後價格「死都不下來」，再創高機率大；反彈「彈不起來」，則再測低機率大。",
+      "source": {
+        "notes": "四〈其他型態〉跌不下去",
+        "articles": [
+          "跌不下去會出現什麼現象",
+          "再測低機率大的型態"
+        ],
+        "quote": "上漲後價格「死都不下來」，再創高機率大"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-08-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你的多單還沒到停損，分 K 的型態被破壞了，但日線是多頭排列。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "一根力道就可能扭轉回來"
+        },
+        {
+          "id": "b",
+          "text": "趁低再加碼，把成本攤平"
+        },
+        {
+          "id": "c",
+          "text": "分K型態壞了，要馬上出場"
+        }
+      ],
+      "answer": "a",
+      "explanation": "多頭看撐不看壓：日線多頭排列時，就算分 K 型態被破壞，也可能一根力道就扭轉回來。",
+      "source": {
+        "notes": "四〈其他型態〉",
+        "articles": [
+          "20230804-8 MKR"
+        ],
+        "quote": "日線多頭排列時，就算分 K 型態被破壞，也可能一根力道就扭轉回來"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-08-q5",
+      "type": "chart",
+      "role": "main",
+      "prompt": "這張 BCH 圖出自〈幣圈的觀察與經驗〉。綠框裡，上漲後被空方吞噬，台股經驗會認為後面有很大的套牢賣壓。在幣圈，群主的觀察是？",
+      "image": "C_a3_157_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "被吞噬了，就該轉做放空"
+        },
+        {
+          "id": "b",
+          "text": "套牢賣壓很大，很難再漲上去"
+        },
+        {
+          "id": "c",
+          "text": "一根夠強的 K 棒就可能翻轉"
+        }
+      ],
+      "answer": "c",
+      "explanation": "在股市，大陰線完全吞噬後通常有套牢賣壓；在幣圈，再爛的型態只要一根夠強的 K 棒就可能翻轉。",
+      "source": {
+        "notes": "四〈其他型態〉",
+        "articles": [
+          "幣圈的觀察與經驗"
+        ],
+        "quote": "在幣圈，再爛的型態只要一根夠強的 K 棒就可能翻轉"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "counterintuitive": true,
+      "imageRole": "evidence"
+    },
+    {
+      "id": "L3-08-q6",
+      "type": "compare",
+      "role": "main",
+      "prompt": "練功階段選標的、決定進出場時，「趨勢型態」和「強勢」哪一個為主？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "只看強勢，型態不重要"
+        },
+        {
+          "id": "b",
+          "text": "強勢為主，型態為輔"
+        },
+        {
+          "id": "c",
+          "text": "趨勢型態為主，強勢為輔"
+        }
+      ],
+      "answer": "c",
+      "explanation": "群主說幣圈「強勢比型態重要一點點」，指的是不要被 K 棒的舊經驗綁住；但練功階段仍應以趨勢型態為主、強勢為輔，別混淆誤用。",
+      "source": {
+        "notes": "四〈其他型態〉；七 趨勢為主、強勢為輔",
+        "articles": [
+          "幣圈的觀察與經驗",
+          "趨勢為主 強勢為輔"
+        ],
+        "quote": "練功階段仍應以趨勢型態為主、強勢為輔"
+      },
+      "reviewCard": 6,
+      "status": "draft"
+    },
+    {
+      "id": "L3-08-q7",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "下殺乖離很大、均線還沒完全收斂，突然出現一段快上快下的拉抬。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "反轉訊號出現，馬上做多單"
+        },
+        {
+          "id": "b",
+          "text": "量出來了，追進去最安全了"
+        },
+        {
+          "id": "c",
+          "text": "常是掃空單，別被騙進場"
+        }
+      ],
+      "answer": "c",
+      "explanation": "下殺乖離大、均線還沒完全收斂前，常出現快上快下「掃空單」的走勢，不要被騙進去做多；要做只能事先押寶。",
+      "source": {
+        "notes": "四〈其他型態〉",
+        "articles": [
+          "下殺乖離大、均線完全收斂"
+        ],
+        "quote": "不要被騙進去做多；要做只能事先押寶"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-08-q8",
+      "type": "predict",
+      "role": "backup",
+      "prompt": "破底後迅速 V 轉、而且創了新高。依筆記，接下來常見什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "創高當下常是短期高點"
+        },
+        {
+          "id": "b",
+          "text": "馬上再破底一次"
+        },
+        {
+          "id": "c",
+          "text": "會一路噴，不會回頭"
+        }
+      ],
+      "answer": "a",
+      "explanation": "破底 V 轉迅速創新高後，短期高點常常就在創新高當下（易收墓碑線），之後多半進入盤整。",
+      "source": {
+        "notes": "四〈其他型態〉",
+        "articles": [
+          "破底V轉迅速創新高後"
+        ],
+        "quote": "短期高點常常就在創新高當下（易收墓碑線），之後多半進入盤整"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

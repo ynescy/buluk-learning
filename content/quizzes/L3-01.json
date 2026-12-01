@@ -1,0 +1,265 @@
+{
+  "lessonId": "L3-01",
+  "title": "新手保護期五條紀律",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-01-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記的「紀律清單」是哪一組？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "做強不選弱、不加碼、不凹單、守停損、出場等三根"
+        },
+        {
+          "id": "b",
+          "text": "做強不選弱、加碼攤平、不凹單、守停損、出場等三根"
+        },
+        {
+          "id": "c",
+          "text": "只做多、歐印最強的、不凹單、守停損、等爆量進場"
+        }
+      ],
+      "answer": "a",
+      "explanation": "紀律清單：做強不選弱、不加碼、不凹單、守停損、出場等三根。",
+      "source": {
+        "notes": "一 3",
+        "articles": [
+          "20230420做強不選弱…"
+        ],
+        "quote": "做強不選弱、不加碼、不凹單、守停損、出場等三根"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-01-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "出場後要等三根 K 棒再進場，目的是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "等手續費比較便宜時再進"
+        },
+        {
+          "id": "b",
+          "text": "避免情緒化地連續進出"
+        },
+        {
+          "id": "c",
+          "text": "三根之後價格一定會回來"
+        }
+      ],
+      "answer": "b",
+      "explanation": "出場後至少等三根 K 棒再進場（不論獲利或停損），避免情緒化連續進出。",
+      "source": {
+        "notes": "一 4",
+        "articles": [
+          "20230804-8 MKR"
+        ],
+        "quote": "避免情緒化連續進出"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-01-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你剛獲利出場，看到價格又繼續往上走，想馬上買回來。依紀律？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "獲利出場也一樣，先等三根"
+        },
+        {
+          "id": "b",
+          "text": "獲利出場就不用等，馬上買"
+        },
+        {
+          "id": "c",
+          "text": "加倍買回，把少賺的補上"
+        }
+      ],
+      "answer": "a",
+      "explanation": "不管獲利或虧損出場，都先等三根再決定是否進場。",
+      "source": {
+        "notes": "一 14",
+        "articles": [
+          "防止腦衝的方式"
+        ],
+        "quote": "不管獲利或虧損出場，都先等三根再決定是否進場"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-01-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你照紀律做了一整年，剛好遇到 2023 年的盤整期，你開始懷疑紀律有沒有用。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "改成加碼攤平，賺比較快"
+        },
+        {
+          "id": "b",
+          "text": "照做的人，大多仍然有賺錢"
+        },
+        {
+          "id": "c",
+          "text": "盤整期紀律沒用，該換了"
+        }
+      ],
+      "answer": "b",
+      "explanation": "照紀律清單做的人，在 2023 年盤整期大多仍然賺錢。",
+      "source": {
+        "notes": "一 3",
+        "articles": [
+          "20230420做強不選弱…"
+        ],
+        "quote": "照做的人在 2023 年盤整期大多仍然賺錢"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-01-q5",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "小陳下單時沒有設停損，打算成交後再補，結果一根插針就把他打穿。他違反了檢查清單的哪一條？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "出場後至少等 3 根"
+        },
+        {
+          "id": "b",
+          "text": "用 1H 或 4H 做單"
+        },
+        {
+          "id": "c",
+          "text": "下單時同步設停損"
+        }
+      ],
+      "answer": "c",
+      "explanation": "做單前檢查清單：下單時同步設停損，下單前把清單看三遍。",
+      "source": {
+        "notes": "一 13",
+        "articles": [
+          "做單前注意事項"
+        ],
+        "quote": "下單時同步設停損"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L3-01-q6",
+      "type": "compare",
+      "role": "main",
+      "prompt": "「進場前把停損設在符合波動的較遠位置」和「進場後把停損再放寬」，筆記怎麼看？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "兩個都不行，停損越近越好"
+        },
+        {
+          "id": "b",
+          "text": "兩個都可以，都是在防被洗"
+        },
+        {
+          "id": "c",
+          "text": "前者可以，後者絕對不行"
+        }
+      ],
+      "answer": "c",
+      "explanation": "停損要高於標的的正常波動，這是進場前的規劃；進場之後，檢查清單寫的是「絕不放大停損」。",
+      "source": {
+        "notes": "一 13；六〈停損的設置〉",
+        "articles": [
+          "做單前注意事項",
+          "停損設置低於幣價波動都是在送錢"
+        ],
+        "quote": "絕不放大停損"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-01-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "筆記說，交易規則可以怎麼調整？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "賺錢時就能自己改規則"
+        },
+        {
+          "id": "b",
+          "text": "行情好時可以偶爾放寬"
+        },
+        {
+          "id": "c",
+          "text": "只能加嚴，不能打破"
+        }
+      ],
+      "answer": "c",
+      "explanation": "一條規則只能加嚴、不能打破；一次破例就要全部重來。",
+      "source": {
+        "notes": "十 心態與學習方法",
+        "articles": [
+          "布大交易行為和心態分享"
+        ],
+        "quote": "一條規則只能加嚴、不能打破"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-01-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "你剛加入群組，看到讀書會很多人分享不同方法，你想每一招都先學起來。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "挑最近賺最多的那招就好"
+        },
+        {
+          "id": "b",
+          "text": "全都學，招數越多越好"
+        },
+        {
+          "id": "c",
+          "text": "先一項一項做好，再疊加"
+        }
+      ],
+      "answer": "c",
+      "explanation": "讀書會的分享要整個看完再抉擇，不要什麼都參考，最後變得四不像；先一項一項做好再疊加技能。",
+      "source": {
+        "notes": "十 心態與學習方法",
+        "articles": [
+          "給新進同學關於讀書會的提醒"
+        ],
+        "quote": "先一項一項做好再疊加技能"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    }
+  ]
+}

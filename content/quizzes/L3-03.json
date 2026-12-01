@@ -1,0 +1,265 @@
+{
+  "lessonId": "L3-03",
+  "title": "選強勢標的",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-03-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "最強的那隻沒買到，就改去做次強的。筆記怎麼看？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "該改買最弱的等補漲"
+        },
+        {
+          "id": "b",
+          "text": "很合理，次強也不錯"
+        },
+        {
+          "id": "c",
+          "text": "邏輯上很奇怪，不做"
+        }
+      ],
+      "answer": "c",
+      "explanation": "只做最強的那隻：最強的沒買到就去做次強的，邏輯上很奇怪。",
+      "source": {
+        "notes": "七 只做最強的那隻",
+        "articles": [
+          "20230525 限時QA"
+        ],
+        "quote": "最強的沒買到就去做次強的，邏輯上很奇怪"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-03-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "比較強弱時，要在什麼條件下比才有意義？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "只要看誰的漲幅比較大，就是強"
+        },
+        {
+          "id": "b",
+          "text": "看誰的新聞和題材比較多就強"
+        },
+        {
+          "id": "c",
+          "text": "同時框、同架構、同事件、同位階"
+        }
+      ],
+      "answer": "c",
+      "explanation": "強弱比較要在同時框、同架構、同事件、同位階下比較，時間點要一致；用事件或獨立 K 棒最容易區分。",
+      "source": {
+        "notes": "七 強弱比較要有意義",
+        "articles": [
+          "強弱勢的判斷與使用"
+        ],
+        "quote": "要在同時框、同架構、同事件、同位階下比較"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-03-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "大盤大跌時，有一隻幣突然逆勢大漲，但看不出有什麼利多。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "可能只是資金避風港"
+        },
+        {
+          "id": "b",
+          "text": "最強的就是它，馬上追"
+        },
+        {
+          "id": "c",
+          "text": "一定有內線利多要出來"
+        }
+      ],
+      "answer": "a",
+      "explanation": "大跌時異軍突起的標的，可能只是資金避風港，沒有真正的利多，型態撐不住就會跳水。",
+      "source": {
+        "notes": "七",
+        "articles": [
+          "20230630 TOMO覆盤"
+        ],
+        "quote": "大跌時異軍突起的標的，可能只是資金避風港"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L3-03-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你知道某隻很強、也會漲，但它的走勢不是你會做的型態。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "強的就該買，硬做也要做"
+        },
+        {
+          "id": "b",
+          "text": "放掉，認清自己會做的型態"
+        },
+        {
+          "id": "c",
+          "text": "改用小週期硬找進場點"
+        }
+      ],
+      "answer": "b",
+      "explanation": "強勢但不是自己會做的型態，就放掉：「我知道它強、知道它會漲，但我做不到、吃不到」。",
+      "source": {
+        "notes": "七",
+        "articles": [
+          "強勢但不是喜歡、會去做的型態"
+        ],
+        "quote": "強勢但不是自己會做的型態，就放掉"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L3-03-q5",
+      "type": "illustrated",
+      "role": "main",
+      "prompt": "這是群主做 OP 那段時間的 OP 走勢（高點的叉是群主畫的）。群主說這筆 OP 雖然獲利出場，但「很明顯弱於二哥（ETH）」。下一筆該怎麼做？",
+      "image": "P_a1_17_02.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "繼續做 OP，畢竟這筆有賺到"
+        },
+        {
+          "id": "b",
+          "text": "不再做 OP，好球帶不放寬"
+        },
+        {
+          "id": "c",
+          "text": "加碼 OP，趁手氣好多賺一點"
+        }
+      ],
+      "answer": "b",
+      "explanation": "OP 雖然獲利，但明顯弱於 ETH，出場後下一筆就不再做 OP；不要因為獲利就放寬好球帶。",
+      "source": {
+        "notes": "七",
+        "articles": [
+          "20230317 OP紀錄"
+        ],
+        "quote": "不要因為獲利就放寬好球帶"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "imageRole": "illustration"
+    },
+    {
+      "id": "L3-03-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "你選了一籃子強勢股，它們輪流上漲，你覺得自己選股很準。依筆記，實際上是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "其實只是掌握了趨勢判斷"
+        },
+        {
+          "id": "b",
+          "text": "證明你的選股眼光很準"
+        },
+        {
+          "id": "c",
+          "text": "應該再多買幾隻來分散"
+        }
+      ],
+      "answer": "a",
+      "explanation": "選一籃子強勢股會輪流漲，看起來很準，其實只是掌握了趨勢判斷；選一隻最好的，才是在訓練預判何時發動。",
+      "source": {
+        "notes": "七 選一隻 vs. 選一籃子",
+        "articles": [
+          "篩到最後選一支…",
+          "20231022 Discord QA"
+        ],
+        "quote": "選一籃子強勢股會輪流漲，看起來很準，其實只是掌握了趨勢判斷"
+      },
+      "reviewCard": 6,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-03-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "筆記說，強勢標的必然會有哪些現象？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "波動高、量大、易 V 轉"
+        },
+        {
+          "id": "b",
+          "text": "只漲不跌，不需要停損"
+        },
+        {
+          "id": "c",
+          "text": "波動低、量少，走勢很穩"
+        }
+      ],
+      "answer": "a",
+      "explanation": "強勢標的的必然現象：波動率較高、成交量較大（進出場容易）、下殺後 V 轉的機率較高，三者加起來會提高長期期望值。",
+      "source": {
+        "notes": "七 選標的與強弱比較",
+        "articles": [
+          "強勢標的"
+        ],
+        "quote": "波動率較高、成交量較大（進出場容易）、下殺後 V 轉的機率較高"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-03-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "航運股正在大噴，你覺得散裝航運還沒漲、比較便宜，跑去買散裝航運。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "兩邊各買一半最保險"
+        },
+        {
+          "id": "b",
+          "text": "該追主流、追最強的"
+        },
+        {
+          "id": "c",
+          "text": "補漲機會大，很聰明"
+        }
+      ],
+      "answer": "b",
+      "explanation": "追主流、追最強：市場要炒的題材不一定是你想的那隻，就像航運三雄在噴時跑去買散裝航運。",
+      "source": {
+        "notes": "七 選標的與強弱比較",
+        "articles": [],
+        "quote": "就像航運三雄在噴時跑去買散裝航運"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

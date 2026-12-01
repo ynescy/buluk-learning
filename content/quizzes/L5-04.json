@@ -1,0 +1,268 @@
+{
+  "lessonId": "L5-04",
+  "title": "進階停損與放大 R",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L5-04-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "把停損設在「型態轉變處」，好處是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "從此可以不用再管 1R 上限"
+        },
+        {
+          "id": "b",
+          "text": "停損可能只要 30–50 點就夠"
+        },
+        {
+          "id": "c",
+          "text": "這樣設停損，就不會再被掃到"
+        }
+      ],
+      "answer": "b",
+      "explanation": "把型態判定加進停損：不在前高追價、等較低位階進場；或把停損設在「型態轉變處」，可能只需要 30–50 點，效率更高。",
+      "source": {
+        "notes": "五 均線、週期與波動率",
+        "articles": [
+          "波動率、型態判定"
+        ],
+        "quote": "可能只需要 30–50 點，效率更高"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L5-04-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "什麼時候可以放大起手的 R？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "等本金真正做起來之後"
+        },
+        {
+          "id": "b",
+          "text": "連虧幾次，想快回本時"
+        },
+        {
+          "id": "c",
+          "text": "大行情一來，就馬上放大"
+        }
+      ],
+      "answer": "a",
+      "explanation": "本金做起來後可以放大起手 R（例：200U 做到 6000U 後，1R 可以調到原本的 3–5 倍），即使連輸 20 次也撐得住。",
+      "source": {
+        "notes": "六 停損、風報比與資金控管",
+        "articles": [
+          "20230706盤面分析規劃",
+          "20230619 TOMO"
+        ],
+        "quote": "本金做起來後可以放大起手 R"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L5-04-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "BCH 在 680 進場，多數人的停損會放在 650（前低）。如果你想撈這些人的停損單，可以怎麼做？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損跟大家一樣放在 650"
+        },
+        {
+          "id": "b",
+          "text": "改在 650 以下的位置掛單"
+        },
+        {
+          "id": "c",
+          "text": "在 650 上方先掛好買單"
+        }
+      ],
+      "answer": "b",
+      "explanation": "從停損推估市場心理：多數人停損會放在 650（前低）；想撈這些人的停損單，可以改在 650 以下掛單。",
+      "source": {
+        "notes": "六 停損、風報比與資金控管",
+        "articles": [
+          "『現在進場的話，我停損放哪』"
+        ],
+        "quote": "如果想撈這些人的停損單，可以改在 650 以下掛單"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    },
+    {
+      "id": "L5-04-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你撈到一個很好的成本，這次想拼大一點、抱長一點。停損上調的節奏怎麼抓？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "馬上調到保本，最安全"
+        },
+        {
+          "id": "b",
+          "text": "完全不調，交給原始停損"
+        },
+        {
+          "id": "c",
+          "text": "想拼大的，就調慢一點"
+        }
+      ],
+      "answer": "c",
+      "explanation": "撈到好成本後慢慢上調停損：怕賠就調快，想拼大的就調慢。",
+      "source": {
+        "notes": "六 加碼",
+        "articles": [
+          "20230804-8 MKR"
+        ],
+        "quote": "怕賠就調快，想拼大的就調慢"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L5-04-q5",
+      "type": "chart",
+      "role": "main",
+      "prompt": "這張 MKR 15 分 K 出自〈設立停損的練習題〉。群主問：「有多單的話停損怎麼設？」大部分人回答放在紅框裡那根長紅 K 的底部或邊緣。依原文，價格如果跌回那附近，會發生什麼？",
+      "image": "C_a3_141_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "失望和停損賣壓出來，吃掉紅 K 破低"
+        },
+        {
+          "id": "b",
+          "text": "停損都在下面，這裡會是很強的支撐"
+        },
+        {
+          "id": "c",
+          "text": "主力會在這裡護盤，再拉回前高"
+        }
+      ],
+      "answer": "a",
+      "explanation": "預判別人的預判：多數人會把停損放在紅 K 底或邊緣；價格跌到那附近時，失望和停損賣壓會出來，逐漸吃掉紅 K 再破低。（原文第 2 張圖是群主的解答，畫了綠線和往下的箭頭。）",
+      "source": {
+        "notes": "六 停損的設置",
+        "articles": [
+          "設立停損的練習題"
+        ],
+        "quote": "價格跌到那附近時，失望和停損賣壓會出來"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "imageRole": "evidence"
+    },
+    {
+      "id": "L5-04-q6",
+      "type": "predict",
+      "role": "main",
+      "prompt": "市場多數人的停損設在平台、針底、長紅底。價格插破這些位置後，幣圈常見什麼走勢？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "在平台下方盤整很長一段"
+        },
+        {
+          "id": "b",
+          "text": "跌破平台，一路破底不回頭"
+        },
+        {
+          "id": "c",
+          "text": "觸發停損和滑價後開始噴"
+        }
+      ],
+      "answer": "c",
+      "explanation": "幣圈常見「插破平台後收針開噴」：插破這些位置觸發停損和滑價後就開始噴。進階後可以「預判別人的預判」。",
+      "source": {
+        "notes": "四 K 棒型態",
+        "articles": [
+          "幣圈破平台後收針開噴的特性"
+        ],
+        "quote": "插破這些位置觸發停損和滑價後就開始噴"
+      },
+      "reviewCard": 6,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L5-04-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "不在前高追價、等較低位階再進場，對停損有什麼好處？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "同樣停損可以多扛幾次"
+        },
+        {
+          "id": "b",
+          "text": "可以完全不用再設停損"
+        },
+        {
+          "id": "c",
+          "text": "停損要放得更遠一點才行"
+        }
+      ],
+      "answer": "a",
+      "explanation": "把型態判定加進停損：不在前高追價、等較低位階進場，同樣的停損可以多扛幾次。",
+      "source": {
+        "notes": "五 均線、週期與波動率",
+        "articles": [
+          "「波動率、型態判定」"
+        ],
+        "quote": "不在前高追價、等較低位階進場，同樣的停損可以多扛幾次"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L5-04-q8",
+      "type": "scenario",
+      "role": "backup",
+      "prompt": "多頭格局中，分 K 的平台突然被跌破。依筆記，這代表什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "平台失效，該出場"
+        },
+        {
+          "id": "b",
+          "text": "趨勢反轉，該放空"
+        },
+        {
+          "id": "c",
+          "text": "是撈針的好機會"
+        }
+      ],
+      "answer": "c",
+      "explanation": "幣圈常見「插破平台後收針開噴」；多頭格局中，分 K 平台的破底是撈針的好機會。",
+      "source": {
+        "notes": "四 K 棒型態",
+        "articles": [
+          "平台的送分題"
+        ],
+        "quote": "多頭格局中，分 K 平台的破底是撈針的好機會"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

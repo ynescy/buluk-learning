@@ -1,0 +1,203 @@
+{
+  "lessonId": "L2-01",
+  "title": "交易是「處理」不是預測",
+  "passScore": null,
+  "questions": [
+    {
+      "id": "L2-01-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，做交易最重要的是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "精準預測接下來的走勢"
+        },
+        {
+          "id": "b",
+          "text": "找到最準的那個指標"
+        },
+        {
+          "id": "c",
+          "text": "處理情緒、虧損和獲利"
+        }
+      ],
+      "answer": "c",
+      "explanation": "做交易最重要的不是預測，而是「處理」：處理情緒、處理虧損、處理獲利，以及處理自己的貪婪和恐慌。",
+      "source": {
+        "notes": "一 9",
+        "articles": [
+          "20240420 ETH盤面分析"
+        ],
+        "quote": "做交易最重要的不是預測，而是「處理」"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L2-01-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "筆記說，技術分析的本質是什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "了解現況，不是預測未來"
+        },
+        {
+          "id": "b",
+          "text": "預測未來會到的點位"
+        },
+        {
+          "id": "c",
+          "text": "看出主力下一步的動向"
+        }
+      ],
+      "answer": "a",
+      "explanation": "技術分析的本質是了解現況，不是預測未來。",
+      "source": {
+        "notes": "一 10",
+        "articles": [
+          "技術分析的本質"
+        ],
+        "quote": "技術分析的本質是了解現況，不是預測未來"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L2-01-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你花大錢上了好幾門技術分析課，還是一直賠錢，覺得是課上得不夠多。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "再報一門更準的課"
+        },
+        {
+          "id": "b",
+          "text": "該練的是處理單子和心態"
+        },
+        {
+          "id": "c",
+          "text": "把指標參數再調準一點"
+        }
+      ],
+      "answer": "b",
+      "explanation": "「技術分析」的「技術」指的是處理單子和控管心態的技術，不是主觀預判的技術。很多人花大錢學了各門派的技術分析，仍然賠錢。",
+      "source": {
+        "notes": "一 9",
+        "articles": [
+          "20240420 ETH盤面分析"
+        ],
+        "quote": "「技術分析」的「技術」指的是處理單子和控管心態的技術"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L2-01-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你找到一個和範例 100% 相似的型態，也比平常多花好幾倍功夫研究，結果還是停損。依筆記？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "型態一定是判斷錯了"
+        },
+        {
+          "id": "b",
+          "text": "那一筆本來就不一定會賺"
+        },
+        {
+          "id": "c",
+          "text": "努力不夠，下次要更認真"
+        }
+      ],
+      "answer": "b",
+      "explanation": "這裡的「付出」是承擔虧損，不是認真程度。就算找到 100% 相似的型態、付出 120% 努力，那一筆也不一定賺。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "做好自己的單子規劃…",
+          "交易是一種買賣取捨付出…"
+        ],
+        "quote": "就算找到 100% 相似的型態、付出 120% 努力，那一筆也不一定賺"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L2-01-q5",
+      "type": "compare",
+      "role": "main",
+      "prompt": "想讓交易成績變好，筆記說哪一種改變的效果比較大？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "改掉 FOMO、手癢、追價"
+        },
+        {
+          "id": "b",
+          "text": "把點位判斷練得更加精準"
+        },
+        {
+          "id": "c",
+          "text": "多加幾個指標互相確認訊號"
+        }
+      ],
+      "answer": "a",
+      "explanation": "精準點位判斷再厲害，勝率也只能從 50% 爬到 60%；但少了 FOMO、手癢、凹單、爆倉、追價、改價，就能少掉一輩子好幾次的歸零。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "少了「Fomo、手癢…」"
+        ],
+        "quote": "但少了 FOMO、手癢、凹單、爆倉、追價、改價，就能少掉一輩子好幾次的歸零"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L2-01-q6",
+      "type": "diagnose",
+      "role": "main",
+      "prompt": "小美每一筆都抱著「這筆一定要賺」的心態，賠錢後越來越不甘心，下單開始走鐘。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "標的太弱，選錯了幣"
+        },
+        {
+          "id": "b",
+          "text": "停損放太遠，虧太多"
+        },
+        {
+          "id": "c",
+          "text": "把交易當成一定要賺"
+        }
+      ],
+      "answer": "c",
+      "explanation": "你是來市場用虧損換獲利，不是來「賺獲利」；抱著一定要賺的心態，賠錢時會越來越不甘心而走鐘。",
+      "source": {
+        "notes": "十〈交易的本質〉",
+        "articles": [
+          "做好自己的單子規劃…",
+          "交易是一種買賣取捨付出…"
+        ],
+        "quote": "抱著一定要賺的心態，賠錢時會越來越不甘心而走鐘"
+      },
+      "reviewCard": 3,
+      "status": "draft"
+    }
+  ],
+  "gate": "complete"
+}

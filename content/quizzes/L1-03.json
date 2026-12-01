@@ -1,0 +1,266 @@
+{
+  "lessonId": "L1-03",
+  "title": "均線的正確用法（MA30/45/60）",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-03-q1",
+      "type": "concept",
+      "prompt": "筆記說，均線主要是用來做什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "用交叉當買賣訊號"
+        },
+        {
+          "id": "b",
+          "text": "找出精準的進場點"
+        },
+        {
+          "id": "c",
+          "text": "判斷趨勢是否成形"
+        }
+      ],
+      "answer": "c",
+      "explanation": "用均線判斷趨勢是否成形，不是拿來找進出點。",
+      "source": {
+        "notes": "一 11",
+        "articles": [
+          "交易的基礎"
+        ],
+        "quote": "用均線判斷趨勢是否成形（不是拿來找進出點）"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-03-q2",
+      "type": "concept",
+      "prompt": "為什麼不建議用均線交叉當進出場訊號？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "均線落後，交叉慢於 K 棒"
+        },
+        {
+          "id": "b",
+          "text": "交叉太頻繁，雜訊太多"
+        },
+        {
+          "id": "c",
+          "text": "交叉太少，常等不到訊號"
+        }
+      ],
+      "answer": "a",
+      "explanation": "均線是落後指標，用交叉當進出訊號會慢於 K 棒。",
+      "source": {
+        "notes": "五 第一段",
+        "articles": [
+          "「均線經驗」"
+        ],
+        "quote": "用交叉當進出訊號會慢於 K 棒"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-03-q3",
+      "type": "scenario",
+      "prompt": "你的規劃是「回測 MA45 就買」。筆記會怎麼提醒你？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "改用 MA30 會更準"
+        },
+        {
+          "id": "b",
+          "text": "很好，MA45 是最準的"
+        },
+        {
+          "id": "c",
+          "text": "小心這是在追求最佳化"
+        }
+      ],
+      "answer": "c",
+      "explanation": "「上升趨勢下，回測均線是買點」是追求行為正確；「回測 XX MA 是買點」則是追求最佳化。",
+      "source": {
+        "notes": "五〈均線與週期細節〉",
+        "articles": [
+          "均線價位可以當作進場點位嗎？",
+          "回測均線是不是買點"
+        ],
+        "quote": "試著拿掉均線，如果你原本的進場規劃會改變，就要小心自己在「最佳化」"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-03-q6",
+      "type": "scenario",
+      "prompt": "你想調整均線參數，讓它完美貼合過去的走勢。筆記怎麼看？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "每個標的各調一組參數"
+        },
+        {
+          "id": "b",
+          "text": "配合過去走勢是死胡同"
+        },
+        {
+          "id": "c",
+          "text": "好方法，貼合越多越準"
+        }
+      ],
+      "answer": "b",
+      "explanation": "指標是算出來的，落後於價格；調參數去配合過去的走勢，是死胡同。",
+      "source": {
+        "notes": "五〈均線與週期細節〉",
+        "articles": [
+          "指標是算出來的…"
+        ],
+        "quote": "調參數去配合過去的走勢，是死胡同"
+      },
+      "reviewCard": 6,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-03-q7",
+      "type": "compare",
+      "prompt": "哪一種均線，可以用來估算市場共識的「關鍵價格帶」？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "日 K 以上的均線"
+        },
+        {
+          "id": "b",
+          "text": "5 分 K 的均線"
+        },
+        {
+          "id": "c",
+          "text": "哪一種都不行"
+        }
+      ],
+      "answer": "a",
+      "explanation": "小週期均線雜訊多，不適合當支撐壓力；日 K 以上的均線可以估算市場共識的關鍵價格帶。",
+      "source": {
+        "notes": "五 第一段",
+        "articles": [
+          "「均線經驗」"
+        ],
+        "quote": "日 K 以上的均線可以估算市場共識的「關鍵價格帶」"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-03-q8",
+      "type": "chart",
+      "prompt": "這張圖出自〈均線瞬間出現彎頭向下時〉，群主問大家「這個綠圈是什麼意思」。依原文，綠圈代表什麼？",
+      "image": "C_a3_77_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "趨勢結束，應該離場"
+        },
+        {
+          "id": "b",
+          "text": "多頭保護下的猜反彈點"
+        },
+        {
+          "id": "c",
+          "text": "死亡交叉，應該放空"
+        }
+      ],
+      "answer": "b",
+      "explanation": "均線瞬間彎頭向下交叉，通常代表前面剛快速下殺一大段、短線乖離大，在大週期多頭的保護下，反而是猜反彈的機會。",
+      "source": {
+        "notes": "五〈均線與週期細節〉",
+        "articles": [
+          "均線瞬間出現彎頭向下時"
+        ],
+        "quote": "通常代表前面剛快速下殺一大段、短線乖離大，在大週期多頭的保護下，反而是猜反彈的機會"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "main",
+      "counterintuitive": true,
+      "imageRole": "evidence"
+    },
+    {
+      "id": "L1-03-q4",
+      "type": "concept",
+      "prompt": "筆記說均線乖離一定會收斂。收斂方式是哪兩種？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "均線黃金交叉買、死亡交叉就賣出"
+        },
+        {
+          "id": "b",
+          "text": "價格不動、均線來碰；價格修正、均線來救"
+        },
+        {
+          "id": "c",
+          "text": "爆量出現就買、量縮下來就賣出"
+        }
+      ],
+      "answer": "b",
+      "explanation": "均線乖離一定會收斂，方式分兩種：「價格不動、均線來碰」和「價格修正、均線來救」。",
+      "source": {
+        "notes": "五〈均線與週期細節〉",
+        "articles": [
+          "均線收斂"
+        ],
+        "quote": "「價格不動、均線來碰」和「價格修正、均線來救」"
+      },
+      "reviewCard": 4,
+      "status": "draft",
+      "role": "backup"
+    },
+    {
+      "id": "L1-03-q5",
+      "type": "scenario",
+      "prompt": "大週期仍是多頭，短線剛快速下殺一大段，均線瞬間彎頭向下交叉。依筆記，這通常是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "死亡交叉，趕快放空"
+        },
+        {
+          "id": "b",
+          "text": "猜反彈的機會"
+        },
+        {
+          "id": "c",
+          "text": "趨勢已經結束"
+        }
+      ],
+      "answer": "b",
+      "explanation": "均線瞬間彎頭向下交叉，在大週期多頭的保護下，反而是猜反彈的機會。不要用黃金交叉、死亡交叉當進出訊號。",
+      "source": {
+        "notes": "五〈均線與週期細節〉",
+        "articles": [
+          "均線瞬間出現彎頭向下時"
+        ],
+        "quote": "在大週期多頭的保護下，反而是猜反彈的機會"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "role": "backup"
+    }
+  ]
+}

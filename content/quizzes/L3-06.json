@@ -1,0 +1,268 @@
+{
+  "lessonId": "L3-06",
+  "title": "成交量與爆量",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L3-06-q1",
+      "type": "concept",
+      "role": "main",
+      "prompt": "以 15 分 K 來說，筆記說怎樣算爆量？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "量比前一根K棒多一些就算"
+        },
+        {
+          "id": "b",
+          "text": "量達前 10–20 根的 3–10 倍"
+        },
+        {
+          "id": "c",
+          "text": "價格創新高的那根K就算"
+        }
+      ],
+      "answer": "b",
+      "explanation": "通常先出現價格快速滑落，成交量達到前面 10–20 根 K 棒的 3–10 倍，就是一種訊號。",
+      "source": {
+        "notes": "三 怎樣算爆量",
+        "articles": [
+          "成交量的判讀"
+        ],
+        "quote": "成交量達到前面 10–20 根 K 棒的 3–10 倍"
+      },
+      "reviewCard": 1,
+      "status": "draft"
+    },
+    {
+      "id": "L3-06-q2",
+      "type": "concept",
+      "role": "main",
+      "prompt": "為什麼 BTC、ETH 的爆量比小幣可靠？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "大幣漲得比較快，訊號明確"
+        },
+        {
+          "id": "b",
+          "text": "大幣的新聞比較多，比較準"
+        },
+        {
+          "id": "c",
+          "text": "小幣流動性低，容易被操控"
+        }
+      ],
+      "answer": "c",
+      "explanation": "流動性低的小幣容易被操控；BTC、ETH 的爆量通常代表真實的資金週轉。",
+      "source": {
+        "notes": "三 大幣的爆量比較可靠",
+        "articles": [
+          "成交量的判讀"
+        ],
+        "quote": "流動性低的小幣容易被操控"
+      },
+      "reviewCard": 2,
+      "status": "draft"
+    },
+    {
+      "id": "L3-06-q3",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "某標的創了新高，但沒有爆量。依筆記，這代表什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "趨勢還沒結束，還不是決戰點"
+        },
+        {
+          "id": "b",
+          "text": "量能不足，可以開始放空"
+        },
+        {
+          "id": "c",
+          "text": "沒量的新高是假突破，快點跑"
+        }
+      ],
+      "answer": "a",
+      "explanation": "創新高卻沒爆量，代表多方還沒獲利了結、趨勢還沒結束；等到「量增但價格上不去」才要小心大戶出貨。",
+      "source": {
+        "notes": "三 創新高卻沒爆量",
+        "articles": [
+          "20230319盤面分析"
+        ],
+        "quote": "代表多方還沒獲利了結、趨勢還沒結束"
+      },
+      "reviewCard": 3,
+      "status": "draft",
+      "counterintuitive": true
+    },
+    {
+      "id": "L3-06-q4",
+      "type": "scenario",
+      "role": "main",
+      "prompt": "你等了一整天，這次的殺盤沒有出現爆量。依方塊流的做法？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "沒爆量就不做，也不扣勝率"
+        },
+        {
+          "id": "b",
+          "text": "沒爆量也進，機會難得"
+        },
+        {
+          "id": "c",
+          "text": "自己預掛去猜爆量的位置"
+        }
+      ],
+      "answer": "a",
+      "explanation": "群主估計十次殺盤有八次以上會出現爆量；沒爆量就不做，也不會扣勝率，出現爆量才是高勝率的出手時機。",
+      "source": {
+        "notes": "三 俄羅斯均線方塊流",
+        "articles": [
+          "俄羅斯均線方塊流"
+        ],
+        "quote": "沒爆量就不做，也不會扣勝率"
+      },
+      "reviewCard": 4,
+      "status": "draft"
+    },
+    {
+      "id": "L3-06-q5",
+      "type": "chart",
+      "role": "main",
+      "prompt": "這張圖出自〈俄羅斯均線方塊流〉，藍圈是一個反轉點，原文指出這裡沒有出現爆量。依筆記的口訣，這代表？",
+      "image": "C_a3_91_04.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "沒爆量的反轉，通常都是假反轉"
+        },
+        {
+          "id": "b",
+          "text": "反轉不一定爆量，爆量高機率反轉"
+        },
+        {
+          "id": "c",
+          "text": "沒有爆量，就不算是真的反轉"
+        }
+      ],
+      "answer": "b",
+      "explanation": "口訣：「反轉不一定會爆量；爆量高機率會反轉。」順序要搞清楚：做適合的球種，爆量再揮棒。",
+      "source": {
+        "notes": "三 口訣",
+        "articles": [
+          "俄羅斯均線方塊流",
+          "20230615-18盤面分析"
+        ],
+        "quote": "反轉不一定會爆量；爆量高機率會反轉"
+      },
+      "reviewCard": 5,
+      "status": "draft",
+      "counterintuitive": true,
+      "imageRole": "evidence"
+    },
+    {
+      "id": "L3-06-q6",
+      "type": "illustrated",
+      "role": "main",
+      "prompt": "群主在〈交易市場裡「緩跌比急殺可怕」〉貼了這張圖。依原文，緩跌和急殺，哪一種比較可怕？",
+      "image": "C_a3_61_01.webp",
+      "options": [
+        {
+          "id": "a",
+          "text": "急殺，又快又深"
+        },
+        {
+          "id": "b",
+          "text": "緩跌，不知何時止跌"
+        },
+        {
+          "id": "c",
+          "text": "兩種一樣可怕"
+        }
+      ],
+      "answer": "b",
+      "explanation": "原文：緩跌不知道何時會止跌，人性也容易忽略、一路凹；急殺帶量通常有機會反轉，越有混亂情緒，越容易吃到獲利或建倉好價位。",
+      "source": {
+        "notes": "三「緩跌比急殺可怕」",
+        "articles": [
+          "交易市場裡「緩跌比急殺可怕」"
+        ],
+        "quote": "緩跌不知何時止跌，人性也容易忽略、一路凹"
+      },
+      "reviewCard": 6,
+      "status": "draft",
+      "counterintuitive": true,
+      "imageRole": "illustration"
+    },
+    {
+      "id": "L3-06-q7",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "依筆記，爆量要怎麼抓？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "當下發現，不靠預掛去猜"
+        },
+        {
+          "id": "b",
+          "text": "先預掛好，猜它在哪爆量"
+        },
+        {
+          "id": "c",
+          "text": "等收盤後再回頭找爆量"
+        }
+      ],
+      "answer": "a",
+      "explanation": "爆量要在當下發現，不宜靠預掛去猜：預掛單的用意是做好風報比，撈到爆量針底只是運氣；可以用條件通知等工具，不必整天盯盤。",
+      "source": {
+        "notes": "三 成交量與爆量",
+        "articles": [],
+        "quote": "爆量要在當下發現，不宜靠預掛去猜"
+      },
+      "reviewCard": null,
+      "status": "draft"
+    },
+    {
+      "id": "L3-06-q8",
+      "type": "concept",
+      "role": "backup",
+      "prompt": "一段下跌裡的大量，到底是倒貨量還是換手量？筆記怎麼說？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "只有事後才看得出來"
+        },
+        {
+          "id": "b",
+          "text": "看量的顏色就能判斷"
+        },
+        {
+          "id": "c",
+          "text": "要算前 20 根的平均量"
+        }
+      ],
+      "answer": "a",
+      "explanation": "倒貨量還是換手量，只有事後才看得出來，不必研究。",
+      "source": {
+        "notes": "三 成交量與爆量",
+        "articles": [
+          "倒貨量還是換手量只有事後才看的出來"
+        ],
+        "quote": "只有事後才看得出來，不必研究"
+      },
+      "reviewCard": null,
+      "status": "draft",
+      "counterintuitive": true
+    }
+  ]
+}

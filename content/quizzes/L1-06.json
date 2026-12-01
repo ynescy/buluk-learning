@@ -1,0 +1,265 @@
+{
+  "lessonId": "L1-06",
+  "title": "停損要放哪裡",
+  "passScore": 0.8,
+  "questions": [
+    {
+      "id": "L1-06-q1",
+      "type": "concept",
+      "prompt": "每次進場前，筆記要你先問自己哪一句話？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "這筆最多能賺多少？"
+        },
+        {
+          "id": "b",
+          "text": "現在進場的話，我停損放哪？"
+        },
+        {
+          "id": "c",
+          "text": "群組裡其他人怎麼看這個標的？"
+        }
+      ],
+      "answer": "b",
+      "explanation": "這等於先踩煞車，也會帶出風報比的概念；不知道停損該放在哪個破型態的位置，就放棄這筆單。",
+      "source": {
+        "notes": "六 第一條",
+        "articles": [
+          "『現在進場的話，我停損放哪』"
+        ],
+        "quote": "如果不知道停損該放哪個破型態的位置，就放棄這筆單"
+      },
+      "reviewCard": 1,
+      "status": "approved",
+      "role": "main"
+    },
+    {
+      "id": "L1-06-q2",
+      "type": "concept",
+      "prompt": "BTC、ETH 的停損如果設在開倉價 3% 以內，筆記怎麼看？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "很保守，值得鼓勵"
+        },
+        {
+          "id": "b",
+          "text": "基本上是在送錢"
+        },
+        {
+          "id": "c",
+          "text": "新手最適合這樣設"
+        }
+      ],
+      "answer": "b",
+      "explanation": "停損要高於標的的正常波動，BTC、ETH 在 3% 以內、小幣在 5% 以內，基本上都是在送錢。",
+      "source": {
+        "notes": "六〈停損的設置〉",
+        "articles": [
+          "停損設置低於幣價波動都是在送錢"
+        ],
+        "quote": "BTC、ETH 的停損若在開倉價 3% 以內、小幣在 5% 以內，基本上都是在送錢"
+      },
+      "reviewCard": 2,
+      "status": "approved",
+      "role": "main",
+      "counterintuitive": true
+    },
+    {
+      "id": "L1-06-q4",
+      "type": "scenario",
+      "prompt": "你用 1H 做多，進場後連續出現三根和預期相反的實體黑 K。依群主的做法，這代表什麼？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "只是洗盤，正好趁低加碼攤平"
+        },
+        {
+          "id": "b",
+          "text": "通常代表判斷錯了，這就是停損的範圍"
+        },
+        {
+          "id": "c",
+          "text": "再多等幾根，說不定會拉回來"
+        }
+      ],
+      "answer": "b",
+      "explanation": "在使用的週期中，出現與預期相反的連續三根實體 K 棒，通常代表判斷錯了。群主以此作為停損範圍，這也是「出場等三根」的由來。",
+      "source": {
+        "notes": "六〈停損的設置〉停損的範圍",
+        "articles": [
+          "停損的設置範圍"
+        ],
+        "quote": "若出現與預期相反的連續三根實體 K 棒，通常就代表判斷錯了"
+      },
+      "reviewCard": 3,
+      "status": "approved",
+      "role": "main"
+    },
+    {
+      "id": "L1-06-q5",
+      "type": "scenario",
+      "prompt": "你開了高槓桿，結果停損價設在強平價的外面（價格會先碰到強平價）。問題出在哪？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "沒問題，價格碰到了一樣都會出場"
+        },
+        {
+          "id": "b",
+          "text": "停損底線要設在強平價之上，因為爆倉的強平手續費很高"
+        },
+        {
+          "id": "c",
+          "text": "強平本身就算停損，不用另外設"
+        }
+      ],
+      "answer": "b",
+      "explanation": "爆倉的強平手續費是用槓桿後的倉位計算，金額大時非常可觀。",
+      "source": {
+        "notes": "六〈停損的設置〉停損底線要設在強平價之上",
+        "articles": [
+          "20240103-0112大盤分析"
+        ],
+        "quote": "爆倉的強平手續費很高（以槓桿後的倉位計算）"
+      },
+      "reviewCard": 6,
+      "status": "approved",
+      "role": "main"
+    },
+    {
+      "id": "L1-06-q7",
+      "type": "diagnose",
+      "prompt": "小明在 ETH 設了 1.5% 的停損，一週內被掃了好幾次，每次掃完價格都漲回去。最可能的原因是？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "停損太近，低於正常波動"
+        },
+        {
+          "id": "b",
+          "text": "進場點不好，應該再等低一點"
+        },
+        {
+          "id": "c",
+          "text": "主力專門掃散戶的停損"
+        }
+      ],
+      "answer": "a",
+      "explanation": "BTC、ETH 的停損在 3% 以內基本上是在送錢；「固定 R＋止損太近＝ATM 觸控螢幕」，你是來賺錢的，不是來蒐集停損的。",
+      "source": {
+        "notes": "六〈停損的設置〉",
+        "articles": [
+          "停損設置低於幣價波動都是在送錢",
+          "20230831群友規劃點評"
+        ],
+        "quote": "固定 R＋止損太近＝ATM 觸控螢幕"
+      },
+      "reviewCard": 2,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-06-q8",
+      "type": "compare",
+      "prompt": "停損和資金控管，筆記說哪一個才是決勝關鍵？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "資金控管"
+        },
+        {
+          "id": "b",
+          "text": "兩個一樣重要"
+        },
+        {
+          "id": "c",
+          "text": "停損"
+        }
+      ],
+      "answer": "a",
+      "explanation": "停損固然重要，資金控管才是決勝關鍵。",
+      "source": {
+        "notes": "六 第三條",
+        "articles": [
+          "20230310 ETH小倉揮棒"
+        ],
+        "quote": "停損固然重要，資金控管才是決勝關鍵"
+      },
+      "reviewCard": 1,
+      "status": "draft",
+      "role": "main"
+    },
+    {
+      "id": "L1-06-q3",
+      "type": "concept",
+      "prompt": "設停損或掛單時，遇到整數價位該怎麼處理？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "設在整數上，比較好記"
+        },
+        {
+          "id": "b",
+          "text": "避開整數"
+        },
+        {
+          "id": "c",
+          "text": "沒有差別"
+        }
+      ],
+      "answer": "b",
+      "explanation": "整數價位比較難成交，一成交也容易被突破或灌破。",
+      "source": {
+        "notes": "六〈停損的設置〉不設整數價位",
+        "articles": [
+          "掛單細節"
+        ],
+        "quote": "整數價位較難成交，一成交也容易被突破或灌破"
+      },
+      "reviewCard": 5,
+      "status": "approved",
+      "role": "backup"
+    },
+    {
+      "id": "L1-06-q6",
+      "type": "scenario",
+      "prompt": "你分三筆掛單買進，全部都成交了。計算停損距離時，要用哪個價格？",
+      "image": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "第一筆的成交價"
+        },
+        {
+          "id": "b",
+          "text": "全部成交後的平均成本"
+        },
+        {
+          "id": "c",
+          "text": "最後一筆的成交價"
+        }
+      ],
+      "answer": "b",
+      "explanation": "分批進場時，要用全部掛單成交後的平均成本來算停損距離。",
+      "source": {
+        "notes": "六〈停損的設置〉停損要高於標的的正常波動",
+        "articles": [
+          "停損設置低於幣價波動都是在送錢"
+        ],
+        "quote": "分批進場時，要用全部掛單成交後的平均成本來算距離"
+      },
+      "reviewCard": 2,
+      "status": "approved",
+      "role": "backup"
+    }
+  ]
+}
